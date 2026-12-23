@@ -15,6 +15,7 @@ Nothing here is a confirmed discovery. Finds are candidates or re-finds unless a
 | [fresh-star](fresh-star/) | planets around stars with no known candidates | 3 |
 | [losttno](losttno/) | lost objects beyond Neptune | 3 |
 | [tesstno](tesstno/) | far movers in TESS images | 3 |
+| [boom](boom/) | supernovas in archive photos | 1 |
 | [diplo](diplo/) | planets, using the DIPLO tool | 1 |
 | [dwarfwalk](dwarfwalk/) | a dwarf planet's path through TESS images | 1 |
 | [white-dwarf](white-dwarf/) | dips in white dwarfs | 1 |
