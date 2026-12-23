@@ -2,7 +2,7 @@
 
 23 Dec 2026 (UTC), card strangeshapes@1, seed 771002178. Euclid DR1 tile 102050720 (RA 61.70, Dec -23.0), first draw. [Report 137](https://starhunter.fun/result/137), with all pictures and tables.
 
-**Result:** two galaxies joined by a bridge of stars, one with a curved tail about 22" long. A bent galaxy between two neighbours lies one arcminute away, at the same rough distance (redshift near 0.24), so this is probably one small group of five galaxies. No exact redshift was found, so that is not proven. All are listed as plain sources. Nobody noting their shapes turned up in the lists checked, which is not proof that nobody has.
+**Result:** two galaxies joined by a bridge of stars, one with a curved tail about 22" long. A bent galaxy between two neighbours lies one arcminute away, at the same rough distance (redshift near 0.24), so this may be one small group of five galaxies. That distance is common in this patch of sky and no exact redshift was found, so the link between the two is not shown. All are listed as plain sources. Nobody noting their shapes turned up in the lists checked, which is not proof that nobody has.
 
 ## The search
 
@@ -50,6 +50,14 @@ Rough spectra from 418 public SPHEREx images, all five galaxies and a star fitte
 - At z 0.24 the tail is about 21" or 270,000 light-years along its curve, the pair's centres are about 110,000 light-years apart, and the pair and the trio are about 740,000 light-years apart, all as seen on the sky.
 - The tail is bluer than its galaxy (VIS minus H 0.76 against 1.37) and gives about 27% of the visible light of the two together.
 - In the infrared the east galaxy of the pair is about twice as bright as the west one. The west one is unusually red in WISE (W1-W2 about 0.6), which can mean warm dust; the cause is not shown.
+
+### A test that weakens the case
+
+- Nine unrelated bright galaxies, picked at random from the same tile, went through the same distance method. Five of them also land between z 0.21 and 0.265. So "all five agree" is weak evidence: many bright galaxies here sit at that distance.
+- The tile has about 17 distorted systems. For any one of them, the chance of another lying within 58" at a matching distance by luck is about 2 to 3 in 100. Over the whole tile, 0.14 to 0.27 such chance pairs are expected, so luck is not ruled out.
+- A listed galaxy cluster, WH-J040621.0-231214 (Wen and Han 2024), lies 7.8' away with a rough z of 0.239, about 6 million light-years on the sky. The same method gives its main galaxy z 0.235 (poor fit). A cluster this close at this distance has a 7% chance of being luck, so it is only a hint of a shared neighbourhood.
+- Added together, the Euclid spectra of the five show no shared redshift: 28% of random shifts do as well.
+- What still stands: the bridge joins the tail pair, and the trio's galaxies are only 6" to 8" apart with one clearly bent. The open question is whether the pair and the trio belong together.
 
 **Skydex-worthy? Not yet.** An exact redshift for each galaxy is missing. A spectrum from a large telescope would settle it.
 
