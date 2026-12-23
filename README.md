@@ -1,1 +1,30 @@
 # Starlord
+
+Notes from hunts through public telescope data, most of them played as [Star Hunter](https://starhunter.fun) cards, by [@derek](https://github.com/derek) with Claude. One folder per hunt, one file per run.
+
+Nothing here is a confirmed discovery. Finds are candidates or re-finds unless a note says otherwise, and "couldn't check" means a service was down, not that nothing was there.
+
+| Folder | What it looks for | Runs |
+|---|---|---|
+| [oddone](oddone/) | the oddest star in a random patch of sky | 17 |
+| [steeptno](steeptno/) | slow worlds far from the planets' plane; also turned up supernova candidates | 14 |
+| [followlead](followlead/) | follow-ups on leads from earlier hunts | 7 |
+| [wobble](wobble/) | stars that Gaia sees wobble and TESS sees dip | 4 |
+| [quiet-star](quiet-star/) | planets around quiet stars | 4 |
+| [fade](fade/) | stars that fade | 3 |
+| [fresh-star](fresh-star/) | planets around stars with no known candidates | 3 |
+| [losttno](losttno/) | lost objects beyond Neptune | 3 |
+| [tesstno](tesstno/) | far movers in TESS images | 3 |
+| [boom](boom/) | supernovas in archive photos | 1 |
+| [diplo](diplo/) | planets, using the DIPLO tool | 1 |
+| [dwarfwalk](dwarfwalk/) | a dwarf planet's path through TESS images | 1 |
+| [white-dwarf](white-dwarf/) | dips in white dwarfs | 1 |
+
+Across hunts:
+
+- [supernova](supernova/): grades for the supernova candidates, checks with other telescopes, and a proposal for a supernova hunt
+- [known-list-checks](known-list-checks/): how to check a light against known supernova lists
+- [skydex](skydex/): which finds went to Skydex, and which didn't
+- [TIPS.md](TIPS.md): tips shared by several hunts
+
+"Working folder" names in the notes are project folders holding the pictures, code and tables. Those files are not in this repository.
