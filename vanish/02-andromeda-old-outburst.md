@@ -42,9 +42,18 @@ RA 11.14665, Dec +42.01646, in the outer disc of Andromeda. Gaia DR4 gives it a 
 - Gaia sees no sideways motion, so it is not a nearby star that moved.
 - Gaia DR4's low-resolution data hint at a strong red hydrogen line.
 
+As a control, a neighbour 9 arcseconds away stays between red magnitude 19.82 and 19.92 in ZTF from 2018 to 2025.
+
 **What it may be:** a symbiotic nova, an outburst lasting decades on a white dwarf fed by a red giant. A luminous blue variable is also possible. An ordinary nova fades in months, and the infrared colours don't fit a quasar. Only a spectrum can settle the type.
 
-**Is it new?** Not found in VSX, Gaia's variable-star classes for DR3, Gaia alerts, the copy of the Transient Name Server list at Fink, the Rochester supernova list, an M31 nova table, a symbiotic star database, Skydex, or 13 papers on Andromeda's variables, novae and quasars. Gaia DR4 flags it only as variable. SIMBAD, single NEOWISE photos and NED couldn't be checked.
+**Is it new?** The source is already catalogued; the outburst and the fading are not reported anywhere we looked. (Corrected on 23 Dec 2026: the first version of this note missed these listings.)
+
+- H II region 3034 in Azimlu et al. 2011, from hydrogen-light photos.
+- A cool luminous star, 4200 K, in red supergiant lists (Massey et al. 2021 and 2023, Ren et al. 2021), and a blue supergiant according to one machine-learning list.
+- A far-ultraviolet source in the UVIT survey of Andromeda.
+- ZTF alert ZTF23aavfamc, made automatically because the star is fainter than in ZTF's reference picture.
+
+Together they fit a hot, hydrogen-bright source beside a cool star. None of them mentions a change in brightness. Not found in VSX, Gaia's variable-star classes for DR3, Gaia alerts, the copy of the Transient Name Server list at Fink, the Rochester supernova list, an M31 nova table, a symbiotic star database, Skydex, or 13 papers on Andromeda's variables, novae and quasars. SIMBAD and single NEOWISE photos couldn't be checked.
 
 **Skydex-worthy?** Yes, as a candidate of unknown type. Nothing has been submitted.
 
@@ -56,6 +65,8 @@ M33 Var C (RA 23.39626, Dec +30.60008) is 1.6 magnitudes fainter than in 2010-14
 
 - Look at the old Palomar plates for every faded star. If it is missing there too, it was an outburst, not a star that vanished. Test the plate's depth with nearby stars of known brightness.
 - ZTF's green-light list near magnitude 21.3 only holds the nights when the star looked bright, so it hides fading. Measure on the photos.
+- A VizieR search over all catalogues at once can stop early without saying so. Search the journal tables volume by volume, and test it on a listing you know is there.
+- Skydex's own checker also queries NED and ZTF alerts. Run it before calling something new.
 - CFHT cut-outs can land on a blank strip between chips. Pick the chip where the star has real pixels.
 
 Working folder: `vanish-hunt-2/`
