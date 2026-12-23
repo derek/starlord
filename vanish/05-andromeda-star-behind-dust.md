@@ -66,7 +66,8 @@ So the picture leans towards a dusty star, but a quasar is not ruled out. A prop
 
 - **Harvard plates:** 17,538 exposures cover the spot (1885 to 1989), but the deepest reaches about magnitude 18.3. This star is about 20.4 in visible light, so they can't show it.
 - **Palomar plates:** the star looks normal in October 1953 (red and blue), September 1987 (blue) and October 1993 (near infrared). On the red plate of 27 November 1986 it is weak or missing: fainter than 109 of 111 stars of similar brightness on the same plate.
-- That is a hint of an earlier fade, not a detection. It is one plate out of five, and grain or a flaw could do it. A second photo from 1986 or 1987 would test it.
+- **Tautenburg plates (second look, same day):** five more plates from September 1986 to September 1987, read from the public APPLAUSE archive. All are at or above their limit for this star. On 29 November 1986, two days after the weak Palomar plate, there is a faint signal at about normal brightness, but 2 to 5% of empty places are as bright and the eye sees nothing clear. On 31 August 1987 the star is probably there. On 4 September 1987 it is missed, although Palomar shows it plainly on 19 September 1987.
+- So an earlier fade in 1986 is **not confirmed**. The one weak Palomar plate may be grain or a flaw, and we don't count it as evidence.
 
 **Is it new?** The source is in many catalogues, and ZTF's automatic alerts recorded the dimming without a class. We found no report of the sudden fade and return. Not in VSX, SIMBAD, Gaia alerts, Gaia's supernova classes, Skydex, the 2013 Palomar list of R Coronae Borealis stars in Andromeda, or the 2026 ZTF search for vanishing stars (arXiv 2610.30276). NED has only a Spitzer source there. We also asked VizieR in two ways: 265 catalogue tables that cover the star, one at a time (264 gave a complete answer), and 1,249 volumes of five journals. The Transient Name Server and Fink couldn't be checked.
 
@@ -85,5 +86,6 @@ So the picture leans towards a dusty star, but a quasar is not ruled out. A prop
 
 - To follow a faint source in WISE near a galaxy, compare each visit with others from the same season only. The telescope turns half a circle between seasons, so its star shapes differ.
 - ZTF light curves list only photos where the object was seen. A long silence can mean a fade or just another camera field, so check stars on the same chip and measure the photos themselves.
+- The APPLAUSE archive (plate-archive.org) lists 463 Tautenburg plates of Andromeda from 1960 to 1996. Its scans can be read in parts, so one star costs a few megabytes. Single plates reach only about blue magnitude 20 to 21.
 
 Working folder: `vanish-hunt-5/`
