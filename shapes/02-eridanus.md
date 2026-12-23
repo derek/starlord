@@ -1,4 +1,4 @@
-# shapes hunt 2: a galaxy with a hole in it, in Caelum
+# shapes hunt 2: a galaxy with a hole in it, in Eridanus
 
 23 Dec 2026, card strangeshapes@1, seed 728314. Euclid DR1 tile 102036182 (RA 69.36, Dec -34.50), first draw. [Report 138](https://starhunter.fun/result/138), with all pictures and tables.
 
