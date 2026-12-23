@@ -29,7 +29,7 @@ None of the 113 is in the Fink TNS copy, Rochester, Open Supernova Catalog or Ga
 
 **Re-finds:** SN 2015ao (type Ia-91bg, RA 27.72 Dec -36.0) and AT 2017fvd = Gaia17bxk (RA 16.08186 Dec -51.03284). The Fink TNS copy missed SN 2015ao; Rochester and the Open Supernova Catalog had it.
 
-**Dropped by eye:** a steady star, a dot that was also there three years earlier, and a bright star's spike. Nothing sent to Skydex.
+**Dropped by eye:** a steady star, a dot that was also there in another year, and a bright star's spike. Nothing sent to Skydex.
 
 Report: https://starhunter.fun/result/131. Working folder: `steeptno-hunt-17/` (`lights.csv`, `brightness.csv`)
 
