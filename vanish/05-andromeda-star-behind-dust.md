@@ -1,0 +1,62 @@
+# vanish hunt 5: a star in Andromeda that went dark within weeks, then began to come back
+
+23 Dec 2026, card vanishedstar@1, seed 912795534. [Report 150](https://starhunter.fun/result/150), with all pictures and tables.
+
+**Result:** nothing on the card's list vanished. 1,332 old stars (Pan-STARRS, 2010-14, magnitude 14 to 19.5) were compared with ZTF photos from August 2025 to June 2026, and 1,204 could be checked. The recipe flagged 24 and we looked at all of them: 23 still there, 1 was a satellite trail in the old photo. A deeper search, past the card's brightness limit, found one star that went dark.
+
+**Practice:** M31-2014-DS1, the known vanished star, was the only one flagged of 553, as the card expects.
+
+## The four patches
+
+All in Andromeda (M31), each a circle of radius 0.12 degrees. They are the first four random draws that stay clear of the patches of hunts 1 to 4.
+
+| Patch | RA, Dec | Old stars | Checked | Flagged |
+|---|---|---|---|---|
+| 1 | 9.68155, +40.61124 | 297 | 259 | 1 |
+| 2 | 10.17727, +40.29046 | 259 | 244 | 0 |
+| 3 | 11.57932, +41.50416 | 285 | 260 | 1 |
+| 4 | 10.45700, +41.19097 | 491 | 441 | 22 |
+
+The other 128 were too bright, crowded, or on too few photos. Planted vanishings: the recipe would flag 1,191 of the 1,204 checked stars if they were gone.
+
+Patch 4 is close to Andromeda's bright centre. Nearly all of its flags are galaxy glow that the old catalogue counted as starlight. One flagged star there, PS1 157440103533252691, is real and swings between about r 18.4 and 20.2. It is still there.
+
+## Pick: Gaia DR3 369276138450478336 (unconfirmed signal)
+
+RA 11.48525, Dec +41.51699. Also LGGS J004556.44+413101.4, PS1 157820114852351045 and ZTF alert ZTF24aaegfac. Normal red magnitude 19.9.
+
+| When | Source | Light, as a share of normal |
+|---|---|---|
+| 2010 to 2014 | Palomar | close to steady |
+| 2018 to 2023 | ZTF | close to steady |
+| 2 to 6 Jan 2024 | ZTF red | 85% ± 6 |
+| 25 Jan 2024 | ZTF red, one photo | 50% ± 18 |
+| 31 Jan and mid Feb 2024 | ZTF green | 9% ± 9 |
+| 11 and 18 Feb 2024 | ZTF red | not seen (-4% ± 10) |
+| Feb 2024 to Jan 2026 | ZTF red, 82 photos | 10% ± 1 |
+| Feb 2024 to Jan 2026 | ZTF green, 31 photos | 2% ± 2 |
+| 14 Dec 2025 | CFHT violet, against July 2022 | not seen (-2% ± 5) |
+| May 2026 | ZTF red, 20 photos | 43% ± 4 |
+
+- A second telescope agrees. The star is plain in three CFHT photos from July 2022 and missing from the one taken in December 2025 through the same filter.
+- Twelve comparison stars of similar brightness, measured the same way, stayed between 92% and 118% of their old light in May 2026.
+- The return is seen only in ZTF's red photos, on ten nights in May 2026. ZTF photos after 21 May 2026 were not public yet.
+
+**What it may be:** our best guess is a star like R Coronae Borealis, a rare yellow giant that puffs out soot and hides behind it. The brightness and colour fit one at Andromeda's distance. Spitzer and WISE see extra infrared light, as warm dust would give. Green light faded more than red, and the light is returning. A failed supernova doesn't fit, because a dead star would not come back.
+
+**The other idea is a quasar far behind Andromeda.** Two lists include it as one: CatNorth (Fu et al. 2024) and Nedialkov et al. 2026. Both lean on Gaia's rough spectra and on colours. Against it: Gaia's two redshifts disagree (0.23 in DR3, 0.94 in DR4), Gaia DR4 puts it in Andromeda with 99.99% membership, and a quasar should not lose 90% of its light in about five weeks. Its infrared colours fit either idea. A proper spectrum would settle it.
+
+**Is it new?** The source is in several catalogues, and ZTF's automatic alerts recorded the dimming without a class. We found no report of the sudden fade and return. Not in VSX, SIMBAD, Gaia alerts, Gaia's supernova classes, Skydex, the 2013 Palomar list of R Coronae Borealis stars in Andromeda, or the 2026 ZTF search for vanishing stars (arXiv 2610.30276). NED has only a Spitzer source there. The Transient Name Server and Fink couldn't be checked.
+
+**Skydex-worthy?** Yes, as a candidate. Nothing has been submitted.
+
+## Tips
+
+- Near a galaxy's bright centre, compare picture with picture. Undo Pan-STARRS's brightness curve, blur its picture to ZTF's sharpness, and fit both the same way. That removes nearly every false flag and works down to about r 20.5.
+- Look past the card's limit of 19.5. This star is 0.4 magnitudes too faint for the list.
+- Measure right up to the newest photos. The card's photos ended in January 2026 for this patch, and the return only shows in May.
+- CFHT cut-outs at CADC can hold a before and after through the same filter.
+- `simbad.cfa.harvard.edu` answers when the Strasbourg SIMBAD doesn't.
+- When you add photos to a set, check that none is counted twice.
+
+Working folder: `vanish-hunt-5/`
