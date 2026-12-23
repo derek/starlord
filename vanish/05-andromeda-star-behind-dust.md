@@ -42,9 +42,25 @@ RA 11.48525, Dec +41.51699. Also LGGS J004556.44+413101.4, PS1 15782011485235104
 - Twelve comparison stars of similar brightness, measured the same way, stayed between 92% and 118% of their old light in May 2026.
 - The return is seen only in ZTF's red photos, on ten nights in May 2026. ZTF photos after 21 May 2026 were not public yet.
 
-**What it may be:** our best guess is a star like R Coronae Borealis, a rare yellow giant that puffs out soot and hides behind it. The brightness and colour fit one at Andromeda's distance. Spitzer and WISE see extra infrared light, as warm dust would give. Green light faded more than red, and the light is returning. A failed supernova doesn't fit, because a dead star would not come back.
+**What it may be:** our best guess is a star like R Coronae Borealis, a rare yellow giant that puffs out soot and hides behind it. The brightness and colour fit one at Andromeda's distance. Green light faded more than red, and the light is returning. A failed supernova doesn't fit, because a dead star would not come back.
 
-**The other idea is a quasar far behind Andromeda, and it is a serious one.** Three published lists include it: Hughes et al. 2022 (probability 0.88), CatNorth (Fu et al. 2024, probability 1.00) and Nedialkov et al. 2026, which gives no emission line and no adopted redshift. They lean on Gaia's rough spectra and on colours. Gaia itself classes the source as an active galaxy, in DR3 also from mild flickering of about 8%, and again in DR4. Against it: the redshifts disagree (0.23 in DR3, 0.94 in DR4, about 1.9 to 2.5 from colours), and losing 90% of the light in about five weeks would be strange for a quasar, though we did not test how often that happens. Gaia DR4's 99.99% Andromeda membership says little, because a quasar would also show no motion. The infrared colours fit either idea. A proper spectrum would settle it.
+**The other idea is a quasar far behind Andromeda, and it is still open.** Three published lists include it: Hughes et al. 2022 (probability 0.88), CatNorth (Fu et al. 2024, probability 1.00) and Nedialkov et al. 2026 (redshift 2.06 ± 0.49, no emission line). They lean on Gaia's rough spectra and on colours. Gaia itself classes the source as an active galaxy, in DR3 also from mild flickering of about 8%, and again in DR4. The redshifts disagree: 0.23 in DR3, 0.94 in DR4, about 1.9 to 2.5 from colours. Gaia DR4's 99.99% Andromeda membership says little, because a quasar would also show no motion.
+
+### Star or quasar? Three checks (added 23 Dec 2026)
+
+| Check | Result | Leans to |
+|---|---|---|
+| Infrared light, WISE, 22 visits from 2014 to 2024 | Rose and fell about threefold by itself (3.4 micron, about 22 to 76 microjansky) while ZTF's red light stayed within about 10% in 2018 to 2023. Still 44 ± 13 in July 2024, when visible light was down to 10 to 20% | a dusty star |
+| 1,391 random SDSS quasars of similar brightness in ZTF | None fell below 51% of its light within 90 days. This source fell to about 10%. Long gaps in 19 light curves were checked on the photos: 18 still shining, one with no usable photo | a dusty star, mildly |
+| Gaia DR4's rough spectrum | Too noisy. A plain curve, a known R Coronae Borealis star's shape and a quasar near redshift 1 all fit | neither |
+
+- Infrared swings of up to 3 magnitudes with no link to the visible fades are known in R Coronae Borealis stars (arXiv 2306.11945, citing Feast et al. 1997). Quasars mostly vary by less than 0.4 magnitudes at 3.4 micron (arXiv 2308.13185). This source varied by about 0.45 (rms).
+- Of 500 other places in the same WISE pictures, 1 varied as strongly in both bands and as much in step.
+- Weak points: the July 2024 value is one visit at about 3 sigma, and a separate dusty red star blended into WISE's blurry picture could cause the changes, though they are centred within about 1 arcsec of the source.
+- Gaia's visits show one shallow visible dip, to about 75% in February 2015, at the first infrared peak.
+- SPHEREx pictures (2025 to 2026) are too blurry here to measure it.
+
+So the picture leans towards a dusty star, but a quasar is not ruled out. A proper spectrum would settle it.
 
 **Is it new?** The source is in many catalogues, and ZTF's automatic alerts recorded the dimming without a class. We found no report of the sudden fade and return. Not in VSX, SIMBAD, Gaia alerts, Gaia's supernova classes, Skydex, the 2013 Palomar list of R Coronae Borealis stars in Andromeda, or the 2026 ZTF search for vanishing stars (arXiv 2610.30276). NED has only a Spitzer source there. We also asked VizieR in two ways: 265 catalogue tables that cover the star, one at a time (264 gave a complete answer), and 1,249 volumes of five journals. The Transient Name Server and Fink couldn't be checked.
 
@@ -60,5 +76,8 @@ RA 11.48525, Dec +41.51699. Also LGGS J004556.44+413101.4, PS1 15782011485235104
 - When you add photos to a set, check that none is counted twice.
 - Dots that move between photos of the same place are cosmic-ray hits, not stars. Take the middle value of several photos, and mark known steady stars in the picture.
 - Search VizieR in two ways. The CDS MOC server lists the tables that cover a position, and asking each one alone gives a checkable answer, but it missed a 2026 paper's table that a volume-by-volume search found. The volume search left out two catalogues that the first way covered.
+
+- To follow a faint source in WISE near a galaxy, compare each visit with others from the same season only. The telescope turns half a circle between seasons, so its star shapes differ.
+- ZTF light curves list only photos where the object was seen. A long silence can mean a fade or just another camera field, so check stars on the same chip and measure the photos themselves.
 
 Working folder: `vanish-hunt-5/`
