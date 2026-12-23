@@ -52,12 +52,12 @@ The card allows four more. In each, the top lights were measured again in the or
 | 1, Phoenix (4), RA 4.913 Dec -50.918 | 65, 7 | 21,016 to 317 | 5 of 30 | nothing in the top lights (one of the five not measured) |
 | 2, Fornax (5), RA 54.075 Dec -32.687 | 54, 6 | 7,318 to 67 | 4 of 30 | 3 unconfirmed signals |
 | 3, Eridanus (10), RA 66.109 Dec -31.903 | 52, 6 | 815 to 35 | 1 of 30 | 1 unconfirmed signal |
-| 4, Fornax (11), RA 56.239 Dec -31.200 | 53, 6 | 905 to 53 | 3 of 30 | 1 unconfirmed signal, 1 weak candidate |
+| 4, Fornax (11), RA 56.239 Dec -31.200 | 53, 6 | 905 to 53 | 3 of 30 | 1 unconfirmed signal, 1 weak candidate (one of the top five not measured) |
 
 ## Is any of it known?
 
 - No light in any patch is within 60" of an entry in the TNS copy at Fink, the Rochester list, the Open Supernova Catalog or Gaia Alerts.
-- SkyBoT named no asteroid at the 98 main lights or the top 16 of each bonus patch.
+- SkyBoT put no known asteroid on any of the 98 main lights or the top 16 of each bonus patch. The nearest, 2025 SN43, passed 17" from a light that is a steady star.
 - The best lights are not in Gaia DR3 or VSX, and a position search of Skydex's index found nothing.
 - Couldn't check: the live TNS site, SIMBAD, Gaia DR4, the NOIRLab photo archive. [TNS search link for the best light](https://www.wis-tns.org/search?ra=65.849163&decl=-32.004036&radius=10&coords_unit=arcsec).
 
