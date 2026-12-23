@@ -28,3 +28,5 @@ Across hunts:
 - [TIPS.md](TIPS.md): tips shared by several hunts
 
 "Working folder" names in the notes are project folders holding the pictures, code and tables. Those files are not in this repository.
+
+Pull requests that change only notes (Markdown files) are merged automatically. One with a conflict, or with any other kind of file, waits for a person.
