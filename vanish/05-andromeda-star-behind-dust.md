@@ -69,9 +69,16 @@ So the picture leans towards a dusty star, but a quasar is not ruled out. A prop
 - **Tautenburg plates (second look, same day):** five more plates from September 1986 to September 1987, read from the public APPLAUSE archive. All are at or above their limit for this star. On 29 November 1986, two days after the weak Palomar plate, there is a faint signal at about normal brightness, but 2 to 5% of empty places are as bright and the eye sees nothing clear. On 31 August 1987 the star is probably there. On 4 September 1987 it is missed, although Palomar shows it plainly on 19 September 1987.
 - So an earlier fade in 1986 is **not confirmed**. The one weak Palomar plate may be grain or a flaw, and we don't count it as evidence.
 
+### Does the dimming repeat? (added 23 Dec 2026)
+
+- **Visible light:** only one deep fade is on record, so no cycle can be measured. Palomar (2010 to 2014), Gaia (2014 to 2020) and ZTF (2018 to 2023) show no other one. If a fade like this came back on a fixed clock, the clock would have to be about 12 years or longer.
+- **Infrared:** WISE shows two rises, peaking around late 2014 and early to mid 2021, so roughly 6.3 years apart. That is not a proven cycle. Shuffled data look as regular 6% of the time, and a star that simply drifts up and down does so 17 to 50% of the time. If it were a clock, the next rise would come around 2027.
+- **Short repeats:** the best periods in the Palomar and ZTF data differ from filter to filter, so none is believable.
+- R Coronae Borealis stars fade at irregular times, so no cycle is what one would expect.
+
 **Is it new?** The source is in many catalogues, and ZTF's automatic alerts recorded the dimming without a class. We found no report of the sudden fade and return. Not in VSX, SIMBAD, Gaia alerts, Gaia's supernova classes, Skydex, the 2013 Palomar list of R Coronae Borealis stars in Andromeda, or the 2026 ZTF search for vanishing stars (arXiv 2610.30276). NED has only a Spitzer source there. We also asked VizieR in two ways: 265 catalogue tables that cover the star, one at a time (264 gave a complete answer), and 1,249 volumes of five journals. The Transient Name Server and Fink couldn't be checked.
 
-**Skydex-worthy?** Yes, as a candidate. Nothing has been submitted.
+**Skydex-worthy?** Yes, as a candidate. The entry is ready on a branch of derek/skydex; the pull request to Skydex was not open yet on 23 Dec 2026.
 
 ## Tips
 
