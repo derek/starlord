@@ -7,15 +7,15 @@ Nothing here is a confirmed discovery. Finds are candidates or re-finds unless a
 | Folder | What it looks for | Runs |
 |---|---|---|
 | [oddone](oddone/) | the oddest star in a random patch of sky | 17 |
-| [steeptno](steeptno/) | slow worlds far from the planets' plane; also turned up supernova candidates | 15 |
-| [followlead](followlead/) | follow-ups on leads from earlier hunts | 7 |
+| [steeptno](steeptno/) | slow worlds far from the planets' plane; also turned up supernova candidates | 21 |
+| [followlead](followlead/) | follow-ups on leads from earlier hunts | 8 |
 | [wobble](wobble/) | stars that Gaia sees wobble and TESS sees dip | 4 |
 | [quiet-star](quiet-star/) | planets around quiet stars | 4 |
 | [fade](fade/) | stars that fade | 3 |
 | [fresh-star](fresh-star/) | planets around stars with no known candidates | 3 |
 | [losttno](losttno/) | lost objects beyond Neptune | 3 |
 | [tesstno](tesstno/) | far movers in TESS images | 3 |
-| [boom](boom/) | supernovas in archive photos | 1 |
+| [boom](boom/) | supernovas in archive photos | 2 |
 | [diplo](diplo/) | planets, using the DIPLO tool | 1 |
 | [dwarfwalk](dwarfwalk/) | a dwarf planet's path through TESS images | 1 |
 | [white-dwarf](white-dwarf/) | dips in white dwarfs | 1 |

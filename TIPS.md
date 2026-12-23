@@ -5,7 +5,7 @@ Things that apply to more than one hunt. Service notes are from 19-23 Dec 2026 a
 ## Gaia DR4
 
 - **Clock fix.** DR4 `t_periastron` counts from J2017.5 (JD 2457936.875, so BTJD = t + 936.875; arXiv 2612.02820 Table A.2), not JD 2455197.5 as the wobble card says. With the fix, wobble 1 has dips in 10 of 63 windows against 2 of 33, and wobble 2 in 23 of 42 against 9 of 32. RAVE and GALAH speeds, eclipse timing and visit-by-visit speeds agree with it.
-- DR4 was released on 2 Dec 2026 and is on ESA TAP as schema `gaiadr4`. Match DR3 ids through `gaiadr4.dr3_neighbourhood`.
+- DR4 was released on 2 Dec 2026 and is on ESA TAP as schema `gaiadr4`. Match DR3 ids through `gaiadr4.dr3_neighbourhood`. Some ids changed, and a query with the old id returns nothing rather than an error.
 - Per-visit spectra are sometimes shifted to rest and sometimes not. Check the calcium lines first.
 - Subtract `tentative_parallax_bias` from DR4 parallaxes.
 - For any DR4 wobble orbit, check the GAMS catalogue early (gams-triage.org).
