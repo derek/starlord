@@ -58,8 +58,8 @@ So a fault is very unlikely. Hunts 8 and [11](11-andromeda-dark-in-weeks.md) the
 
 | When | Telescope | Light, % of normal |
 |---|---|---|
-| 22 Oct 2024 | Las Cumbres, wide filter | 40 +/- 12 (hunt 11's own measurement: 68 +/- 18; ZTF that fortnight: 44 +/- 4 in red) |
-| 13 Jun 2024 | Las Cumbres, red | 26 +/- 19 (hunt 11's measurement; the photos were too poor for ours) |
+| 22 Oct 2024 | Las Cumbres, wide filter | 40 +/- 12 (hunt 11's own measurement: 55 +/- 15; ZTF that fortnight: 44 +/- 4 in red) |
+| 13 Jun 2024 | Las Cumbres, red | 37 +/- 27 (hunt 11's measurement; the photos were too poor for ours) |
 | 15 Dec 2025 | CFHT, violet | 16 +/- 21 |
 
 None of them shows how deep the fade went or when it began, and a Las Cumbres photo from 25 October 2023 is too shallow to show the star. The first fade was seen by both Gaia and CFHT. An earlier version of this note said that no second telescope supported the 2024 fade.
