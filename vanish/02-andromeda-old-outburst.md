@@ -59,7 +59,7 @@ As a control, a neighbour 9 arcseconds away stays between red magnitude 19.82 an
 
 These come from a second, complete search on 23 Dec 2026: 281 VizieR tables cover this spot, each was asked on its own, and 35 list something here. The one that gave no complete answer is an index of archived spectra and images.
 
-Together they fit a hot, hydrogen-bright source beside a cool star. None of them mentions a change in brightness. Not found in VSX, Gaia's variable-star classes for DR3, Gaia alerts, the copy of the Transient Name Server list at Fink, the Rochester supernova list, an M31 nova table, a symbiotic star database, Skydex, or 13 papers on Andromeda's variables, novae and quasars. SIMBAD and single NEOWISE photos couldn't be checked.
+Together they fit a hot, hydrogen-bright source beside a cool star. None of them mentions a change in brightness. Not found in VSX, Gaia's variable-star classes for DR3, Gaia alerts, the copy of the Transient Name Server list at Fink, the Rochester supernova list, an M31 nova table, a symbiotic star database, Skydex, or 13 papers on Andromeda's variables, novae and quasars. SIMBAD, reached through its mirror at simbad.cfa.harvard.edu, lists it only as the H II region and the Ren et al. star. Single NEOWISE photos couldn't be checked.
 
 **Skydex-worthy?** Yes, as a candidate of unknown type. Nothing has been submitted.
 
