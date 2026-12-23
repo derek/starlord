@@ -45,6 +45,15 @@ RA 9.188586, Dec +40.045474, on the south-west outskirts of Andromeda. Also SDSS
 - In 2016 and 2017, while the visible light was low, WISE saw 42% more light at 4.6 microns and 21% more at 3.4 microns than in the years around. Only 1 of 186 and 6 of 604 neighbours changed as much. The rise shows in the winter and the summer visits alike.
 - A single Palomar season hints at an earlier dip in late 2011. It is only a hint.
 
+**A ZTF fault in early 2024?** [Hunt 5](05-andromeda-star-behind-dust.md)'s star went dark in the same weeks, so we checked. Both lie on ZTF field 695, but on different chips (8 and 11).
+
+- We measured the photos themselves, so a new reference image can't cause the drop.
+- Of 5,097 other stars of similar brightness on the two chip quadrants, none lost half its light between late 2023 and summer 2024 (median 99%, lowest 61%).
+- Our star is just as dark on a second field and chip (1693, chip 16).
+- Afterwards the two went separate ways. In late 2024 ours was back to 46% while the other stayed near 5%. In May 2026 the other was at 44% and ours was not seen.
+
+So a fault is very unlikely, and the shared timing looks like chance. No second telescope confirms our star's 2024 fade: the only other photo we found, from CFHT on 15 December 2025, shows 16 +/- 21% of the expected light. That agrees with the star being missing then, but it is weak. The first fade was seen by Gaia and CFHT.
+
 **What it means:** our best guess is an R Coronae Borealis type star, a carbon-rich giant that puffs out soot, hides behind it and recovers. Its peak brightness fits the few known in M31 (Tang et al. 2013). It is not a vanished star, because it came back.
 
 **The main doubt:** it may be a quasar. Older lists call it a quasar candidate from its colours alone (redshift about 3.4), and Gaia DR4's classifier leans to an active galaxy. A quasar losing more than 95% of its light twice while its infrared light rises would be very unusual: of 1,391 random quasars checked in ZTF after [hunt 5](05-andromeda-star-behind-dust.md), none lost more than half its light within 90 days, as this light did in early 2024. We found no spectrum, and one spectrum would settle it.
