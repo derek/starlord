@@ -33,7 +33,7 @@ At redshift 0.57 the path along the question mark is about 920,000 light-years a
 ## Testing the question mark
 
 - **Two telescopes:** the faint light was measured at 14 spots along the path. It is 3 to 17 times the sky noise in Euclid visible light and 3 to 12 times in infrared H. The Dark Energy Camera shows it too, weakly at some spots. The very tip of the hook is at the limit.
-- **Distances against a control:** 11 unrelated galaxies in the same two fields, measured the same way, gave redshifts from 0.01 to 0.69, and 1 of them fell in 0.54-0.59. Most were much fainter, so this control is a rough one.
+- **Distances against a control:** 11 unrelated galaxies in the same two fields, measured the same way, gave redshifts from 0.01 to 0.69, and 1 of them fell in 0.54-0.59. Most were much fainter, so this control is a rough one. A second control used 12 random galaxies as bright as the south and north ones, elsewhere on the tile: 1 fell in 0.54-0.59 and 2 in the wider 0.50-0.64. So matching rough distances support a link only modestly, and the continuous light between the galaxies is the stronger evidence.
 - **The hook's own distance is not known.** In SPHEREx it is hardly above the noise. Using its catalogue brightness gives 0.39 (0.22-0.50), which disagrees with the galaxies. Our own measurement in eight filters gives nearly the same colours for the hook as for the bridge, and those also fit 0.57, but colours alone allow almost any distance.
 - **Luck:** about 0.12 galaxies this bright are expected within 18" of a random spot. Here there are two, a chance of about 0.6%.
 - **Not a lens or a ghost:** the hook is about 2.5" wide, nothing sits at its centre, and it looks the same in both telescopes.
@@ -43,9 +43,9 @@ At redshift 0.57 the path along the question mark is about 920,000 light-years a
 ## Is it known?
 
 - NED lists all three finalists as plain sources: WISEA J035612.61-540804.1, WISEA J035531.85-534630.3 and WISEA J035539.56-534905.1. No redshifts.
-- The question mark's shape was not found in 171 VizieR tables that cover the spot, the JHMW ring list, the ECLIPSE lens list, 119 Skydex pages on Euclid and mergers, or a web search.
+- The question mark's shape was not found in 171 VizieR tables that cover the spot, the JHMW ring list, the ECLIPSE lens list, the text of all 2,213 Skydex pages (by name and position, 23 Dec 2026), or a web search.
 - The shapes of numbers 2 and 3 were not found in JHMW, ECLIPSE or Skydex.
-- SIMBAD: couldn't check.
+- SIMBAD: couldn't check. It failed on both mirrors, on every try.
 
 ## Tips
 
