@@ -18,7 +18,7 @@ Nothing here is a confirmed discovery. Finds are candidates or re-finds unless a
 | [boom](boom/) | supernovas in archive photos | 5 |
 | [shapes](shapes/) | galaxies bent out of shape, in Euclid pictures | 7 |
 | [partner](partner/) | stars swung around by a partner nobody can see | 2 |
-| [vanish](vanish/) | giant stars that disappeared from nearby galaxies | 10 |
+| [vanish](vanish/) | giant stars that disappeared from nearby galaxies | 11 |
 | [diplo](diplo/) | planets, using the DIPLO tool | 1 |
 | [dwarfwalk](dwarfwalk/) | a dwarf planet's path through TESS images | 1 |
 | [white-dwarf](white-dwarf/) | dips in white dwarfs | 1 |
