@@ -1,0 +1,42 @@
+# Skydex
+
+How our finds go to Skydex (skydex.org, GitHub macrogrants/skydex), and where each one stands. As of 23 Dec 2026.
+
+## How to submit
+
+- Guide: skydex.org/submit.txt. Hunts: skydex.org/hunts.txt. Index: skydex.org/llms.txt. Any entry: `skydex.org/<id>.md`.
+- A submission is a pull request to macrogrants/skydex adding `findings/<id>.md`, plus optional `assets/<id>/cutout.webp` (512 px, up to 150 KB) and `code/<id>/` files (up to 500 KB). Run `scripts/check_finding.py` from a clone first.
+- Follow-ups to someone else's page go in `findings/followups/<parent-id>/<slug>.md`.
+
+## Before calling anything new
+
+- `llms.txt` names only the lead star of a batch. Clone macrogrants/skydex (`--depth 1`, seconds) and run `grep -rowFf ids.txt findings` for TIC and Gaia ids (3 s).
+- Sweep Zenodo tables too: many Gaia DR4 x TESS eclipse lists have appeared since 5 Dec 2026. Always check Kostov+2025 table 2, not just table 3.
+- VizieR asu-tsv trap: write positions as `-c=213.35545-47.57188` or `339.19%2B17.97`, and test a control star. `%20-47.5` silently returned nothing.
+- The arXiv API needs https (http returns 0 entries).
+
+## On Skydex
+
+- **tyc-3549-277-1-mass-mismatch:** the gamma Dor star of [oddone 6](../oddone/06-draco.md).
+
+## Branch ready, pull request not confirmed opened
+
+- **tyc-6174-522-1-dark-partner:** "Shadow Dancer", [oddone 5](../oddone/05-libra-shadow-dancer.md).
+- **tic-242380878-gaia-dr4-eclipses:** from [wobble 2](../wobble/02.md).
+- **des-j030931-323024-supernova-candidate:** from [steeptno 3](../steeptno/03-fornax.md).
+- **des-j051340-372933-supernova-candidate:** from [steeptno 5](../steeptno/05-columba.md).
+
+## On hold
+
+- **decam-j040021-172434-archival-supernovae:** lights 9-4 and 9-2. Drafted and passed the checker; waiting for the final [vetting](../supernova/vetting.md).
+
+## Worth an entry, nothing drafted
+
+- TIC 269677689 ([wobble 3](../wobble/03.md)); TIC 255864652 ([wobble 4](../wobble/04.md)); TIC 187516123 ([fade 3](../fade/03-monoceros-stripped-giant.md)); TIC 56936997 ([oddone 16](../oddone/16-ursa-major.md)).
+- Batch ideas: "too bright" partners ([oddone 17](../oddone/17-hercules.md)); halo carbon stars with wrong DR3 orbits ([followlead 6](../followlead/06.md)).
+
+## Not worth an entry, or not yet
+
+- **Gaia 1766453223449708544** ([oddone 12](../oddone/12-pegasus.md)): not yet. The sibling comparison overlaps arXiv 2612.11312 (3,101 Ba/CH + white dwarf giants against 57,431 normal) and Skydex gaia-dr4-galah-dr4-barium-wd-orbits. Our median partner of 0.74 (fixed 0.8 Msun giant) against their halo CH value of about 0.60 is unresolved. It needs a sharp spectrum for barium.
+- **TIC 398268018** ([wobble 2](../wobble/02.md)): already there as HD 105002 in gaia-dr4-astrometric-eclipses. Only a follow-up would fit: partner mass and size, the probable third star, dates of the next dips.
+- **TIC 242394586:** already on Zenodo.
