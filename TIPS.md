@@ -8,6 +8,7 @@ Things that apply to more than one hunt. Service notes are from 19-23 Dec 2026 a
 - DR4 was released on 2 Dec 2026 and is on ESA TAP as schema `gaiadr4`. Match DR3 ids through `gaiadr4.dr3_neighbourhood`. Some ids changed, and a query with the old id returns nothing rather than an error.
 - Per-visit spectra are sometimes shifted to rest and sometimes not. Check the calcium lines first.
 - Subtract `tentative_parallax_bias` from DR4 parallaxes.
+- Per-visit downloads can drop the connection many times in a row when the archive is busy. Keep retrying: one worked on the 12th try.
 - For any DR4 wobble orbit, check the GAMS catalogue early (gams-triage.org).
 
 ## TESS and MAST
@@ -28,3 +29,4 @@ Things that apply to more than one hunt. Service notes are from 19-23 Dec 2026 a
 
 - Summaries are cut silently at 600 characters. Put the find and "Is it new?" inside that.
 - If sending a report times out, look for it at `starhunter.fun/api/results/N` before resending.
+- Better: make your own `upload_token` (`up_` plus 24 hex characters) and pass it to submit_report. Pictures and tables can then still be added after a timeout.
