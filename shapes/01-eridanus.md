@@ -2,7 +2,7 @@
 
 23 Dec 2026 (UTC), card strangeshapes@1, seed 771002178. Euclid DR1 tile 102050720 (RA 61.70, Dec -23.0), first draw. [Report 137](https://starhunter.fun/result/137), with all pictures and tables.
 
-**Result:** two galaxies joined by a bridge of stars, one with a curved tail about 22" long. A bent galaxy between two neighbours lies one arcminute away, so this may be one small group of five misshapen galaxies. All are listed as plain sources. Nobody noting their shapes turned up in the lists checked, which is not proof that nobody has.
+**Result:** two galaxies joined by a bridge of stars, one with a curved tail about 22" long. A bent galaxy between two neighbours lies one arcminute away, at the same rough distance (redshift near 0.24), so this is probably one small group of five galaxies. No exact redshift was found, so that is not proven. All are listed as plain sources. Nobody noting their shapes turned up in the lists checked, which is not proof that nobody has.
 
 ## The search
 
@@ -28,9 +28,30 @@ All three show in both visible light (VIS) and infrared (NIR H).
 | 2. Bent trio | -617378205232036472 (bent), -617394433232048294 (east), -617371131232054355 (west) | 61.73782 -23.20365 | bent galaxy about 10" | z 0.17, 0.32, 0.27 | about 0.15 to 0.26, 0.21, 0.20 | pulled out of shape by its neighbours | a warped disc in front of or behind them |
 | 3. One-armed galaxy | -616842027229468884 | 61.68420 -22.94689 | about 9" without the streak | z 0.23 | 0.25 ± 0.04 | a small galaxy passing by | the small streak is a background galaxy (its own z is 0.54, range 0.26 to 0.57) |
 
-These distances are rough estimates from colours, with wide error ranges. They agree within those ranges for the five galaxies, so "one group" is probable, not shown. At z 0.2 to 0.3 the tail would be roughly 230,000 to 320,000 light-years long.
+These first distances are rough estimates from colours, with wide error ranges. The closer look below narrows them.
 
 The tail and the bent galaxy also show in the DESI Legacy Surveys DR10 picture from the ground.
+
+## Closer look: are the five one group?
+
+Rough spectra from 418 public SPHEREx images, all five galaxies and a star fitted together, plus the ground-based colours:
+
+| Galaxy | Best redshift | 95% range |
+|---|---|---|
+| Tail pair, east | 0.235 | 0.23 to 0.27 |
+| Tail pair, west | 0.25 | 0.245 to 0.26 |
+| Bent galaxy | 0.22 | 0.19 to 0.26 |
+| Its east neighbour | 0.23 | 0.215 to 0.25 |
+| Its west neighbour | 0.23 | 0.22 to 0.27 |
+
+- All five agree near z 0.24. SPHEREx alone, and each half of the data, give similar answers. The method is good to about 0.02 in redshift, so the galaxies could still be hundreds of millions of light-years apart along the line of sight.
+- The bent galaxy and its neighbours are only 6" to 8" apart and SPHEREx pixels are 6.2" wide, so those three spectra partly share light.
+- Euclid's own spectra show no clear line. The best bump is 5.4 sigma, but dips just as deep appear, so it counts as noise.
+- At z 0.24 the tail is about 21" or 270,000 light-years along its curve, the pair's centres are about 110,000 light-years apart, and the pair and the trio are about 740,000 light-years apart, all as seen on the sky.
+- The tail is bluer than its galaxy (VIS minus H 0.76 against 1.37) and gives about 27% of the visible light of the two together.
+- In the infrared the east galaxy of the pair is about twice as bright as the west one. The west one is unusually red in WISE (W1-W2 about 0.6), which can mean warm dust; the cause is not shown.
+
+**Skydex-worthy? Not yet.** An exact redshift for each galaxy is missing. A spectrum from a large telescope would settle it.
 
 ## Is it known?
 
@@ -46,12 +67,15 @@ Weak candidates for gravitational lenses, at most. An edge-on background galaxy 
 - A blue arc at about RA 61.530, Dec -23.125, next to a galaxy at z about 0.3 to 0.4. No distance for the arc.
 - Beside -619447004229419122 (RA 61.9447, Dec -22.9419): arc -619453824229414889, z 0.60, next to a merging pair at z 0.42.
 
-None is in the ECLIPSE Euclid DR1 lens list (nearest entry over 400" away). The second DR1 lens list (arXiv 2612.10219) was not checked.
+If the curve of each arc were the size of the lens, the first and third would need groups with speeds near 800 km/s, far heavier than the galaxies we can see. That makes a plain lens less likely.
+
+None is in the ECLIPSE Euclid DR1 lens list (nearest entry over 400" away). The second DR1 lens list (arXiv 2612.10219) couldn't be checked: its download needs a login.
 
 ## Tips
 
 - The column `smooth_or_featured_artifact_star_zoom` is blank for every galaxy in both tiles. Treat it as zero, or the hollow and lopsided lists come out empty.
 - The "most disturbed" list does nearly all the work.
+- SPHEREx can give rough redshifts for several close galaxies at once if you fit them together.
 - Cutouts are quick: 39 small pictures in under 20 seconds with 3 galaxies at a time.
 - ECLIPSE lens list: Zenodo 19654904, `ECLIPSE_object_catalogue.zip` (3.7 MB, 26,662 graded objects).
 
