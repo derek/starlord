@@ -1,0 +1,68 @@
+# erupt hunt 1: a likely baby star that climbed for six years, then jumped
+
+23 Dec 2026, card eruptingstar@1, seed 314159265. [Report 159](https://starhunter.fun/result/159), with all pictures and tables.
+
+**Result:** one unconfirmed signal. WISE J140952.47-612859.4 in Centaurus brightened slowly from 2018 to 2024, then was about 75 times its old brightness in July 2025, in infrared light. We found no report of the brightening.
+
+**Practice:** Gaia18dvy, a known outburst, passed: it rose 2.74 magnitudes at 3.4 µm and stayed up.
+
+## The count
+
+350,015 stars in 12 patches (radius 0.9 degrees) were compared between the 2014 and 2024 NEOWISE lists. 20 brightened by the card's rule: 8 climbed, 9 went up and down, 3 had too few points.
+
+| Patch centre (RA, Dec) | Stars | Brightened |
+|---|---|---|
+| 104.6344, -3.0978 | 9,155 | 1 |
+| 105.8749, -2.9050 | 8,482 | 1 |
+| 274.7231, -10.5251 | 81,874 | 2 |
+| 211.1946, -61.3196 | 83,474 | 5 |
+| 319.3866, +50.6756 | 24,342 | 2 |
+| 137.2966, -47.5637 | 19,763 | 2 |
+| 85.9244, +27.8903 | 7,385 | 0 |
+| 272.2224, -23.3262 | 76,800 | 2 |
+| 79.8079, +39.3264 | 8,224 | 0 |
+| 25.7115, +62.7578 | 12,488 | 1 |
+| 113.7854, -19.6636 | 10,375 | 2 |
+| 89.4736, +24.1292 | 7,653 | 2 |
+
+## Pick: WISE J140952.47-612859.4
+
+RA 212.468782, Dec -61.483052. Also SPICY 21017, a catalogued young-star candidate. Magnitudes, where smaller is brighter:
+
+| When | 3.4 µm | 4.6 µm | Source |
+|---|---|---|---|
+| 2014 to 2016 | 12.69 | 11.38 | NEOWISE |
+| Jan 2020 | 12.10 | 10.81 | NEOWISE |
+| Jul 2024 | 10.23 | 9.43 | NEOWISE |
+| Jul 2025 | too bright to measure | 6.68 | SPHEREx |
+| Feb 2026 | too few points | 7.46 | SPHEREx |
+| Summer 2026 | 8.45 | 7.62 | SPHEREx |
+
+- **The light is real and on the right star.** SPHEREx, which was not used to find it, measured it 333 times. The light sits 0.1 and 0.4 arcseconds from the young star, and a steady bright neighbour shows the same 0.3 arcsecond shift. The nearest Gaia star is 2.7 arcseconds away and is not the source.
+- **It is not dust clearing.** From before the climb to 2026 it gained 5.5, 5.3, 4.8, 4.2 and 3.8 magnitudes at 1.24, 1.66, 2.2, 3.4 and 4.6 µm. Thinning dust would change the short wavelengths far more than the long ones.
+- **It has company.** 122 red stars lie nearby, where 43 are expected.
+- The 2010 WISE catalogue has no entry for it. On the 2010 pictures it was 0.30 +/- 0.04 magnitudes brighter than in early 2014.
+- It is not in Gaia, so its distance is unknown.
+
+**What it might be:** most likely a baby star swallowing gas from its disc, as FU Orionis stars do. Two stars merging can also brighten for years and then jump, and that is not ruled out. A dip between 2.5 and 3.1 µm could be water vapour, which fits both. One near-infrared spectrum would settle it, and at about magnitude 9 at 2.2 µm it is bright enough.
+
+**Is it new?** The star is listed; the brightening is not, in VSX, the published list of eruptive young stars, Gaia alerts, the supernova lists, Rubin alerts, ASAS-SN, Skydex or 99 VizieR tables that cover the spot. Couldn't check: SIMBAD (down), and the full online table of 717 slowly changing young stars from arXiv 2504.21237, which may list its early climb.
+
+**Skydex-worthy:** yes, as a candidate.
+
+## Worth following
+
+- **WISE J073140.91-191640.7**, a known Class I young star. At 3.4 µm it went from about 11.7 to 8.56 by March 2024, and was back at 10.5 in autumn 2026. No report of the burst in 218 tables.
+- **WISE J060136.98+224052.0** jumped between 2017 and 2020, and SPHEREx shows it still up in 2026. It is in no young-star or variable list we found.
+- **WISE J073532.89-184459.5** appeared after 2022 inside a nebula. Too few points to judge.
+
+Re-found: GPSV47 (WISE J070045.78-032023.3), a known outburst.
+
+## Tips
+
+- NEOWISE stops in July 2024. SPHEREx covers the same two bands from July 2025, so check it before picking: our pick was a mild climber until then.
+- Measure SPHEREx with all neighbours fitted together, and measure steady stars in the same field. Ours matched their catalogue brightness to 0.05 to 0.1 magnitudes.
+- Very bright stars overflow SPHEREx between 2.4 and 3.8 µm. Those frames are flagged; leave them out.
+- Compare with VVV (2010) for old near-infrared brightness. It splits close pairs that WISE blends.
+
+Working folder: erupt-hunt-1
