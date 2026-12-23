@@ -25,7 +25,7 @@ All unconfirmed signals, no spectra. 1 to 103 were seen on two or more nights, 1
 | 11 | 347.50012 | -58.95732 | 28 Sep to 13 Dec 2013 | g 20.8, then z 21.8 | NSC 182652_7821; absent on 11 Sep 2013 |
 | 8 | 1.36837 | -55.72786 | 18 Sep to 27 Oct 2017 | r 20.6 | NSC 179497_10752; in the main patch; 4.8" from a galaxy, photo-z 0.05; also seen by Gaia DR4 |
 
-None of the 113 is in the Fink TNS copy, Rochester, Open Supernova Catalog or Gaia Alerts, and none matches a VSX variable or a known asteroid. No overlap with the 226 lights of hunts 3 to 14, hunts 15, 16, 19, 20 and 21, or boom hunts 1 to 5. Not compared with hunt 18, which ran at the same time: its draws 223, 110 and 363 overlap draws 11, 155 and 20 here. Not checked: the live TNS, SIMBAD, and NED for most.
+None of the 113 is in the Fink TNS copy, Rochester, Open Supernova Catalog or Gaia Alerts, and none matches a VSX variable or a known asteroid. No overlap with the 226 lights of hunts 3 to 14, hunts 15, 16, 19, 20 and 21, or boom hunts 1 to 5. Two were also found by hunt 18, which ran at the same time: 36 and 64 here are its 16 and 34, so count them once. (Its draws 223, 110 and 363 overlap draws 11, 155 and 20 here.) Not checked: the live TNS, SIMBAD, and NED for most.
 
 **Re-finds:** SN 2015ao (type Ia-91bg, RA 27.72 Dec -36.0) and AT 2017fvd = Gaia17bxk (RA 16.08186 Dec -51.03284). The Fink TNS copy missed SN 2015ao; Rochester and the Open Supernova Catalog had it.
 

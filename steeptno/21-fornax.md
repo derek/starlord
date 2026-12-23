@@ -23,7 +23,7 @@ All unconfirmed signals, no spectra. 1 to 53 were seen on two or more nights, 54
 
 Two more lights were already listed: AT 2019qsv and the type Ia supernova OGLE-2013-SN-126.
 
-None of the 66 is in the Fink TNS copy, Rochester, the Open Supernova Catalog, Gaia Alerts, VSX or B/sn. No overlap with the lights of the earlier hunts or hunts 15, 16 and 19. Not checked: the live TNS, SIMBAD, NED for about 44 lights, and hunts 17, 18 and 20. Another 722 lower-ranked lights were not measured. Nothing sent to Skydex.
+None of the 66 is in the Fink TNS copy, Rochester, the Open Supernova Catalog, Gaia Alerts, VSX or B/sn. No overlap with the lights of the earlier hunts or hunts 15 to 20. Not checked: the live TNS, SIMBAD, and NED for about 44 lights. Another 722 lower-ranked lights were not measured. Nothing sent to Skydex.
 
 ## A slow dot that was only an asteroid
 
