@@ -25,8 +25,8 @@ All three show in both visible light (VIS) and infrared (NIR H).
 | | Euclid object_id | RA, Dec | Size | Distance, Euclid | Distance, Legacy Surveys DR8 | Best guess | Main rival |
 |---|---|---|---|---|---|---|---|
 | 1. Tail pair | -617193679232038887 (west), -617219234232037112 (east) | 61.71937 -23.20389, 61.72192 -23.20371 | tail about 22", centres 8.5" apart | z 0.38 and 0.29, tail 0.28 | 0.32 ± 0.06 and 0.21 ± 0.02 | a close pass | the two only line up by chance; the bridge argues against it |
-| 2. Bent trio | -617378205232036472 (bent), -617394433232048294 (east), -617371131232054355 (west) | 61.73782 -23.20365 | bent galaxy about 11" | z 0.17, 0.32, 0.27 | about 0.15 to 0.26, 0.21, 0.20 | pulled out of shape by its neighbours | a warped disc in front of or behind them |
-| 3. One-armed galaxy | -616842027229468884 | 61.68420 -22.94689 | about 12" | z 0.23 | 0.25 ± 0.04 | a small galaxy passing by | the small streak is a background galaxy (its own z is 0.54, range 0.26 to 0.57) |
+| 2. Bent trio | -617378205232036472 (bent), -617394433232048294 (east), -617371131232054355 (west) | 61.73782 -23.20365 | bent galaxy about 10" | z 0.17, 0.32, 0.27 | about 0.15 to 0.26, 0.21, 0.20 | pulled out of shape by its neighbours | a warped disc in front of or behind them |
+| 3. One-armed galaxy | -616842027229468884 | 61.68420 -22.94689 | about 9" without the streak | z 0.23 | 0.25 ± 0.04 | a small galaxy passing by | the small streak is a background galaxy (its own z is 0.54, range 0.26 to 0.57) |
 
 These distances are rough estimates from colours, with wide error ranges. They agree within those ranges for the five galaxies, so "one group" is probable, not shown. At z 0.2 to 0.3 the tail would be roughly 230,000 to 320,000 light-years long.
 
