@@ -37,7 +37,7 @@ All unconfirmed signals, no spectra. 1 to 81 were seen on two or more nights, 82
 | 5 | 50.46010 | -44.14932 | 6 to 18 Dec 2016 | i 21.1 to 20.8, 2 nights | NSC 166664_10730; 2.7" from a galaxy, photo-z 0.19; absent on 7 Nov 2016 |
 | 1 | 17.00096 | -46.47797 | 30 Aug to 27 Nov 2016 | r 19.2 to 21.9 on 3 nights | NSC 169485_8647; faint source at the same place, so a flaring galaxy core is possible; in Gaia DR3 and DR4 |
 
-None of the 102 is in the Fink TNS copy, Rochester, Open Supernova Catalog, Gaia Alerts, VSX or B/sn. No overlap with the 226 lights of hunts 3 to 14, or with hunts 15, 16 and 21. Light 25 was also found by boom hunt 3 and light 41 by hunt 19. Hunts 17 and 18 were still running, so they are not compared yet. Not checked: the live TNS, SIMBAD, and NED for most.
+None of the 102 is in the Fink TNS copy, Rochester, Open Supernova Catalog, Gaia Alerts, VSX or B/sn. No overlap with the 226 lights of hunts 3 to 14, or with hunts 15, 16 and 21. Light 25 was also found by boom hunt 3 and light 41 by hunt 19. Light 28 was also found by hunt 18 (its 29). No overlap with hunt 17. Not checked: the live TNS, SIMBAD, and NED for most.
 
 **Re-finds:** three more lights are already listed: AT 2016iwn, AT 2017hit (Gaia17cpf) and OGLE15rc (type Ia).
 
