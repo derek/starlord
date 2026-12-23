@@ -62,6 +62,12 @@ RA 11.48525, Dec +41.51699. Also LGGS J004556.44+413101.4, PS1 15782011485235104
 
 So the picture leans towards a dusty star, but a quasar is not ruled out. A proper spectrum would settle it.
 
+### Old photographic plates (added 23 Dec 2026)
+
+- **Harvard plates:** 17,538 exposures cover the spot (1885 to 1989), but the deepest reaches about magnitude 18.3. This star is about 20.4 in visible light, so they can't show it.
+- **Palomar plates:** the star looks normal in October 1953 (red and blue), September 1987 (blue) and October 1993 (near infrared). On the red plate of 27 November 1986 it is weak or missing: fainter than 109 of 111 stars of similar brightness on the same plate.
+- That is a hint of an earlier fade, not a detection. It is one plate out of five, and grain or a flaw could do it. A second photo from 1986 or 1987 would test it.
+
 **Is it new?** The source is in many catalogues, and ZTF's automatic alerts recorded the dimming without a class. We found no report of the sudden fade and return. Not in VSX, SIMBAD, Gaia alerts, Gaia's supernova classes, Skydex, the 2013 Palomar list of R Coronae Borealis stars in Andromeda, or the 2026 ZTF search for vanishing stars (arXiv 2610.30276). NED has only a Spitzer source there. We also asked VizieR in two ways: 265 catalogue tables that cover the star, one at a time (264 gave a complete answer), and 1,249 volumes of five journals. The Transient Name Server and Fink couldn't be checked.
 
 **Skydex-worthy?** Yes, as a candidate. Nothing has been submitted.
