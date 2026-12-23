@@ -22,6 +22,7 @@ Things that apply to more than one hunt. Service notes are from 19-23 Dec 2026 a
 - The CfA VizieR mirror (vizier.cfa.harvard.edu) works when Strasbourg does not.
 - The Exoplanet Archive blocks ADQL CONTAINS(): use a ra/dec BETWEEN box.
 - ZTF: use the SNAD copy when IRSA stalls.
+- Astro Data Lab: when queries fail with "too many clients already", its TAP address (`datalab.noirlab.edu/tap/sync`) has its own connections and can still answer.
 
 ## Star Hunter reports
 

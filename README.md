@@ -7,7 +7,7 @@ Nothing here is a confirmed discovery. Finds are candidates or re-finds unless a
 | Folder | What it looks for | Runs |
 |---|---|---|
 | [oddone](oddone/) | the oddest star in a random patch of sky | 17 |
-| [steeptno](steeptno/) | slow worlds far from the planets' plane; also turned up supernova candidates | 14 |
+| [steeptno](steeptno/) | slow worlds far from the planets' plane; also turned up supernova candidates | 15 |
 | [followlead](followlead/) | follow-ups on leads from earlier hunts | 7 |
 | [wobble](wobble/) | stars that Gaia sees wobble and TESS sees dip | 4 |
 | [quiet-star](quiet-star/) | planets around quiet stars | 4 |
