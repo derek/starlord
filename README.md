@@ -17,6 +17,7 @@ Nothing here is a confirmed discovery. Finds are candidates or re-finds unless a
 | [tesstno](tesstno/) | far movers in TESS images | 3 |
 | [boom](boom/) | supernovas in archive photos | 5 |
 | [shapes](shapes/) | galaxies bent out of shape, in Euclid pictures | 2 |
+| [partner](partner/) | stars swung around by a partner nobody can see | 1 |
 | [diplo](diplo/) | planets, using the DIPLO tool | 1 |
 | [dwarfwalk](dwarfwalk/) | a dwarf planet's path through TESS images | 1 |
 | [white-dwarf](white-dwarf/) | dips in white dwarfs | 1 |
