@@ -1,0 +1,43 @@
+# Merges @derek's note pull requests by itself. It only acts when the branch is in this
+# repository (never a fork) and every changed file is a Markdown note. Anything else, a
+# draft, or a pull request with a conflict waits for a person.
+name: Auto-merge notes
+
+on:
+  pull_request:
+    branches: [main]
+    types: [opened, synchronize, reopened, ready_for_review]
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency: auto-merge-notes-${{ github.event.pull_request.number }}
+
+jobs:
+  merge:
+    if: >-
+      github.event.pull_request.head.repo.full_name == github.repository &&
+      github.event.pull_request.user.login == 'derek' &&
+      !github.event.pull_request.draft
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      REPO: ${{ github.repository }}
+      PR: ${{ github.event.pull_request.number }}
+      SHA: ${{ github.event.pull_request.head.sha }}
+    steps:
+      - name: Merge if only notes changed
+        run: |
+          files=$(gh api --paginate "repos/$REPO/pulls/$PR/files?per_page=100" --jq '.[] | .filename, (.previous_filename // empty)')
+          others=$(grep -v '\.md$' <<< "$files" || true)
+          if [ -z "$files" ] || [ -n "$others" ]; then
+            echo "Not only notes, so leaving this for a person: $others"
+            exit 0
+          fi
+          for try in 1 2 3 4 5; do
+            if gh pr merge "$PR" --repo "$REPO" --merge --match-head-commit "$SHA"; then exit 0; fi
+            sleep 10
+          done
+          echo "::error::Could not merge. If there is a conflict, merge main into the branch and push again."
+          exit 1
