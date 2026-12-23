@@ -56,9 +56,16 @@ Empty places beside it scatter by 12 to 16% on the same photos, so what is left 
 
 **The main doubt:** no spectrum. Gaia DR3 puts it at 49% quasar, 51% star. The rhythm and colours argue against a quasar but don't rule it out.
 
-**An odd coincidence:** the picks of hunts 5, 7 and 8 also went dark between late 2023 and February 2024. Las Cumbres shows this one is real and not a ZTF fault. We can't explain the shared timing beyond chance.
+**An odd coincidence, tested:** the picks of hunts 5, 7 and 8 also went dark between late 2023 and February 2024. A joint test on 23 December 2026 found that all four fades hold up and that the timing needs no shared cause:
 
-**Is it new?** The star isn't: Vilardell et al. 2006 list it as a variable with a period of 80 days (which we don't see), and it is a yellow supergiant candidate in Tranin et al. 2025. We found no report of the fade in 387 of 388 VizieR tables, VSX, a copy of the TNS supernova list or the Skydex website. The live TNS and SIMBAD's paper list weren't checked.
+- **Not a camera fault that we can find.** Hunts 5, 8 and 11 share one ZTF camera quadrant, but Las Cumbres sees all three go dark, and CFHT also sees hunts 5 and 8 dark in December 2025. On that quadrant, 63 other stars of similar colour kept at least 84% of their light.
+- **Hunt 7 is the weak one.** Two short sets of Las Cumbres photos fit its 2024 fade (26 +/- 19% in June, 68 +/- 18% in October), but no other telescope saw it bright just before.
+- **Not a special season.** ZTF alerts show 23 quiet stars toward Andromeda going dark for the first time in six seasons: 9, 2, 7, 4 (2023-24), 0 and 1.
+- **Hunt 8 is not part of the group.** Its fall began in October 2023, and it had gone dark before.
+- **Three in five weeks** (hunts 5, 7 and 11) is between about 2% and 77% likely by chance, depending on how strictly similar stars are counted.
+- **Be careful with the returns.** Hunts 5 and 11 both rise in the May 2026 ZTF photos on the same quadrant. Both need another telescope.
+
+**Is it new?** The star isn't: Vilardell et al. 2006 list it as a variable with a period of 80 days (which we don't see), and it is a yellow supergiant candidate in Tranin et al. 2025. ZTF's automatic alerts recorded it from May 2024 (ZTF24aaogeqv), without a class. We found no report of the fade in 387 of 388 VizieR tables, VSX, a copy of the TNS supernova list or the Skydex website. The live TNS and SIMBAD's paper list weren't checked.
 
 **Skydex-worthy?** Yes, as a candidate. Not submitted.
 
