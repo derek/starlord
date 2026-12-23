@@ -27,6 +27,7 @@ RA 11.14665, Dec +42.01646, in the outer disc of Andromeda. Gaia DR4 gives it a 
 
 | When | Source | Brightness |
 |---|---|---|
+| Oct 1953, red plate | Palomar | unclear: a faint excess at 3.2 times the noise, matched by 11 of 400 empty places |
 | Nov 1986, red plate | Palomar | not there; every comparison star of red magnitude 19.5 to 20.0 is |
 | Sep 1987, blue plate | Palomar | not there; every comparison star of green magnitude 20.0 to 20.5 is |
 | Jan 2002 | XMM optical camera | V 20.1, and bright in ultraviolet |
@@ -53,6 +54,11 @@ As a control, a neighbour 9 arcseconds away stays between red magnitude 19.82 an
 - A far-ultraviolet source in the UVIT survey of Andromeda.
 - ZTF alert ZTF23aavfamc, made automatically because the star is fainter than in ZTF's reference picture.
 
+- Gaia DR3 gives it a 44% chance of being a quasar, but two later studies (Hughes et al. 2022, J-PLUS) class it as a star.
+- APM-North, a list made from the 1950s Palomar plates, has a faint red object 1.7 arcseconds away. Measured directly, the 1953 red plate is too noisy there to say whether the star was present, so it may have existed at a fainter level before 1987.
+
+These come from a second, complete search on 23 Dec 2026: 281 VizieR tables cover this spot, each was asked on its own, and 35 list something here. The one that gave no complete answer is an index of archived spectra and images.
+
 Together they fit a hot, hydrogen-bright source beside a cool star. None of them mentions a change in brightness. Not found in VSX, Gaia's variable-star classes for DR3, Gaia alerts, the copy of the Transient Name Server list at Fink, the Rochester supernova list, an M31 nova table, a symbiotic star database, Skydex, or 13 papers on Andromeda's variables, novae and quasars. SIMBAD and single NEOWISE photos couldn't be checked.
 
 **Skydex-worthy?** Yes, as a candidate of unknown type. Nothing has been submitted.
@@ -65,7 +71,7 @@ M33 Var C (RA 23.39626, Dec +30.60008) is 1.6 magnitudes fainter than in 2010-14
 
 - Look at the old Palomar plates for every faded star. If it is missing there too, it was an outburst, not a star that vanished. Test the plate's depth with nearby stars of known brightness.
 - ZTF's green-light list near magnitude 21.3 only holds the nights when the star looked bright, so it hides fading. Measure on the photos.
-- A VizieR search over all catalogues at once can stop early without saying so. Search the journal tables volume by volume, and test it on a listing you know is there.
+- A VizieR search over all catalogues at once can stop early without saying so. Even a search volume by volume can be cut short. Ask the CDS MOC server which tables cover the star, then query each one alone and check that the answer is complete.
 - Skydex's own checker also queries NED and ZTF alerts. Run it before calling something new.
 - CFHT cut-outs can land on a blank strip between chips. Pick the chip where the star has real pixels.
 
