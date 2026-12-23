@@ -52,7 +52,17 @@ RA 9.188586, Dec +40.045474, on the south-west outskirts of Andromeda. Also SDSS
 - Our star is just as dark on a second field and chip (1693, chip 16).
 - Afterwards the two went separate ways. In late 2024 ours was back to 46% while the other stayed near 5%. In May 2026 the other was at 44% and ours was not seen.
 
-So a fault is very unlikely, and the shared timing looks like chance. No second telescope confirms our star's 2024 fade: the only other photo we found, from CFHT on 15 December 2025, shows 16 +/- 21% of the expected light. That agrees with the star being missing then, but it is weak. The first fade was seen by Gaia and CFHT.
+So a fault is very unlikely. Hunts 8 and [11](11-andromeda-dark-in-weeks.md) then found two more stars toward Andromeda that went dark that season, and hunt 11 tested all four together. Other telescopes saw the fades of hunts 5, 8 and 11, no fault turned up, and similar sudden fades were not unusually common that season. The shared timing looks like chance.
+
+**How sure is the 2024 fade?** Medium. It rests on ZTF, on two chips. Other telescopes fit it, but only weakly:
+
+| When | Telescope | Light, % of normal |
+|---|---|---|
+| 22 Oct 2024 | Las Cumbres, wide filter | 40 +/- 12 (hunt 11's own measurement: 68 +/- 18; ZTF that fortnight: 44 +/- 4 in red) |
+| 13 Jun 2024 | Las Cumbres, red | 26 +/- 19 (hunt 11's measurement; the photos were too poor for ours) |
+| 15 Dec 2025 | CFHT, violet | 16 +/- 21 |
+
+None of them shows how deep the fade went or when it began, and a Las Cumbres photo from 25 October 2023 is too shallow to show the star. The first fade was seen by both Gaia and CFHT. An earlier version of this note said that no second telescope supported the 2024 fade.
 
 **What it means:** our best guess is an R Coronae Borealis type star, a carbon-rich giant that puffs out soot, hides behind it and recovers. Its peak brightness fits the few known in M31 (Tang et al. 2013). It is not a vanished star, because it came back.
 
@@ -60,7 +70,7 @@ So a fault is very unlikely, and the shared timing looks like chance. No second 
 
 **Is it new?** The source isn't. We found no report of the fades: 231 of the 232 VizieR tables that cover the spot gave a complete answer, and VSX, Fink, the supernova lists, the M31 list of Tang et al. and Skydex have nothing. SIMBAD answered once, with nothing within 30 arcseconds, then stopped, so we could not run a control.
 
-**Skydex-worthy?** Yes, as a candidate. An entry is drafted and passes the checker. Not submitted.
+**Skydex-worthy?** Yes, as a candidate. An entry is ready on Derek's fork. The pull request had not been opened when this was written.
 
 ## Runners-up to follow
 
