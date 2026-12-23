@@ -41,9 +41,11 @@ RA 11.255133, Dec +41.755671, in the north-east disc of Andromeda. Also LGGS J00
 | Nov 2023 to Jan 2024 | 21 +/- 4 | 25 +/- 8 |
 | Feb 2024 to Jan 2026 | -1 +/- 1 (not seen) | -2 +/- 2 |
 
-- **A second telescope agrees.** CFHT photos in violet light, against October 2016: 12 +/- 4% in October 2020, 20 +/- 4% in November 2020, 0 +/- 7% in December 2025.
+- **A second telescope agrees.** CFHT photos in violet light, against October 2016: 12 +/- 4% in October 2020, 20 +/- 4% in November 2020, 0 +/- 7% in December 2025. Against photos from 2017 and 2018 instead: 16 to 26% (+/- 10%) in late 2020 and 1 +/- 16% in December 2025.
+- **So does a third.** Las Cumbres, in red light: 67 +/- 9% in late July 2023, -2 +/- 12% on 3 to 11 December 2023, and -17 +/- 9% from August 2024 to December 2025. The last value means no light, with a small background error.
+- **Not a camera fault that we can find.** The picks of hunts 5, 7 and 11 went dark around January 2024, so [hunt 11](11-andromeda-dark-in-weeks.md) tested all four together. This star began to fall in October 2023, two months before the others, and isn't part of that group.
 - Nine neighbours of similar brightness stayed steady, and a second ZTF field and chip shows the same.
-- Three of the drops fell in November or December. That looks like chance: the neighbours did not drop, and the star then stayed dark for many months.
+- Three of the drops came in November or December. Las Cumbres saw the 2023 one too, so it is not a ZTF season effect, and three drops are too few to claim a yearly rhythm.
 - Spitzer catalogues show warm dust at the spot (magnitude 16.05 at 3.6 microns, 13.12 at 8). The half-yearly WISE history is too crowded to use.
 
 **What it means:** our best guess is an R Coronae Borealis type star, a carbon-rich giant that puffs out soot, hides behind it and recovers. Its peak brightness fits the few known in M31 (Tang et al. 2013), and it is not on that list.
