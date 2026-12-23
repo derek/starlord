@@ -4,13 +4,13 @@
 
 **Pick:** the third, Gaia DR3 3873026036644672256 / TIC 63859656 (4.2; the top four are 4.6, 4.2, 4.2, 4.0). The first two have no TESS light curve. A slightly evolved Sun-like star, G 13.2, about 740 pc.
 
-**The orbit is already listed:** DR3 has only an acceleration solution. DR4 has a 2,365 d orbit (e 0.41, a0 2.98 mas, dark-partner speed swing consistent with its spectra, 9.5 +- 2.6 km/s). The public GAMS triage list has it too, and puts the chance that one ordinary star explains it at zero and that a close pair does at 0.85.
+**The orbit is already listed:** DR3 has only an acceleration solution. DR4 has a 2,365 d orbit (e 0.41, a0 2.98 mas) and a matching speed orbit (2,378 d, swing 9.5 +- 2.6 km/s). The public GAMS triage list has it too, and puts the chance that one ordinary star explains it at zero and that a close pair does at 0.85.
 
 **Our refit:** 50 DR4 position visits give P 6.5 yr (95%: 6.1-7.1), e 0.41, i 42, a0 2.99 mas, leftover scatter 0.035 mas. That is a separate fit to the same Gaia data, not independent evidence.
 
 **The partner:** 1.05 Msun (95%: 0.95-1.15, main star taken as 1.05 +- 0.09) if dark. One ordinary star can move the light centre by at most about 1.5 au; 2.24 au is measured. That leaves a heavy white dwarf or a tight pair of red dwarfs of about 0.5 Msun each.
 
-**White dwarf or red-dwarf pair?** A pair should make G - K redder by about 0.035 mag. Against 2,153 similar stars the pick shows -0.008 +- 0.020. Variants of the test run from 0.3 to 2.5 sigma against a pair, mostly about 2. This leans to the white dwarf and does not settle it.
+**White dwarf or red-dwarf pair?** A pair should make G - K redder by about 0.035 mag. Against 2,390 comparison stars the pick shows -0.008 +- 0.020. Variants of the test run from 0.3 to 2.5 sigma against a pair; the main one gives 2.1. This leans to the white dwarf and does not settle it.
 
 **TESS, sectors 45, 46 and 72 (TESS-SPOC full-frame):** no dips (12.6 d, 0.93x flipped); planted 6 Earth radii 17 of 20 found, 5 Earth radii 7 of 20.
 
