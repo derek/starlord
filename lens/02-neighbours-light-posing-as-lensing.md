@@ -57,6 +57,6 @@ Two stars from [hunt 1](01-six-that-brightened-twice.md) also have older bumps: 
 - Compare Pan-STARRS bumps with other stars from the same night. August 2011 had a fault.
 - Gaia light curves come fastest from the bulk files at cdn.gea.esac.esa.int/Gaia/gdr4/Photometry/EpochPhotometry/, reading only the part that holds the star: 240 stars in 3 minutes.
 
-Data: Gaia (ESA), OGLE, ZTF, Pan-STARRS.
+Data: Gaia (ESA), ZTF, Pan-STARRS, and the event lists of the [OGLE Early Warning System](https://ogle.astrouw.edu.pl/ogle4/ews/ews.html) (Udalski et al. 2015, Acta Astronomica 65, 1). No OGLE brightness measurements were used.
 
 Working folder: lens-hunt-2
