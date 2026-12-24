@@ -35,6 +35,7 @@ How our finds go to Skydex (skydex.org, GitHub macrogrants/skydex), and where ea
 - **gaia-dr3-3097448053583557120-transient-gas:** the dead star with gas that came and went, from [crumbs 1](../crumbs/01-gas-that-came-and-went.md).
 - **gaia-dr3-1792962822457594880-iron-gas:** the dead star whose iron gas stayed for three years, from [crumbs 2](../crumbs/02-iron-gas-that-stayed.md).
 - **cwise-j0901-j0635-galactic-band-t-dwarfs:** two likely cold brown dwarfs in the Milky Way band, from [cold 1](../cold/01-two-in-the-milky-way-band.md).
+- **cwise-j055010-091138-orion-t-dwarf:** a likely cold brown dwarf in Orion, near the Milky Way band, from [cold 2](../cold/02-one-more-in-orion.md).
 - **m31-two-symbiotic-stars-bright-1990:** two star pairs in Andromeda that lit up around 1990, from [vanish 15](../vanish/15-andromeda-two-stars-bright-in-1990.md).
 - **wise-j180442-181820-vanished-giant:** the giant that faded for years and came back, from [erupt 7](../erupt/07-sagittarius-giant-that-came-back.md).
 - **wise-j095756-575653-carina-ice-climber:** the ice-wrapped climber of [erupt 8](../erupt/08-carina-seen-through-ice.md).

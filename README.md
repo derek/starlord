@@ -24,7 +24,7 @@ Nothing here is a confirmed discovery. Finds are candidates or re-finds unless a
 | [crumbs](crumbs/) | rocky leftovers on white dwarfs, in DESI and SDSS-V spectra | 2 |
 | [lens](lens/) | stars magnified by something passing in front | 15 |
 | [ejections](ejections/) | giant stars that dim after throwing off gas (a Skydex hunt) | 3 |
-| [cold](cold/) | brown dwarfs: objects too cold to shine, drifting past nearby | 1 |
+| [cold](cold/) | brown dwarfs: objects too cold to shine, drifting past nearby | 2 |
 | [ancient](ancient/) | old stars whose orbits suggest they came from outside, in DESI spectra | 1 |
 | [diplo](diplo/) | planets, using the DIPLO tool | 1 |
 | [dwarfwalk](dwarfwalk/) | a dwarf planet's path through TESS images | 1 |
