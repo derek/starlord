@@ -35,19 +35,29 @@ SPICY 98667 = WISEA J190836.03+084601.0 (RA 287.1502, Dec +8.7670), in the field
 | 2023 to 2024 | NEOWISE | 11.94 |
 | September 2025 to October 2026 | SPHEREx | about 12.0 |
 
-- About 14% of the light is left at 4.6 microns. At 3.4 microns it fell from 11.75 to 15.0 by late 2022, and then showed no clear light.
+- About 14% of the light is left at 4.6 microns. At 3.4 microns it fell from 11.72 to about 14.6 by late 2022, and then showed no clear light. Neighbours blur that light, so the last values are uncertain by up to a magnitude.
 - SPHEREx sees it through frozen carbon dioxide, which takes almost all the light at 4.27 microns.
-- **New?** No report of the fade was found in 189 VizieR tables, VSX, Skydex, OpenAlex, Zenodo, several papers or web searches. SIMBAD was down. The UKIDSS archive, the full table of arXiv 2504.21237 and arXiv 2501.03929 were not checked.
+- **New?** No report of the fade was found in 189 VizieR tables, VSX, Skydex, OpenAlex, Zenodo, several papers or web searches. SIMBAD lists it as a young star candidate, but its list of papers did not load. The full table of arXiv 2504.21237 was not checked.
 
 ## The closer look
 
 | Idea | Test | Result |
 |---|---|---|
-| Thick new dust in front | fade by colour | **Fits.** The 3.4 micron fade is 1.17 to 1.43 times the 4.6 micron fade; dust gives 1.3 to 1.5. It needs at least 45 to 80 magnitudes in visible light, which is a lot in two years |
-| A burst of gas falling onto the star has ended | none that separates it from dust | **Open** |
+| Thick new dust in front | fade by colour, light left from 3.75 to 5 microns | **Fits, but so does cooling.** The 3.4 micron fade is 1.17 to 1.43 times the 4.6 micron fade; dust gives 1.3 to 1.5. It needs about 45 to 80 magnitudes in visible light, which is a lot in two years |
+| A burst of gas falling onto the star has ended | the same colours, for a source that cools | **Fits as well.** Cooling gives 1.4 |
 | A measuring fault | 460 neighbour stars, empty spots, a second telescope | **Excluded.** No neighbour changed by more than 0.20 magnitudes from 2014 to 2024 |
 | A nova or a pulsating giant | length of the bright spell, and no return | **Weak.** It was bright for 17 years and stays down |
 | An old, dusty star | needs a spectrum | **Not fully excluded** |
+
+## The second look, same day
+
+- **The first version leaned too much on the colours.** A star that cools after a burst reddens just as dust would, so the colour test can't choose. The first version also put the light left at 3.4 microns too low: the honest limit is magnitude 13.7, not 15.9.
+- **Same spot:** the light that is left comes from within about 0.2 arcsec of the bright source, so it is probably the star itself.
+- **Earlier flickering:** from 2014 to early 2021 the 3.4 micron light changed 0.90 times as much as the 4.6 micron light (90% range 0.75 to 1.12). Dust would give 1.3 to 1.5, so the star itself was varying.
+- **Near-infrared light to one side:** in 2008 UKIDSS saw it 0.55 arcsec north of the Spitzer star. None of 68 other stars is as far off. It may be light scattered off a cavity in the cloud, or another star in line.
+- **Ice:** the frozen carbon dioxide is deep enough for tens of magnitudes of cold dust. Without a spectrum from before the fade, nobody can say if any of it is new.
+- **Other pictures:** apart from SPHEREx, no archive searched has a useful picture from after 2022. UKIDSS looked only once, in April 2008.
+- **Watching it:** passing dust should clear within years and let it brighten and turn bluer. A finished burst should leave it faint until the next one. SPHEREx passes about twice a year.
 
 - **Weak points:** no spectrum, a crowded field for the wide pixels of SPHEREx, and leftover light that may belong to a separate steady source.
 - **What would settle it:** an infrared spectrum, and brightness from 5 to 30 microns.
@@ -71,6 +81,10 @@ None of these was studied in depth.
 - RA 286.8859, Dec +6.2871: a hot star whose glow faded from 2010 to 2021.
 
 ## Tips
+
+- A fade ratio between 3.4 and 4.6 microns can't tell dust from cooling: both give about 1.4. Compare it with the star's earlier flickering, and look for ice or longer wavelengths.
+- In a crowded field, test a faint limit by fitting empty places nearby. Here it moved the limit by two magnitudes.
+- Compare UKIDSS and Spitzer positions. An offset shows scattered light or a second star.
 
 - Random Andromeda patches are nearly used up. The Spitzer comparison gives ten more years than WISE alone.
 - Group NEOWISE visits by half year with care: rounding can merge two visits into one.
