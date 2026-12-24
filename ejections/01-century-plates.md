@@ -33,9 +33,20 @@ Gaia DR3 6055427493901807104, RA 191.067241, Dec -61.939220. Type M2 Ia-Iab with
 - In Gaia's spectrum the partner supplies about 77% of the light at 390-430 nm and 48% at 430-470 nm. Hiding it would dim the star by 0.4 to 0.7 mag at 390-500 nm, and a bit more on plates that also see shorter wavelengths.
 - If both fades are eclipses, the period is 50.9 years (50.8 to 51.0). The next would start about 2032.2.
 
-**Not proven:** only two fades, no orbit, and no colour or spectrum from inside a fade. A dust cloud or disc could also do it. Plates are nearly missing from 1954 to 1969.
+### Closer look, 24 Dec 2026
 
-**Is it new?** VSX lists only a 160-day semiregular variable. 205 VizieR tables, the 2020 list of red supergiants with B stars, and a 2026 talk on such pairs mention no eclipse. Couldn't check: SIMBAD, ASAS-SN, and Astronomy & Astrophysics 705, A187.
+| Test | Result | Effect |
+|---|---|---|
+| Red-sensitive plates, 1982-84 fade | 0.19 +- 0.05 mag dimmer; 12 comparison stars -0.08 to +0.09. Ordinary dust would give about 0.5, a hidden partner about 0.1 | stronger |
+| Gaia DR4 speeds, 60 visits in 2014-20 | drift +0.39 +- 0.16 km/s per year. A simple circular orbit (assumed 15 and 10 Suns) predicts about -0.5, but 22 of 52 similar stars drift as much | no answer |
+| A third fade after 1989 | none in Gaia DR4 (143 visits, 2014-20), AAVSO or ASAS-3. An eclipse would change V by only 0.03 mag and Gaia BP by 0.1, so these mostly rule out dust fades | weak test |
+| Blue checks after 1989 | Tycho 1990-93, APASS and the Gaia 2014-17 spectrum look normal | agrees |
+
+The European Southern Observatory's archive shows another team measured the pair with VLTI/GRAVITY four times in 2026.
+
+**Not proven:** only two fades, no orbit, and no spectrum from inside a fade. A disc or dust that hides only the partner could also do it. Plates are nearly missing from 1954 to 1969.
+
+**Is it new?** VSX lists only a 160-day semiregular variable. 205 VizieR tables, the 2020 list of red supergiants with B stars, and a 2026 talk on such pairs mention no eclipse. Couldn't check (SIMBAD tried again on 24 Dec): SIMBAD, ASAS-SN, and Astronomy & Astrophysics 705, A187.
 
 ## Second lead: IRAS 12515-6241
 
@@ -52,5 +63,7 @@ Gaia DR3 5863019556117407744. One smooth fade of about 1 mag from 1933 to 1942, 
 - Remove a constant offset per plate series, and distrust any fade seen in only one series.
 - Compare red neighbours too: a plate's colour response can fake a fade in a red star.
 - Before calling a supergiant's fade an ejection, look for extra blue light in its Gaia spectrum. A hidden hot partner gives an eclipse.
+- Bright stars are saturated on plates. Image size, calibrated with similar stars on the same plate, still gives a brightness.
+- Before saying a survey shows no eclipse, work out how deep the eclipse would be in that survey's colour.
 
 Working folder: ejections-hunt-1.
