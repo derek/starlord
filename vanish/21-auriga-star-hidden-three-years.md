@@ -60,7 +60,7 @@ The strongest ordinary explanations were tested with public data.
 - **New clue:** the star was 1.6 to 2.4 times brighter in six sky survey photos from 1953 to 1996 than in 2010 to 2014. Each photo was checked against 416 to 564 stars. So its "usual" light of the 2010s was already low.
 - **Best guess now:** thick dust, perhaps the raised edge of its own disc, hid the star and is now thinning. The leftover light may be scattered by icy dust farther out.
 - **Rhythm:** no repeating period showed up in both data sets tried (Gaia with ZTF photos, and ZTF alerts).
-- **Still missing:** a spectrum. None was found in SDSS, and LAMOST lists could not be read. The returning 3 micron readings all come from one day. The date of the drop after 1996 is unknown.
+- **Still missing:** a spectrum. None was found in SDSS or in the LAMOST DR5 list, and DESI could not be checked. The returning 3 micron readings all come from one day. The date of the drop after 1996 is unknown.
 
 We acknowledge ESA Gaia and DPAC. The Digitized Sky Surveys were produced at the Space Telescope Science Institute under U.S. Government grant NAG W-2166.
 
