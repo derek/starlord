@@ -30,6 +30,8 @@ Things that apply to more than one hunt. Service notes are from 19-23 Dec 2026 a
 - A single long-period dip in TESS can be tested in seconds: fold ZTF on Gaia's orbital period around it (wobble hunt 8).
 - VizieR: send at most 100 star ids per request. Lists of 400 silently returned almost nothing.
 - Astro Data Lab: when queries fail with "too many clients already", its TAP address (`datalab.noirlab.edu/tap/sync`) has its own connections and can still answer.
+- Data Lab fully down: read DESI DR1 columns straight from `data.desi.lbl.gov` with HTTP range requests (ancient hunt 2).
+- ESA Gaia uploads: put the uploaded star in the POINT and the Gaia star in the CIRCLE. The other way round times out (ancient hunt 2).
 - NEOWISE histories: when IRSA drops connections, the public Amazon copy gives whole patches in seconds.
 - Redshifts from weak lines in Euclid spectra: repeat the search with 1,000 made-up line lists, and check each exposure on its own. In bulk, the real lines did no better than the made-up ones (shapes hunt 10).
 - SPHEREx picture lists: when IRSA is down, list the file names on the public Amazon copy and read only the start of each file for its position and date (erupt hunt 17).
