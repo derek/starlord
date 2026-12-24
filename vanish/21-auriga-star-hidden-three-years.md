@@ -36,7 +36,7 @@ Gaia DR3 203574272944403072 = IPHAS J044543.79+420425.8 = ZTF17aaannrp, in Aurig
 | late August and September 2026 | SPHEREx, 0.8 to 5 microns | 44 to 80% |
 
 - **Not thin dust:** dust that leaves 12% of red light would leave over 75% at 2.2 microns. Only 22% was left.
-- **A hint of ice:** the light dips at 3 microns, where water ice absorbs. The dip is 51% deep while the star is faint and 14% while it returns. A steady neighbour in the same photos shows no dip.
+- **A hint of ice** (see the closer look for where it sits)**:** the light dips at 3 microns, where water ice absorbs. The dip is 51% deep while the star is faint and 14% while it returns. A steady neighbour in the same photos shows no dip.
 - **Is it real?** ZTF, NEOWISE and SPHEREx all saw it. A neighbour star 2 arcsec away stayed level in the same ZTF photos.
 - **Best guess:** something opaque or made of large grains, such as the raised edge of the star's own disc, moved in front of the star and its hot inner dust.
 - **New?** Listed as an emission-line star, as variable, and as a possible member of the cluster FSR 0717. No report of the long fade was found in 222 VizieR tables, VSX, the Gaia alerts, Skydex, arXiv or web searches. SIMBAD was down, and the live supernova list wasn't checked.
@@ -44,7 +44,25 @@ Gaia DR3 203574272944403072 = IPHAS J044543.79+420425.8 = ZTF17aaannrp, in Aurig
 
 A Skydex entry is ready as a candidate.
 
-We acknowledge ESA Gaia and DPAC.
+## A closer look (same day)
+
+The strongest ordinary explanations were tested with public data.
+
+| Idea | Test | Result |
+|---|---|---|
+| Something moved off the star | colour of the light that came back by September 2026 | **Stronger.** 17% came back in red light and 57% at 4.9 microns. That fits about half the light seen through thin ordinary dust (A_V 1.6 ± 0.2) |
+| The star's infall switched off | same | **Weaker.** Returning light is reddened as dust would do, and the star itself was hidden, not only its glow |
+| Thin dust caused the whole fade | light left at 2.2 microns | **Excluded** |
+| A cool star behind it makes the leftover light | shape of the leftover light | **Weaker**, not excluded |
+| The 3 micron dip is a measuring fault | nine refits, 19 neighbours, 5 empty spots | **Weaker.** It stayed in every refit, and the clean neighbours show none |
+| The ice is in the thing that hid the star | dip in the returning light alone | **Weaker.** The missing light at 3 microns is the same while hidden and while returning (0.47 and 0.42 mJy). The returned light alone shows a dip of -1% (95% range -7 to 10%) |
+
+- **New clue:** the star was 1.6 to 2.4 times brighter in six sky survey photos from 1953 to 1996 than in 2010 to 2014. Each photo was checked against 416 to 564 stars. So its "usual" light of the 2010s was already low.
+- **Best guess now:** thick dust, perhaps the raised edge of its own disc, hid the star and is now thinning. The leftover light may be scattered by icy dust farther out.
+- **Rhythm:** no repeating period showed up in both data sets tried (Gaia with ZTF photos, and ZTF alerts).
+- **Still missing:** a spectrum. None was found in SDSS, and LAMOST lists could not be read. The returning 3 micron readings all come from one day. The date of the drop after 1996 is unknown.
+
+We acknowledge ESA Gaia and DPAC. The Digitized Sky Surveys were produced at the Space Telescope Science Institute under U.S. Government grant NAG W-2166.
 
 ## Infrared fade search, continued
 
@@ -61,4 +79,6 @@ We acknowledge ESA Gaia and DPAC.
 
 - Fit close neighbours together with the star. Here a level star 2 arcsec away would have hidden most of the fade.
 - Compare SPHEREx with a sharper telescope at one shared colour. That shows how much haze its big pixels add.
+- When a star comes back, take the faint light off the returning light. The difference shows the colour of what is leaving, and steady haze cancels.
+- Old sky survey scans at STScI take seconds to measure. Add up each comparison star's blended light first, or close neighbours fake a brightening.
 - Look at SPHEREx's shape near 3 microns, not only the averages. Ice shows there.
