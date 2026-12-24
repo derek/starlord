@@ -50,6 +50,7 @@ How our finds go to Skydex (skydex.org, GitHub macrogrants/skydex), and where ea
 
 ## Not worth an entry, or not yet
 
+- **WISE J191611.61+101906.42** ([erupt 11](../erupt/11-aquila-lit-up-while-wise-slept.md)): not yet. Clearing dust isn't ruled out; a near-infrared spectrum would settle it. **WISE J224725.69+590537.71** from the same hunt: not yet. It may be on the 717-star list of arXiv 2504.21237, which couldn't be checked.
 - **Gaia 1766453223449708544** ([oddone 12](../oddone/12-pegasus.md)): not yet. The sibling comparison overlaps arXiv 2612.11312 (3,101 Ba/CH + white dwarf giants against 57,431 normal) and Skydex gaia-dr4-galah-dr4-barium-wd-orbits. Our median partner of 0.74 (fixed 0.8 Msun giant) against their halo CH value of about 0.60 is unresolved. It needs a sharp spectrum for barium.
 - **TIC 398268018** ([wobble 2](../wobble/02.md)): already there as HD 105002 in gaia-dr4-astrometric-eclipses. Only a follow-up would fit: partner mass and size, the probable third star, dates of the next dips.
 - **TIC 242394586:** already on Zenodo.
