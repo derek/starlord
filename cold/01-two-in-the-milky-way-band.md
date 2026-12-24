@@ -39,9 +39,11 @@ Types and distances come from colours and brightness, not from a proper spectrum
 
 CWISE J053046.20+440849.2 moves 1.4" a year and looked new until the 20-parsec census turned out to list it.
 
-## Open lead
+## Open leads
 
 CWISE J045232.51+342106.7 in Auriga (W2 14.96, W1-W2 1.54) moves 0.25" a year and its light shifts in the WISE pictures. It is not in the brown dwarf lists we checked, and 185 of 186 VizieR tables answered with nothing beyond general sky surveys. SPHEREx sees it (about 8σ) but fits every type from T5 to Y about equally well, and Pan-STARRS shows nothing at the exact place. No blank-spot test was finished, so it is not a pick.
+
+CWISE J095524.08-671923.3 in Carina (W2 16.15, W1-W2 1.49) turned up at the very end. It moves too, about 0.36" a year. Only the quick comparison with known lists was done.
 
 ## Tips
 
