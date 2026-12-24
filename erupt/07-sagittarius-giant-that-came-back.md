@@ -1,0 +1,83 @@
+# erupt hunt 7: a giant star in Sagittarius that lost over 99% of its light, then got it back
+
+24 Dec 2026, card eruptingstar@1, seed 745616767. [Report 180](https://starhunter.fun/result/180), with all pictures and tables.
+
+**Result:** one unconfirmed signal, and it is not a baby star. WISE J180442.80-181820.8 looks like a red giant. It was normal until May 2012, nearly gone by April 2014, and back to normal by September 2020. We found no report of it. It came from a bonus search, not from the 12 seeded patches.
+
+**Practice:** Gaia18dvy, a known outburst, passed: it rose 2.74 magnitudes at 3.4 µm and stayed up.
+
+## The count
+
+This run took only the half of the Milky Way at Galactic longitudes 0° to 180°; hunt 8 took the other half. Draws outside that half, or in patches searched before, were skipped.
+
+| | 12 patches | 179 bonus patches |
+|---|---|---|
+| Stars compared, 2014 against 2024 | 343,605 | 6,257,770 |
+| Brightened by the card's rule | 19 | 282 |
+| Climbed | 6 | 108 |
+| Up and down | 6 | 121 |
+| Flat | 2 | 24 |
+| Too few readings | 5 | 29 |
+
+| Patch centre (RA, Dec) | Stars | Brightened |
+|---|---|---|
+| 318.777, +45.425 | 14,484 | 0 |
+| 296.946, +30.165 | 40,396 | 0 |
+| 348.871, +60.348 | 18,598 | 2 |
+| 12.567, +64.099 | 13,267 | 0 |
+| 342.597, +58.166 | 18,167 | 1 |
+| 295.714, +28.112 | 38,425 | 0 |
+| 264.771, -26.728 | 81,053 | 0 |
+| 349.147, +61.841 | 18,321 | 11 |
+| 67.656, +46.125 | 7,550 | 0 |
+| 72.549, +45.524 | 7,888 | 1 |
+| 286.968, +7.481 | 76,381 | 4 |
+| 62.692, +50.749 | 9,075 | 0 |
+
+## Pick: WISE J180442.80-181820.8
+
+RA 271.178317, Dec -18.305774. How far below its normal brightness it was, in magnitudes:
+
+| When | Fainter by | Source |
+|---|---|---|
+| 1998 to May 2012 | 0 | DENIS, 2MASS, WISE, Pan-STARRS |
+| April 2013 | 1.1 to 1.3 | Pan-STARRS (z, y) |
+| July 2013 | 2.3 | Pan-STARRS (i) |
+| April 2014 | 5.0 | Pan-STARRS (y) |
+| Mid 2016 | 4.9 at 2.15 µm | VISTA |
+| Mid 2017 | 5.78, 5.78 and 5.76 at 1.25, 1.65 and 2.15 µm | VISTA |
+| April 2019 | 5.4 at 2.15 µm | VISTA |
+| September 2019 | 2.8 at 3.4 µm | NEOWISE |
+| March 2020 | 0.7 at 3.4 µm | NEOWISE |
+| Since September 2020 | 0 | NEOWISE, ZTF |
+
+- **The fade is real.** Pan-STARRS, VISTA and ZTF were not used to find it, and all show it. Eight neighbours in the same VISTA pictures stayed steady to 0.034 magnitudes.
+- **It has no colour.** The star lost the same factor, about 200, at three infrared wavelengths. Ordinary space dust that takes 5.8 magnitudes at 2.15 µm would take about 15 at 1.25 µm.
+- **It is not a pulsating or dust-making giant.** It was steady before and after, and shows no glow of warm dust.
+
+**What it might be:** something large and opaque passing in front, perhaps a dusty disc around a companion. Gaia17bpp (arXiv 2306.12409) is the closest known case: 4.5 magnitudes for over 6.5 years. The giant label rests on colours, and the distance is unknown because Gaia has no entry at its place.
+
+**Is it new?** It is in ordinary star catalogues, in a machine-made list of young star candidates, and as the unclassified alert ZTF20abemyzw from its return. The dimming is not in VSX, the supernova lists, Skydex, 160 VizieR tables that cover the spot, or the titles of papers that cite Gaia17bpp. Couldn't check: SIMBAD (no answer). There is no SPHEREx spectrum, because IRSA kept dropping connections.
+
+**Skydex-worthy:** yes, as a candidate.
+
+## Worth following
+
+Not in VSX, and we found no report of the brightening. No SPHEREx check yet.
+
+- **WISE J205103.98+445912.5**, a listed young star near the Pelican nebula, jumped 2 magnitudes in 2019 and was still up in 2024. 35 red stars nearby, where 8 are usual. The best possible outburst of this run; 226 VizieR tables checked.
+- **WISE J043619.25+510754.9** jumped 2 magnitudes in 2018 to 2019 and was still up in 2024.
+- **WISE J191606.90+111738.5** (SPICY 100231) has climbed steeply since 2022.
+- **WISE J193144.88+201950.0** (SPICY 104231) has climbed steadily since 2017.
+- **WISE J213747.16+550809.2** climbed from 2017 to 2020 and has stayed up.
+
+Re-found: V1298 Cep, the best of the 12 seeded patches (WISE J231038.74+613517.8). Its outburst was published a week earlier (arXiv 2612.28744). Also Gaia17bxh.
+
+## Tips
+
+- Compare 2024 with 2010 as well as 2014. A star that is as bright now as in 2010 has come back from a fade, not erupted.
+- When IRSA is slow, the yearly star lists on Amazon give full histories for every star in minutes.
+- Search the ZTF or AT name of a riser before deep checks. That found the V1298 Cep paper.
+- Nearly every patch with longitude 0° to 180° has now been searched.
+
+Working folder: erupt-hunt-7
