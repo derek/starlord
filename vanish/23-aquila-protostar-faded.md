@@ -37,7 +37,8 @@ SPICY 98667 = WISEA J190836.03+084601.0 (RA 287.1502, Dec +8.7670), in the field
 
 - About 14% of the light is left at 4.6 microns. At 3.4 microns it fell from 11.72 to about 14.6 by late 2022, and then showed no clear light. Neighbours blur that light, so the last values are uncertain by up to a magnitude.
 - SPHEREx sees it through frozen carbon dioxide, which takes almost all the light at 4.27 microns.
-- **New?** No report of the fade was found in 189 VizieR tables, VSX, Skydex, OpenAlex, Zenodo, several papers or web searches. SIMBAD lists it as a young star candidate, but its list of papers did not load. The full table of arXiv 2504.21237 was not checked.
+- **New?** No report of the fade was found in 189 VizieR tables, VSX, Skydex, OpenAlex, Zenodo, several papers or web searches. SIMBAD lists it as a young star candidate, with three papers from 2008, 2015 and 2021, none on a fade. Not checked: the full table of arXiv 2504.21237 and the unpublished candidate list behind arXiv 2311.18187.
+- **Fresh check:** a separate look at the raw data, not told the conclusion, measured the same fade and could not explain it away. It left the same two causes open.
 
 ## The closer look
 
