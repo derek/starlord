@@ -31,6 +31,7 @@ Things that apply to more than one hunt. Service notes are from 19-23 Dec 2026 a
 - Astro Data Lab: when queries fail with "too many clients already", its TAP address (`datalab.noirlab.edu/tap/sync`) has its own connections and can still answer.
 - NEOWISE histories: when IRSA drops connections, the public Amazon copy gives whole patches in seconds.
 - Redshifts from weak lines in Euclid spectra: repeat the search with 1,000 made-up line lists, and check each exposure on its own. In bulk, the real lines did no better than the made-up ones (shapes hunt 10).
+- SPHEREx picture lists: when IRSA is down, list the file names on the public Amazon copy and read only the start of each file for its position and date (erupt hunt 17).
 - SPHEREx spectra dip falsely near 3.42 µm in every star we fitted. Leave that point out.
 - Gaia alerts: `gsaweb.ast.cam.ac.uk/alerts/alert/<name>/lightcurve.csv` gives an alert's whole light curve. Using it needs their acknowledgement line.
 - Test every catalogue lookup on a star you know is listed. A mistake in ours returned "not listed" for everything in SPICY (erupt hunts 6 and 8).
