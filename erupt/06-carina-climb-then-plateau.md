@@ -61,7 +61,7 @@ RA 158.032534, Dec -58.042673, young star candidate SPICY 7148. Magnitudes, wher
 
 ## Worth following
 
-None of these is in VSX, SPICY or the published list of eruptive young stars.
+None of these is in VSX or the published list of eruptive young stars. Correction, 24 Dec 2026: this note first said that none was in SPICY either. Four are young star candidates there: J192022.03 is SPICY 101038, J202451.43 is SPICY 109473, J091042.28 is SPICY 3770 and J084345.30 is SPICY 679. A mistake in our lookup had hidden them.
 
 - **WISE J200139.77+273344.8**, the best of the 12 seeded patches, was flat until 2021 and has gained 1.6 magnitudes at 4.6 µm. Still up in SPHEREx in autumn 2026.
 - **WISE J192022.03+145340.1** was flat until 2020, then gained 2.5 magnitudes at 3.4 µm. Level in SPHEREx.
