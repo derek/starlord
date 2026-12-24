@@ -45,6 +45,7 @@ How our finds go to Skydex (skydex.org, GitHub macrogrants/skydex), and where ea
 - **2mass-j20500940-4426522-outburst-ended:** a baby star near the Pelican Nebula whose outburst seems to be over, from [vanish 22](../vanish/22-pelican-baby-star-outburst-over.md).
 - **sage-j053703-681317-lmc-protostar-outburst:** a baby star that flared up in the Large Magellanic Cloud, from [erupt 15](../erupt/15-magellanic-baby-star-outburst.md).
 - **wise-j161946-492722-infrared-microlensing:** the giant behind dust that was probably magnified, from [lens 13](../lens/13-a-giant-behind-the-dust.md).
+- **tic-322159738-triply-eclipsing:** two touching stars that a third star hides every 155 days, from [wobble 8](../wobble/08.md).
 
 ## On hold
 

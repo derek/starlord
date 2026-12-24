@@ -9,7 +9,7 @@ Nothing here is a confirmed discovery. Finds are candidates or re-finds unless a
 | [oddone](oddone/) | the oddest star in a random patch of sky | 20 |
 | [steeptno](steeptno/) | slow worlds far from the planets' plane; also turned up supernova candidates | 21 |
 | [followlead](followlead/) | follow-ups on leads from earlier hunts | 8 |
-| [wobble](wobble/) | stars that Gaia sees wobble and TESS sees dip | 7 |
+| [wobble](wobble/) | stars that Gaia sees wobble and TESS sees dip | 8 |
 | [quiet-star](quiet-star/) | planets around quiet stars | 4 |
 | [fade](fade/) | stars that fade | 3 |
 | [fresh-star](fresh-star/) | planets around stars with no known candidates | 3 |

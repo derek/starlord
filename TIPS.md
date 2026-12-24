@@ -25,7 +25,8 @@ Things that apply to more than one hunt. Service notes are from 19-23 Dec 2026 a
 - CDS SIMBAD was down or refused throughout. The CfA copy worked only once.
 - The CfA VizieR mirror (vizier.cfa.harvard.edu) works when Strasbourg does not.
 - The Exoplanet Archive blocks ADQL CONTAINS(): use a ra/dec BETWEEN box.
-- ZTF: use the SNAD copy when IRSA stalls.
+- ZTF: use the SNAD copy when IRSA stalls. `db.ztf.snad.space/api/v3/data/latest/circle/full/json?ra=..&dec=..&radius_arcsec=2` gives a star's whole history.
+- A single long-period dip in TESS can be tested in seconds: fold ZTF on Gaia's orbital period around it (wobble hunt 8).
 - VizieR: send at most 100 star ids per request. Lists of 400 silently returned almost nothing.
 - Astro Data Lab: when queries fail with "too many clients already", its TAP address (`datalab.noirlab.edu/tap/sync`) has its own connections and can still answer.
 - NEOWISE histories: when IRSA drops connections, the public Amazon copy gives whole patches in seconds.
