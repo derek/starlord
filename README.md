@@ -11,7 +11,7 @@ Nothing here is a confirmed discovery. Finds are candidates or re-finds unless a
 | [followlead](followlead/) | follow-ups on leads from earlier hunts | 8 |
 | [wobble](wobble/) | stars that Gaia sees wobble and TESS sees dip | 8 |
 | [quiet-star](quiet-star/) | planets around quiet stars | 4 |
-| [fade](fade/) | stars that fade | 3 |
+| [fade](fade/) | stars that fade | 4 |
 | [fresh-star](fresh-star/) | planets around stars with no known candidates | 3 |
 | [losttno](losttno/) | lost objects beyond Neptune | 3 |
 | [tesstno](tesstno/) | far movers in TESS images | 3 |
