@@ -22,6 +22,7 @@ Nothing here is a confirmed discovery. Finds are candidates or re-finds unless a
 | [erupt](erupt/) | baby stars that suddenly brighten, along the Milky Way | 6 |
 | [lens](lens/) | stars magnified by something passing in front, from Gaia's list | 1 |
 | [ejections](ejections/) | giant stars that dim after throwing off gas (a Skydex hunt) | 1 |
+| [ancient](ancient/) | old stars whose orbits suggest they came from outside, in DESI spectra | 1 |
 | [diplo](diplo/) | planets, using the DIPLO tool | 1 |
 | [dwarfwalk](dwarfwalk/) | a dwarf planet's path through TESS images | 1 |
 | [white-dwarf](white-dwarf/) | dips in white dwarfs | 1 |
