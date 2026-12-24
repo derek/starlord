@@ -39,16 +39,34 @@ RA 212.468782, Dec -61.483052. Also SPICY 21017, a catalogued young-star candida
 | Summer 2026 | 8.45 | 7.62 | SPHEREx |
 
 - **The light is real and on the right star.** SPHEREx, which was not used to find it, measured it 333 times. The light sits 0.1 and 0.4 arcseconds from the young star, and a steady bright neighbour shows the same 0.3 arcsecond shift. The nearest Gaia star is 2.7 arcseconds away and is not the source.
-- **It is not dust clearing.** From before the climb to 2026 it gained 5.5, 5.3, 4.8, 4.2 and 3.8 magnitudes at 1.24, 1.66, 2.2, 3.4 and 4.6 µm. Thinning dust would change the short wavelengths far more than the long ones.
+- **It is not dust clearing.** From before the climb to 2026 it gained 5.7, 5.4, 4.8, 4.2 and 3.8 magnitudes at 1.24, 1.66, 2.2, 3.4 and 4.6 µm. Thinning dust would change the short wavelengths far more than the long ones.
 - **It has company.** 122 red stars lie nearby, where 43 are expected.
 - The 2010 WISE catalogue has no entry for it. On the 2010 pictures it was 0.30 +/- 0.04 magnitudes brighter than in early 2014.
 - It is not in Gaia, so its distance is unknown.
 
-**What it might be:** most likely a baby star swallowing gas from its disc, as FU Orionis stars do. Two stars merging can also brighten for years and then jump, and that is not ruled out. A dip between 2.5 and 3.1 µm could be water vapour, which fits both. One near-infrared spectrum would settle it, and at about magnitude 9 at 2.2 µm it is bright enough.
+**What it might be:** most likely a baby star swallowing gas from its disc, as FU Orionis stars do. Two stars merging can also brighten for years and then jump; the closer look below finds that unlikely, but not excluded. A dip between 2.5 and 3.1 µm could be water vapour, which fits both. One near-infrared spectrum would settle it, and at about magnitude 9 at 2.2 µm it is bright enough.
 
-**Is it new?** The star is listed; the brightening is not, in VSX, the published list of eruptive young stars, Gaia alerts, the supernova lists, Rubin alerts, ASAS-SN, Skydex or 99 VizieR tables that cover the spot. Couldn't check: SIMBAD (down), and the full online table of 717 slowly changing young stars from arXiv 2504.21237, which may list its early climb.
+**Is it new?** The star is listed; the brightening is not, in VSX, the published list of eruptive young stars, Gaia alerts, the supernova lists, Rubin alerts, ASAS-SN, Skydex or 99 VizieR tables that cover the spot. SIMBAD, checked on 24 Dec 2026 through its South African mirror, lists it only as a young-star candidate. Couldn't check: the full online table of 717 slowly changing young stars from arXiv 2504.21237, which may list its early climb.
 
 **Skydex-worthy:** yes, as a candidate.
+
+## Closer look, 24 Dec 2026: growth burst or merger?
+
+**Answer:** a young star's growth burst is clearly favoured. Not proven: there is still no spectrum.
+
+| Test | Result | Points to |
+|---|---|---|
+| Light before the climb | 16.3 +/- 2.3 mJy at 24 µm (Spitzer), so cool dust surrounded it | Young star |
+| Flicker at 2.15 µm, 2010 to 2019 | 0.10 magnitudes in 121 points; more than 95% of 186 similar field stars (typical: 0.03) | Young star |
+| Shape | Some known FU Orionis stars also climbed slowly for years, then rose sharply (arXiv 2602.07129, 2612.28744) | Young star |
+| Old brightness | A giant like the one behind the merger OGLE-2002-BLG-360 would have to be over 20 kpc away | Against a giant-star merger |
+| Close pair about to merge | No repeating signal with periods of 0.4 to 3 days; the test found 90% of planted 0.15 magnitude signals, but only 25% at 0.10 | Weakly against |
+| Fade, July 2025 to summer 2026 | 0.94 +/- 0.02 at 4.6 µm, 0.33 +/- 0.19 at 1.24 µm: it got bluer. Mergers turn redder | Against a merger, but not typical of growth bursts either |
+
+- The distance is still unknown, so its true brightness doesn't decide anything alone.
+- A merger of two small stars stays possible. One near-infrared spectrum would settle it.
+- Corrected: the old brightness at 1.24 µm is 16.98, not 16.74. The first value included light from the neighbour 2.7 arcseconds away.
+- We compared its SPHEREx spectrum with known bursts and mergers too, but too few of those had clean data to be a fair test.
 
 ## Worth following
 
@@ -64,5 +82,7 @@ Re-found: GPSV47 (WISE J070045.78-032023.3), a known outburst.
 - Measure SPHEREx with all neighbours fitted together, and measure steady stars in the same field. Ours matched their catalogue brightness to 0.05 to 0.1 magnitudes.
 - Very bright stars overflow SPHEREx between 2.4 and 3.8 µm. Those frames are flagged; leave them out.
 - Compare with VVV (2010) for old near-infrared brightness. It splits close pairs that WISE blends.
+
+- VIRAC2 (VizieR II/387; light curves in ESO's public archive) gives 2010 to 2019 brightness at 2.15 µm with close neighbours separated.
 
 Working folder: erupt-hunt-1
