@@ -2,7 +2,7 @@
 
 24 Dec 2026, card eruptingstar@1, seed 745616767. [Report 180](https://starhunter.fun/result/180), with all pictures and tables.
 
-**Result:** one unconfirmed signal, and it is not a baby star. WISE J180442.80-181820.8 looks like a red giant. It was normal until May 2012, nearly gone by April 2014, and back to normal by September 2020. We found no report of it. It came from a bonus search, not from the 12 seeded patches.
+**Result:** one unconfirmed signal, and it is not a baby star. WISE J180442.80-181820.8 looks like a red giant. It was normal until April 2012, nearly gone by April 2014, and back to normal by September 2020. We found no report of it. It came from a bonus search, not from the 12 seeded patches.
 
 **Practice:** Gaia18dvy, a known outburst, passed: it rose 2.74 magnitudes at 3.4 µm and stayed up.
 
@@ -40,20 +40,24 @@ RA 271.178317, Dec -18.305774. How far below its normal brightness it was, in ma
 
 | When | Fainter by | Source |
 |---|---|---|
-| 1998 to May 2012 | 0 | DENIS, 2MASS, WISE, Pan-STARRS |
+| 1998 to April 2012 | 0 | DENIS, 2MASS, WISE, Pan-STARRS |
 | April 2013 | 1.1 to 1.3 | Pan-STARRS (z, y) |
 | July 2013 | 2.3 | Pan-STARRS (i) |
 | April 2014 | 5.0 | Pan-STARRS (y) |
 | Mid 2016 | 4.9 at 2.15 µm | VISTA |
 | Mid 2017 | 5.78, 5.78 and 5.76 at 1.25, 1.65 and 2.15 µm | VISTA |
 | April 2019 | 5.4 at 2.15 µm | VISTA |
-| September 2019 | 2.8 at 3.4 µm | NEOWISE |
-| March 2020 | 0.7 at 3.4 µm | NEOWISE |
+| September 2019 | 3.3 at 3.4 µm | NEOWISE, neighbours' light taken off |
+| March 2020 | 0.8 at 3.4 µm | NEOWISE, neighbours' light taken off |
 | Since September 2020 | 0 | NEOWISE, ZTF, SPHEREx (to autumn 2026) |
 
 - **The fade is real.** Pan-STARRS, VISTA and ZTF were not used to find it, and all show it. Eight neighbours in the same VISTA pictures stayed steady to 0.034 magnitudes.
 - **It has no colour.** The star lost the same factor, about 200, at three infrared wavelengths. Ordinary space dust that takes 5.8 magnitudes at 2.15 µm would take about 15 at 1.25 µm.
 - **It is not a pulsating or dust-making giant.** It was steady before and after, and shows no glow of warm dust.
+
+**Timing:** a straight line through the 2013 and 2014 readings starts near December 2012, but no picture was found between April 2012 and April 2013. The event lasted about 7.8 years, with a slow fall and a faster return. On the way back it dipped again near 23 May and 23 July 2020, which could be structure in the screen or the star's own small changes. No repeat is seen, and the dates rule out one every 22 years or less. The edges of the event are slightly red and the middle has no colour.
+
+*Corrected on 24 December 2026: the September 2019 fade was first given as 2.8, which still included light from neighbouring stars, and the last normal reading as May 2012 (it was 20 April).*
 
 **What it might be:** something large and opaque passing in front, perhaps a dusty disc around a companion. Gaia17bpp (arXiv 2306.12409) is the closest known case: 4.5 magnitudes for over 6.5 years. The giant label rests on colours, and the distance is unknown because Gaia has no entry at its place.
 
