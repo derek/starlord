@@ -40,6 +40,7 @@ How our finds go to Skydex (skydex.org, GitHub macrogrants/skydex), and where ea
 - **gaia21bkw-two-stars-dusty-edge:** the young star whose jumps look like two stars behind dust, from [erupt 10](../erupt/10-perseus-two-stars-behind-dust.md).
 - **lmc-carbon-star-4657364683562736384-dust-fade-return:** a carbon star in the Large Magellanic Cloud that went dark and came back, from [vanish 19](../vanish/19-magellanic-carbon-star-dark-and-back.md).
 - **lmc-carbon-star-4651701163610275328-dark-since-2023:** a carbon star in the Large Magellanic Cloud that went dark and stayed dark, from [vanish 20](../vanish/20-magellanic-carbon-star-still-dark.md).
+- **wise-j180001-225547-dusty-nova-2015:** two lights that flared behind dust in 2015 and 2017, from [erupt 13](../erupt/13-two-lights-that-came-and-went.md).
 
 ## On hold
 
