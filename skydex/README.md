@@ -49,6 +49,7 @@ How our finds go to Skydex (skydex.org, GitHub macrogrants/skydex), and where ea
 - **gaia19epm-visible-sun-like-lens:** the bright Sun-like star that seems to have magnified a far red one, from [lens 15](../lens/15-the-bright-star-that-was-the-lens.md).
 - **tic-322159738-triply-eclipsing:** two touching stars that a third star hides every 155 days, from [wobble 8](../wobble/08.md).
 - **decam-archival-supernova-candidates-3:** 13 more supernova candidates; the best one rose and faded like a type Ia in December 2013, from [boom 6](../boom/06-eridanus.md).
+- **tic-294690473-hidden-partner-eclipse:** a star whose hidden partner, found by Gaia, seems to have slid behind it in 2026, from [dip 1](../dip/01.md).
 
 ## On hold
 

@@ -11,6 +11,7 @@ Things that apply to more than one hunt. Service notes are from 19-23 Dec 2026 a
 - Per-visit downloads can drop the connection many times in a row when the archive is busy. Keep retrying: one worked on the 12th try.
 - A star that brightens in G but not in RP may only be showing a neighbour's light. Look for another Gaia star within 1 arcsecond and check the scan direction (lens hunt 2).
 - When a fit can choose between several answers, test it with deliberately wrong inputs too, such as false telescope positions. If those fit nearly as well, the lead means nothing (lens hunt 12).
+- When a TESS dip looks interesting, look up Gaia DR4 orbits for every star inside the 21 arcsec pixel, not only the target (dip hunt 1).
 - Bulk light curves: read parts of the files at `cdn.gea.esac.esa.int/Gaia/gdr4/Photometry/EpochPhotometry/`. This gave 240 stars in 3 minutes.
 - For any DR4 wobble orbit, check the GAMS catalogue early (gams-triage.org).
 
