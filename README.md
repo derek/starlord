@@ -21,7 +21,7 @@ Nothing here is a confirmed discovery. Finds are candidates or re-finds unless a
 | [vanish](vanish/) | giant stars that disappeared from nearby galaxies | 23 |
 | [erupt](erupt/) | baby stars that suddenly brighten, along the Milky Way and in the Magellanic Clouds | 15 |
 | [born](born/) | fast stars rewound to look for the cluster they were born in | 1 |
-| [crumbs](crumbs/) | rocky leftovers on white dwarfs, in DESI spectra | 1 |
+| [crumbs](crumbs/) | rocky leftovers on white dwarfs, in DESI and SDSS-V spectra | 2 |
 | [lens](lens/) | stars magnified by something passing in front | 14 |
 | [ejections](ejections/) | giant stars that dim after throwing off gas (a Skydex hunt) | 3 |
 | [cold](cold/) | brown dwarfs: objects too cold to shine, drifting past nearby | 1 |
