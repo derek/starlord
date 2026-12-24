@@ -23,7 +23,7 @@ Nothing here is a confirmed discovery. Finds are candidates or re-finds unless a
 | [born](born/) | fast stars rewound to look for the cluster they were born in | 1 |
 | [crumbs](crumbs/) | rocky leftovers on white dwarfs, in DESI spectra | 1 |
 | [lens](lens/) | stars magnified by something passing in front, from Gaia's list | 3 |
-| [ejections](ejections/) | giant stars that dim after throwing off gas (a Skydex hunt) | 2 |
+| [ejections](ejections/) | giant stars that dim after throwing off gas (a Skydex hunt) | 3 |
 | [cold](cold/) | brown dwarfs: objects too cold to shine, drifting past nearby | 1 |
 | [ancient](ancient/) | old stars whose orbits suggest they came from outside, in DESI spectra | 1 |
 | [diplo](diplo/) | planets, using the DIPLO tool | 1 |
