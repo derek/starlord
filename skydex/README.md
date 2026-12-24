@@ -26,6 +26,7 @@ How our finds go to Skydex (skydex.org, GitHub macrogrants/skydex), and where ea
 - **des-j030931-323024-supernova-candidate:** from [steeptno 3](../steeptno/03-fornax.md).
 - **des-j051340-372933-supernova-candidate:** from [steeptno 5](../steeptno/05-columba.md).
 - **decam-2015-gct0065-independent-recovery:** the slow mover of [boom 1](../boom/01-libra.md), already listed as GCT0065.
+- **gaia-dr4-microlensing-repeaters:** six stars from [lens 1](../lens/01-six-that-brightened-twice.md).
 
 ## On hold
 
