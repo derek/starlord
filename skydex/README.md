@@ -28,6 +28,7 @@ How our finds go to Skydex (skydex.org, GitHub macrogrants/skydex), and where ea
 - **decam-2015-gct0065-independent-recovery:** the slow mover of [boom 1](../boom/01-libra.md), already listed as GCT0065.
 - **gaia-dr4-microlensing-repeaters:** six stars from [lens 1](../lens/01-six-that-brightened-twice.md).
 - **galactic-bulge-twice-lensed-stars:** five places that look lensed twice, from [lens 3](../lens/03-five-southern-stars-lensed-twice.md).
+- **gaia-alerts-unlisted-microlensing:** 34 brightenings that look like lensing, from [lens 7](../lens/07-recent-brightenings-nobody-labelled.md).
 - **cd-61-3575-51-year-eclipse-candidate:** the supergiant that dimmed twice, from [ejections 1](../ejections/01-century-plates.md).
 - **gaia-dr3-3097448053583557120-transient-gas:** the dead star with gas that came and went, from [crumbs 1](../crumbs/01-gas-that-came-and-went.md).
 - **cwise-j0901-j0635-galactic-band-t-dwarfs:** two likely cold brown dwarfs in the Milky Way band, from [cold 1](../cold/01-two-in-the-milky-way-band.md).
