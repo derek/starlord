@@ -19,7 +19,7 @@ Nothing here is a confirmed discovery. Finds are candidates or re-finds unless a
 | [shapes](shapes/) | galaxies bent out of shape, in Euclid pictures | 7 |
 | [partner](partner/) | stars swung around by a partner nobody can see | 2 |
 | [vanish](vanish/) | giant stars that disappeared from nearby galaxies | 11 |
-| [erupt](erupt/) | baby stars that suddenly brighten, along the Milky Way | 2 |
+| [erupt](erupt/) | baby stars that suddenly brighten, along the Milky Way | 3 |
 | [diplo](diplo/) | planets, using the DIPLO tool | 1 |
 | [dwarfwalk](dwarfwalk/) | a dwarf planet's path through TESS images | 1 |
 | [white-dwarf](white-dwarf/) | dips in white dwarfs | 1 |
