@@ -76,13 +76,13 @@ A fresh check re-measured the raw photos with its own code, without being told w
 - No spectrum, so a shell thrown off by the star is not excluded.
 - On the plates, a spell at half light could hide. Short spells between photos could have been missed.
 - Old infrared surveys are too blurred for this crowded spot. JWST programme 9622 has planned infrared pictures that cover it, not yet taken on 24 December 2026.
-- SIMBAD was offline on every try, and the live TNS refused us. We searched instead NED, Gaia's alert list, Astronomer's Telegrams, arXiv, OpenAlex and four recent papers on Triangulum's hot stars. None reports these fades.
+- The live TNS refused us, so only a copy of its list was checked. SIMBAD's main site was offline, but its copy in South Africa answered on 24 December 2026: the star isn't listed there by name, and nothing is listed within 9 arcseconds. We also searched NED, Gaia's alert list, Astronomer's Telegrams, arXiv, OpenAlex and four recent papers on Triangulum's hot stars. None reports these fades.
 
 **The main doubt:** no spectrum. A change in the star itself is not excluded.
 
 **No proven rhythm.** The two dark spells are about 1.2 years apart, but the older data rule out a strict repeat (see the closer look).
 
-**Is it new?** The star isn't: it is in several catalogues, and Gaia DR4 flags it as variable. Hartman et al. 2006 list a variable 0.86 arcseconds away; our CFHT measurements from the same years show no dark spell. Hunt 6's own bonus table had this star at 49% of its light, but nobody followed it up. We found no report of the dark spells in 429 of 430 VizieR tables, VSX, ALeRCE or Skydex. SIMBAD did not answer and the live TNS was not checked.
+**Is it new?** The star isn't: it is in several catalogues, and Gaia DR4 flags it as variable. Hartman et al. 2006 list a variable 0.86 arcseconds away; our CFHT measurements from the same years show no dark spell. Hunt 6's own bonus table had this star at 49% of its light, but nobody followed it up. We found no report of the dark spells in 429 of 430 VizieR tables, VSX, ALeRCE or Skydex. SIMBAD has no entry for the star. The live TNS was not checked.
 
 **Runner-up:** Gaia DR3 382249757177400064 (RA 8.28658, Dec +42.04831), a listed quasar candidate that faded from r 20.0 to 21.7 between 2021 and 2025.
 
