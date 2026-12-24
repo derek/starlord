@@ -42,13 +42,37 @@ The errors leave out the uncertainty of the neighbours' share, which could move 
 
 - **It is this star, not a neighbour.** The green light lost in 2025 sat within 0.1 +/- 0.1 arcseconds of the star. What was left sat on the gas cloud.
 - **No earlier dips found.** CFHT (2003-05 and 2020), Pan-STARRS (2010-14), 64 Gaia visits (2015-19) and Hubble (1998, 2007, 2017) all show it at normal brightness.
-- The first fade began gently in early 2024. ZTF has no good photos from late February to late June 2024, so the bottom could have started any time in between.
+- The first fade began gently in the winter of 2023-24. The bulk light curves have a gap from late February to late June 2024; the closer look below fills it.
 
-**What it means:** we don't know. Green and red faded about equally, so fine dust alone does not fit. Our best guess is something opaque passing in front, such as a dusty disc round a companion or thick clumps from the star itself. ASASSN-24fw, a star in our own galaxy, had a similar dip: eight months long and the same in every colour ([arXiv 2507.03080](https://arxiv.org/abs/2507.03080)).
+**What it means:** we don't know. Ultraviolet, green and red faded about equally, so ordinary thin dust alone does not fit well. Our best guess is something opaque passing in front, such as a dusty disc round a companion or thick clumps from the star itself. ASASSN-24fw, a star in our own galaxy, had a similar dip: eight months long and the same in every colour ([arXiv 2507.03080](https://arxiv.org/abs/2507.03080)).
+
+## A closer look, 24 Dec 2026
+
+We asked whether the star itself changed or something passed in front of it, and looked for older dark spells.
+
+**Stronger now**
+
+- **A third telescope saw it.** NASA's Swift shows the ultraviolet went dark too: 5 +/- 5% left on 9 to 17 June 2024, and 19 +/- 6% from 15 October to 6 November 2025 (mean of three filters, star alone). It was normal in every Swift year from 2007 to 2019.
+- **The light was lost about evenly.** In autumn 2025, green and red together were at 13 +/- 4%, close to the ultraviolet. Even dimming fits (chi2 6.8 for 12 values). Ordinary thin dust fits worse (16.9), because it should hide ultraviolet most. Over four periods of partial light the totals are 21.8 and 37.7. December 2024 alone slightly prefers dust.
+- **The star did not just cool.** A cooling star would keep or gain visible light. Here everything fell.
+- **No older dark spell.** 37 scanned Tautenburg plates from 1963 to 1996, in seven seasons, match the star at normal light. The full stack is at least 3.8 sigma away from a star at a tenth of its light. Three CFHT photos from 2001-02 are normal too, within a scale error of 7 to 23%.
+- **Any strict repeat shorter than 6.4 years is ruled out.**
+
+**New about the shape** (103 more ZTF photos)
+
+- First spell: 64 +/- 5% in early February 2024, dark by late May or June, then back from about 15% to 82% between late October and early December 2024.
+- Second spell: 57 +/- 9% (green) and 40 +/- 12% (red) in December 2025, 67 +/- 12% (red) in May and June 2026, full light by September 2026. So it ended much more slowly.
+
+**Still open**
+
+- No spectrum, so a shell thrown off by the star is not excluded. Dust with some light scattered round it could also look even.
+- On the plates, a spell at half light could hide. Short spells between photos could have been missed.
+- Old infrared surveys are too blurred for this crowded spot. JWST programme 9622 has planned infrared pictures that cover it, not yet taken on 24 December 2026.
+- SIMBAD was offline on every try.
 
 **The main doubt:** no spectrum. A change in the star itself is not excluded.
 
-**No proven rhythm.** The two dark spells are about 1.2 years apart, but the older data rule out a strict repeat.
+**No proven rhythm.** The two dark spells are about 1.2 years apart, but the older data rule out a strict repeat (see the closer look).
 
 **Is it new?** The star isn't: it is in several catalogues, and Gaia DR4 flags it as variable. Hartman et al. 2006 list a variable 0.86 arcseconds away; our CFHT measurements from the same years show no dark spell. Hunt 6's own bonus table had this star at 49% of its light, but nobody followed it up. We found no report of the dark spells in 429 of 430 VizieR tables, VSX, ALeRCE or Skydex. SIMBAD did not answer and the live TNS was not checked.
 
@@ -59,3 +83,5 @@ The errors leave out the uncertainty of the neighbours' share, which could move 
 - When IRSA's photo search is down, ZTF's bulk light-curve files still work: `irsa.ipac.caltech.edu/data/ZTF/lc/lc_dr24/`. They list only photos where the star was seen, so also count how often its neighbours were seen.
 - Fields 1735, 1693 and 1648 fill the chip gaps of the main fields.
 - Hubble cut-outs for crowded spots: the Hubble Legacy Archive's `fitscut.cgi` gives JPEG pictures.
+- Swift's telescope covers most of M33 and is a fast ultraviolet check. Subtract a dark picture from a normal one and fit the star's shape; simple circles go wrong where the background is uneven.
+- Old plates: APPLAUSE serves Tautenburg scans of M33. Blur a modern photo to the plate's sharpness to learn what the star should look like before calling it bright or faint.
