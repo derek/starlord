@@ -97,6 +97,6 @@ KMT-2025-BLG-2866 and KMT-2025-BLG-0515 come next, at about 2% of the lens. That
 - Check the survey teams' data rules before publishing: KMTNet events are private until 1 July of the year after they were found, and OGLE asks to be contacted first.
 - VizieR's copy at Harvard answers when the main one doesn't.
 
-Data: Gaia (ESA). This research has made use of publicly available data (https://kmtnet.kasi.re.kr/ulens/) from the KMTNet system operated by the Korea Astronomy and Space Science Institute (KASI) at three host sites of CTIO in Chile, SAAO in South Africa, and SSO in Australia. Data transfer from the host site to KASI was supported by the Korea Research Environment Open NETwork (KREONET). Reference: Kim et al. 2016, JKAS 49, 37.
+Data: Gaia (ESA). This research has made use of publicly available data (https://kmtnet.kasi.re.kr/ulens/) from the KMTNet system operated by the Korea Astronomy and Space Science Institute (KASI) at three host sites of CTIO in Chile, SAAO in South Africa, and SSO in Australia. Data transfer from the host site to KASI was supported by the Korea Research Environment Open NETwork (KREONET). Reference: Kim et al. 2016, JKAS 49, 37. Event names were cross-matched with the OGLE EWS lists (Udalski et al. 2015, Acta Astron. 65, 1; https://ogle.astrouw.edu.pl/ogle4/ews/ews.html); no OGLE brightness data are used.
 
 Working folder: lens-hunt-6
