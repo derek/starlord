@@ -1,0 +1,80 @@
+# lens hunt 5: six small dark objects that slid in front of giant stars
+
+24 Dec 2026, card darklens@16, seed 821434457, aimed at the shortest events, where the lens could be a planet with no star. [Report 184](https://starhunter.fun/result/184), with all pictures and tables.
+
+**Result:** the star the seed picked is a known, ordinary lensing event. The better find came from a side search: six small dark objects that passed in front of giant stars. Three of them may be as light as a few Jupiters. All six events were already listed by the surveys, but we found no paper that measures how small the lenses are. Unconfirmed signals.
+
+**In plain words:** when a dark object passes in front of a far star, its gravity makes the star look brighter for a while. A heavy lens takes weeks. A planet takes hours to a couple of days. If the star behind is a giant and the lens is very small, the top of the bump is rounded off, because the lens covers only part of the star's face at a time. How rounded it is tells us how small the lens is.
+
+**Practice:** Gaia DR4 5946702939434812800 passed. Our crossing time (tE) is 53.6 ± 2.6 days; Gaia gives 54.4 ± 2.3.
+
+## The seeded star: Gaia DR4 4043357288737542912
+
+At RA 269.223, Dec -32.687, G 17.8. It brightened once, in 2019, and is already known as OGLE-2019-BLG-0084 and KMT-2019-BLG-2780.
+
+- **Crossing time:** 82.7 ± 3.3 days in our fit, 84.7 ± 5.9 in Gaia's, about 85 to 88 on the survey pages.
+- **What we couldn't measure:** Gaia was not looking at the peak, so its data alone do not say how closely the lens passed.
+- **Verdict:** can't tell what the lens is. ZTF does not reach that far south.
+
+## The side search: how small can a lens be?
+
+KMTNet watches the crowded centre of the Milky Way from three continents. Its lists hold 31,563 events (2016 to 2026). We took the 1,404 that were short or had a giant star behind them, and 1,223 had a light curve to fit. Each was fitted twice: once with the star as a point, once as a disc with a real width. Six unpublished cases held up.
+
+| Event | Gaia DR4 star | Peak | tE (days) | Lens size (microarcseconds) | Possible mass (Jupiters) |
+|---|---|---|---|---|---|
+| KMT-2025-BLG-3184 | 4043633132843435904 | 1 Oct 2025 | 1.6 | 35 ± 6 | 1 to 10 |
+| KMT-2021-BLG-2019 | 4060960061718319104 | 3 Aug 2021 | 1.4 | 35 ± 7 | 1 to 10 |
+| KMT-2025-BLG-1134 | 4057456708423474048 | 29 May 2025 | 1.6 | 33 ± 7 | 1 to 9 |
+| KMT-2022-BLG-2009 | 4056114097357130752 | 28 Aug 2022 | 2.4 | 50 ± 5 | 3 to 20 |
+| KMT-2026-BLG-0300 | 4062379222001796992 | 9 Apr 2026 | 6.3 | 41 ± 4 | 2 to 13 |
+| KMT-2025-BLG-1322 | 4056307100470109312 | 23 Jun 2025 | 6.9 | 68 ± 7 | 5 to 37 |
+
+"Lens size" is the reach of the lens's gravity on the sky (its Einstein radius), not the size of the object. The mass has a wide range because nobody knows how far away each lens is. The low number is for a lens halfway to the Milky Way's centre, the high one for a lens close to the star. Above about 13 Jupiters an object is usually called a brown dwarf.
+
+**Why these sizes matter:** few lenses have ever been found between 9 and 26 microarcseconds, a gap thought to separate drifting planets from brown dwarfs. Our six sit just above it. A [2026 study](https://arxiv.org/abs/2611.00754) says that events with giant stars from 2020 on had never been searched for completely. This was a first pass, not that complete search.
+
+**Tests passed by the six**
+
+- The disc fits far better than the point in every one, by 348 to 21,477 in chi-squared. In made-up events with a point star, luck gave 6 at most.
+- The bumps rise and fall evenly, to 3% or better. A flare would rise fast and fall slowly.
+- None shows a second bump that season, which would betray a star travelling with the lens.
+- OGLE saw two of them on its own and also prefers the disc.
+- The same method, used on four published lenses, gives sizes that agree with the papers. Their stars also helped set our scale for star sizes, so this is not a fully separate test.
+
+**What could still be wrong**
+
+- A star far from the lens would not show up in these data. So "a planet with no star" is possible, not shown.
+- Star sizes come from colour and brightness, and are good to 10 to 16%.
+- In KMT-2021-BLG-2019 and KMT-2025-BLG-1134, we can't say how much of the light belongs to a neighbour. In the second, nearly all the evidence comes from the telescope in Chile.
+- In KMT-2026-BLG-0300, about 20 images near the peak were overexposed or noisy and were left out of the fit.
+- A seventh case, KMT-2022-BLG-2042, looked good at first and vanished in the careful fit.
+
+**Is it new?** The events are not. The size measurements may be: we found none in Skydex, the NASA Exoplanet Archive, two lists of such events or a web search. The survey teams may have some in preparation. Couldn't check: SIMBAD, MOA.
+
+**Skydex-worthy:** yes, as a batch of six candidates.
+
+## Gaia's three shortest events are not planets
+
+Gaia lists three lensing events under a day long. All three turn out to be something longer that Gaia happened to visit only once or twice.
+
+- **0.13 days** (Gaia DR4 4053877621896509056): really OGLE-2015-BLG-0410, 20 days.
+- **0.41 days** (4050933786966676608): really OGLE-2014-BLG-1977, 7.6 days.
+- **0.71 days** (4256175086963508608, in Scutum): a half-day spike on top of a longer event already published as a two-body lens (DG1002.25.6949).
+
+## Worth following
+
+- Very sharp pictures some years from now, once lens and star have drifted apart, could show whether a star travels with any of the six.
+- About 30 weaker cases since 2021 were not followed up, for example KMT-2023-BLG-0675 and KMT-2025-BLG-1487.
+- DG1002.25.6949 deserves a proper two-body fit. Our rough one gives a companion about a third as heavy as the main lens.
+
+## Tips
+
+- Search among giant stars. A small star behind a small lens rarely shows the rounding.
+- For stars brighter than about K 11.8, use 2MASS. The VVV survey overexposes them.
+- Star sizes from colour alone came out 11 to 31% too big. Check them against stars with published sizes first.
+- KMTNet can be overexposed at the peak of a bright event, so look at the points it leaves out.
+- VISTA J pictures (CDS hips2fits, CDS/P/VISTA/VVV/DR4/J) cover spots near the Milky Way's centre where DECaPS has holes.
+
+Data: KMTNet (Kim et al. 2016, JKAS 49, 37), OGLE, VVV (ESO), 2MASS, Gaia (ESA).
+
+Working folder: lens-hunt-5
