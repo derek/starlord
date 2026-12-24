@@ -43,7 +43,7 @@ KMTNet watches the crowded centre of the Milky Way from three continents. We too
 
 **What could still be wrong**
 
-- A star far from the lens would not show up in these data. So "a planet with no star" is possible, not shown.
+- A star far from the lens would not show up in these data. So "a planet with no star" is possible, not shown (see the next section).
 - Star sizes come from colour and brightness, and are good to 10 to 16%.
 - In KMT-2021-BLG-2019 and KMT-2025-BLG-1134, we can't say how much of the light belongs to a neighbour. In the second, nearly all the evidence comes from the telescope in Chile.
 - A sixth case, KMT-2022-BLG-2042, looked good at first and vanished in the careful fit.
@@ -51,6 +51,22 @@ KMTNet watches the crowded centre of the Milky Way from three continents. We too
 **Is it new?** The events are not. The size measurements may be: we found none in Skydex, the NASA Exoplanet Archive, two lists of such events or a web search. The survey teams may have some in preparation. Couldn't check: SIMBAD, MOA.
 
 **Skydex-worthy:** yes, as a batch of five candidates.
+
+## Are the three smallest rogue planets?
+
+Maybe. A rogue planet has no star, so we looked harder for one, and for a better idea of the weight. We ran the same steps on KMT-2024-BLG-0792, a rogue planet whose weight has been [measured](https://arxiv.org/abs/2601.00057).
+
+| Event | Chance of being under 13 Jupiters | Small star ruled out within |
+|---|---|---|
+| KMT-2025-BLG-3184 | 48 to 90% | 5 to 10 au |
+| KMT-2021-BLG-2019 | 68 to 97% | 3 to 6 au |
+| KMT-2025-BLG-1134 | 74 to 98% | 3 to 6 au |
+
+- **Weight:** we do not know the distances, so a model of the Milky Way fills them in. The answer depends on how common light objects are, which is why each chance is a range.
+- **Star:** we tried stars 30 to 300 times heavier than the lens, in eight directions. The limits are for stars of 0.1 to 0.7 Suns, hold in nearly every direction, and are distances as seen on the sky. Jupiter is 5 au from the Sun, so a planet on a wide orbit like Neptune's would still look alone.
+- **Weak hints of a star:** all three fit slightly better with a distant star added (34 to 57 in chi-squared). We don't trust them. In 3184 the gain comes mostly from one camera, and its sister camera at the same site doesn't see it. In the other two it comes from slow changes far from the peak, which the giants could make themselves. Shuffled noise once gave 45.
+- **Check on the known planet:** the model gives 0.4 to 2 Jupiters, or more if light objects are rare. The measured weight is 0.22, so our weights may be too high. The star search found nothing there, as it should.
+- **Second bumps:** none, but KMTNet's light curves cover only one season per event.
 
 ## Gaia's three shortest events are not planets
 
