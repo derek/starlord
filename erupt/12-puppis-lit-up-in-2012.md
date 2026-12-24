@@ -2,7 +2,7 @@
 
 24 Dec 2026, card eruptingstar@1, seed 398238959. [Report 198](https://starhunter.fun/result/198), with all pictures and tables.
 
-**Result:** one unconfirmed signal, from a bonus patch. WISE J074501.11-253829.6 was quiet until January 2011. By October 2013 it was over 100 times brighter in deep red light. It has faded slowly since and still shines in October 2026. It may be a baby star in a growth spurt (FU Orionis type). It was already listed as a variable star of unknown kind, but we found no report of the outburst.
+**Result:** one unconfirmed signal, from a bonus patch. WISE J074501.11-253829.6 was quiet until January 2011. By October 2013 it was over 100 times brighter in deep red light. It has faded slowly since and still shines in October 2026. It is probably a baby star in a growth spurt (FU Orionis type). A [second closer look](#a-second-closer-look-same-day) ruled out the old-giant explanations. It was already listed as a variable star of unknown kind, but we found no report of the outburst.
 
 **What was different:** this hunt finished the comparison of 2024 with 2010 that hunt 11 began. The whole band within 3.5 degrees of the Milky Way's middle line is now compared.
 
@@ -55,9 +55,9 @@ RA 116.254631, Dec -25.641553. Also Gaia DR3 5613994603508007680. Magnitudes, wh
 - **Its spectrum** shows water vapour, carbon monoxide and ice. FU Orionis stars show these too, but so do old red giants.
 - **A cloud beside it lit up too.** See the closer look below.
 
-**What could be wrong:** some catalogues treat it as a pulsing red giant with a 29.5 day rhythm. The closer look below makes that unlikely, but a giant wrapped in warm dust is still possible. A sharper near-infrared spectrum would settle it.
+**What could be wrong:** some catalogues treat it as a pulsing red giant with a 29.5 day rhythm. The second closer look below rules that out. What stays open is which kind of young-star outburst it is, and its exact distance and power. A sharper near-infrared spectrum would settle the kind.
 
-**Is it new?** The star is not new: VSX lists it as a variable of unknown type, and Gaia, ASAS-SN and ZTF have it too. The outburst was not found in the list of eruptive young stars, 204 VizieR tables that cover the spot, about 20 papers on such outbursts, full-text searches by name, or Skydex. Couldn't check: SIMBAD (no answer) and the WISE Transients Project alerts (arXiv 2611.38160), which probably include it.
+**Is it new?** The star is not new: VSX lists it as a variable of unknown type, and Gaia, ASAS-SN and ZTF have it too. The outburst was not found in the list of eruptive young stars, 204 VizieR tables that cover the spot, about 20 papers on such outbursts, full-text searches by name, or Skydex. SIMBAD itself did not answer, but the VarWISE catalogue copies its label: a possible long-period variable, so not a known outburst. Couldn't check: the WISE Transients Project alerts (arXiv 2611.38160), because the list has no public address yet. It probably includes this star as one unnamed alert among about 50 million.
 
 **Skydex-worthy:** yes, as a candidate.
 
@@ -65,13 +65,45 @@ RA 116.254631, Dec -25.641553. Also Gaia DR3 5613994603508007680. Magnitudes, wh
 
 The question was whether this is a young star in outburst or an old red giant. The checks favour a young star, but none is proof.
 
-- **The cloud lit up with the star.** A glowing cloud sits about 6.5 arcseconds south. It is missing in November 2011 and clear from April 2012. At its 2017 brightness it would have stood out by 10 times the noise in 2011. In red light it kept about 3% of the star's light from 2012 to 2017. So the star itself grew brighter. If dust had only cleared between us and the star, the cloud would have looked the same before and after.
-- **Its spectrum matches a known outburst.** From 0.95 to 2.42 µm it looks like the FU Orionis star Gaia18dvy behind some extra dust: misfit 21 for 30 degrees of freedom. The best plain red giant earlier than M7-8 gives 198, and the best of all giants 107. But a giant with warm dust around it can fit too (18), and another FU Orionis star, V582 Aurigae, does not match.
-- **It moves with the clump.** Gaia DR4 gives 76 ± 4 km/s. A circular orbit at 5.6 kpc gives 79, and the clump moves at about 86. The older Gaia DR3 value was 98 ± 5.
+- **The cloud lit up with the star.** A glowing cloud sits about 6.5 arcseconds south. It is missing in 2010 and clear from April 2012. A November 2011 picture shows none either, but it is shallow and near the edge of a gap. In red light it kept about 3% of the star's light from 2012 to 2017. So the star itself grew brighter. If dust had only cleared between us and the star, the cloud would have looked the same before and after.
+- **Its spectrum matches a known outburst.** From 0.95 to 2.42 µm it looks like the FU Orionis star Gaia18dvy behind some extra dust: misfit 21 for 30 degrees of freedom. The best plain red giant earlier than M7-8 gives 198, and the best of all giants 107. But a giant with warm dust around it fits this spectrum too (18), and another FU Orionis star, V582 Aurigae, does not match. So this spectrum alone proves nothing. The second look settles it with other light.
+- **It moves with the clump.** Gaia DR4 gives 76 ± 4 km/s. A circular orbit at 5.6 kpc gives 79, and the clump moves at about 86. The older Gaia DR3 value was 98 ± 5, so this is weak evidence.
 - **A giant would be too far away.** To look as faint as this star did in 1999, a giant would have to lie at least about 25 kpc away, or behind heavy dust.
 - **No clear rhythm.** The listed periods, 29.5 days (Gaia) and 289 days (ASAS-SN), do not stand out in Gaia DR4 once the slow fade is removed. This does not decide between the two, because some giants are irregular.
 
 **When it happened:** it was still faint in January 2011 and rose fastest between November 2011 and April 2012, by about 5 magnitudes a year in deep red light. After the peak it faded by about 1 magnitude at 3.4 µm until 2021, and it has been level since.
+
+## A second closer look, same day
+
+The aim was to test every ordinary explanation that public data can test, and to stop only when another round changed nothing. A separate checker, not shown the conclusion, recomputed the main numbers and tried to knock the find down. It could not, but it asked for more careful words about the 2011 picture, the spectrum and the velocity. Those are corrected above.
+
+**Three new pieces of evidence**
+
+- **The cold dust around it lit up too.** AKARI maps from 2006 and 2007 show nothing at the star at 65 and 90 µm. Herschel saw it shine at 10.3 Jy at 70 µm in November 2012, the brightest spot within 5 arcminutes. Six other small sources in the same Herschel map keep their usual ratio between the two telescopes. The star's far-infrared light rose at least 6 times (90 µm) to 11 times (65 µm). So the total power went up. Dust moving out of the way cannot do that.
+- **Its red-light spectrum is not a cool giant's.** Gaia DR4 shows no titanium oxide bands (depth at 710 nm -0.01). Nine known FU Orionis stars lie between -0.10 and 0.05. Of 42 nearby pulsing stars, 27 lie between 0.25 and 0.80. The other 15 are carbon-rich or lack deep bands, so this test is strong only together with the infrared water vapour, which needs cool gas. Water vapour in the infrared with no titanium oxide in red light is the usual mix for an FU Orionis star.
+- **It was too dim before.** From 1.2 to 500 µm it gave at most about 90 times the Sun's light before the rise, if it is 5.6 kpc away. A giant of 1,000 Suns would have to be at least about 19 kpc away. The cold dust around it weighs very roughly 40 to 200 Suns, far more than a dying giant can shed.
+
+**Every explanation, one by one**
+
+| Explanation | Verdict | Why |
+|---|---|---|
+| Young star in an FU Orionis outburst | Best fit | Long-lived, cloud and dust lit up, warm in red light and cool in infrared, in a star-forming clump |
+| Young star in a shorter outburst (EXor or V1647 Ori type) | Open | 14 years is long for these; a near-infrared spectrum would tell |
+| Two young stars merging | Very unlikely, not excluded | Mergers usually turn very cool and show titanium oxide |
+| Pulsing red giant | Ruled out | No titanium oxide, no rhythm, dust lit up |
+| Giant wrapped in warm dust | Ruled out | Same, and far too dim before |
+| Dust moving out of the way | Ruled out as the cause | Far-infrared light rose; J, H and K rose too evenly |
+| Carbon star or reborn dead star | Ruled out or very unlikely | No carbon bands, heavy cold dust |
+| Ordinary nova | Ruled out | Far too slow, no emission lines |
+| Slow nova with a giant | Very unlikely | No emission lines, no giant seen |
+| Gravity lens | Ruled out | Colour changed, lasted 14 years, dust lit up |
+| Active galaxy | Ruled out | Gaia velocity of a star in our Galaxy, no radio light |
+| Blend or picture fault | Ruled out | Seen by seven telescopes at one position |
+| Unrelated star behind the clump | Ruled out for practical purposes | The clump's own dust brightened with it |
+
+**Archives searched:** 2MASS, WISE, NEOWISE, Spitzer, SPHEREx, Pan-STARRS, Gaia DR4, ZTF, VPHAS+, DECaPS, AKARI, IRAS, Herschel, SCUBA-2, VLASS and RACS (radio, nothing there), eROSITA (X-rays, not listed). We found no pointed X-ray picture of the spot.
+
+**What public data cannot settle:** which kind of young-star outburst it is, and its exact distance and power. Both need new telescope time. A near-infrared spectrum comes first.
 
 ## Worth following
 
@@ -86,6 +118,8 @@ None of these is in VSX, the list of eruptive young stars or Skydex. Papers were
 
 ## Tips
 
+- Compare AKARI far-infrared maps (2006-07) with Herschel (2010-13). If the cold dust brightened, the star's total power rose. Check a few steady sources first, because AKARI reads lower.
+- Gaia DR4 has red-light spectra for many stars. Look for titanium oxide near 710 nm: cool giants show it and FU Orionis stars do not.
 - Look for a cloud beside the star, before and after. If it lights up together with the star, the star itself changed.
 - Compare the SPHEREx spectrum with SPHEREx spectra of known outbursts, and with the IRTF Spectral Library for giants. Allow for dust in every fit.
 - Pan-STARRS single detections cover 2010 to 2014, the years when WISE slept. They can date a rise.
