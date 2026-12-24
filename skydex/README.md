@@ -38,6 +38,7 @@ How our finds go to Skydex (skydex.org, GitHub macrogrants/skydex), and where ea
 - **wise-j180442-181820-vanished-giant:** the giant that faded for years and came back, from [erupt 7](../erupt/07-sagittarius-giant-that-came-back.md).
 - **wise-j095756-575653-carina-ice-climber:** the ice-wrapped climber of [erupt 8](../erupt/08-carina-seen-through-ice.md).
 - **gaia21bkw-two-stars-dusty-edge:** the young star whose jumps look like two stars behind dust, from [erupt 10](../erupt/10-perseus-two-stars-behind-dust.md).
+- **lmc-carbon-star-4657364683562736384-dust-fade-return:** a carbon star in the Large Magellanic Cloud that went dark and came back, from [vanish 19](../vanish/19-magellanic-carbon-star-dark-and-back.md).
 
 ## On hold
 
