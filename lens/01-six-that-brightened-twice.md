@@ -52,7 +52,7 @@ Ten different stars were flagged. Six hold up:
 
 ## Worth following
 
-**Gaia DR4 4044193364007000448** (Sagittarius) looks truly lensed twice: once in December 2016 (OGLE-2016-BLG-1765, tE 47 days) and again in March 2024 (KMT-2024-BLG-0119, tE 12.8 days). Both rises have a lens shape, but the first peak fell while the Sun was in the way. One wide pair of lenses, with the lighter at about 7% of the heavier, would do it; so would two unrelated ones. [Yang et al.](https://arxiv.org/abs/2610.13942) found 31 such OGLE and KMTNet position pairs and published three, so this may be among their other 28.
+**Gaia DR4 4044193364007000448** (Sagittarius) looks truly lensed twice: once in December 2016 (OGLE-2016-BLG-1765, tE 48 days from Gaia and KMTNet data) and again in March 2024 (KMT-2024-BLG-0119, tE 12.8 days). Both rises have a lens shape, but the first peak fell while the Sun was in the way. One wide pair of lenses, with the lighter at about 7% of the heavier, would do it; so would two unrelated ones. [Yang et al.](https://arxiv.org/abs/2610.13942) found 31 such OGLE and KMTNet position pairs and published three, so this may be among their other 28.
 
 **Gaia DR4 4059071341204592384** (KMT-2016-BLG-0789, KMT-2023-BLG-0744) is a weaker second case: low rises, and a plain bump fits the second almost as well.
 
@@ -60,9 +60,10 @@ Ten different stars were flagged. Six hold up:
 
 - Check any lensing candidate for a later repeat. SNAD's copy of ZTF answered for 722 stars when IRSA timed out. Gaia's alert pages have a light curve for each alert that runs five years past DR4.
 - On the card, `fs_g` is listed under paczynski0, but it is in the paczynski1 columns. The card's joined query fails at ESA; two separate queries work.
-- OGLE's yearly event lists open at www.astrouw.edu.pl/ogle/ogle4/ews/.
+- OGLE's yearly event lists open at www.astrouw.edu.pl/ogle/ogle4/ews/. Its team asks to be contacted before its brightness measurements are used in a publication, so our first fit, which included them, was redone without them.
+- KMTNet events become public on 1 July of the year after they were found.
 - KMTNet dates come in two forms, with and without 2,450,000 taken off. Check before plotting.
 
-Data: Gaia (ESA), ZTF, OGLE and KMTNet (Kim et al. 2016, JKAS 49, 37).
+Data: Gaia (ESA), ZTF, KMTNet (Kim et al. 2016, JKAS 49, 37). From OGLE, only its public event list is used, not its brightness measurements. This research has made use of publicly available data (https://kmtnet.kasi.re.kr/ulens/) from the KMTNet system operated by the Korea Astronomy and Space Science Institute (KASI) at three host sites of CTIO in Chile, SAAO in South Africa, and SSO in Australia. Data transfer from the host site to KASI was supported by the Korea Research Environment Open NETwork (KREONET).
 
 Working folder: lens-hunt-1
