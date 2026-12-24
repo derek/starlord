@@ -52,16 +52,40 @@ RA 271.178317, Dec -18.305774. How far below its normal brightness it was, in ma
 | Since September 2020 | 0 | NEOWISE, ZTF, SPHEREx (to autumn 2026) |
 
 - **The fade is real.** Pan-STARRS, VISTA and ZTF were not used to find it, and all show it. Eight neighbours in the same VISTA pictures stayed steady to 0.034 magnitudes.
-- **It has no colour.** The star lost the same factor, about 200, at three infrared wavelengths. Ordinary space dust that takes 5.8 magnitudes at 2.15 µm would take about 15 at 1.25 µm.
-- **It is not a pulsating or dust-making giant.** It was steady before and after, and shows no glow of warm dust.
+- **It has no colour from 1.25 to 2.15 µm.** The star lost the same factor, about 200, at three infrared wavelengths. The middle of the event was opaque, so the last 0.5% may be light leaking or scattered around the edge.
+- **Something warm kept glowing there.** From 2015 to 2018, about 3.5% of the normal light was left at 4.6 µm and 1.1% at 3.4 µm. Dust near 540 K (about 270 °C) fits. See the closer look below.
+- **It is not a pulsating giant.** It would have to shrink about 14 times with no change of temperature.
 
 **Timing:** a straight line through the 2013 and 2014 readings starts near December 2012, but no picture was found between April 2012 and April 2013. The event lasted about 7.8 years, with a slow fall and a faster return. On the way back it dipped again near 23 May and 23 July 2020, which could be structure in the screen or the star's own small changes. No repeat is seen, and the dates rule out one every 22 years or less. The edges of the event are slightly red and the middle has no colour.
 
-*Corrected on 24 December 2026: the September 2019 fade was first given as 2.8, which still included light from neighbouring stars, and the last normal reading as May 2012 (it was 20 April).*
+*Corrected on 24 December 2026: an earlier version said the star showed no glow of warm dust. It did, during the dark years. Also, the September 2019 fade was first given as 2.8, which still included light from neighbouring stars, and the last normal reading as May 2012 (it was 20 April).*
+
+## Closer look, 24 December 2026
+
+We fitted the star's place and its neighbours together in 480 public WISE pictures from 2014 to 2024.
+
+| Wavelength | Light left in the dark years |
+|---|---|
+| 1.25, 1.65, 2.15 µm (2017) | 0.5% |
+| 3.4 µm (2015 to 2018) | 1.0 to 1.2% |
+| 4.6 µm (2015 to 2018) | 3.4 to 3.5% |
+
+- **Controls:** 29 empty places nearby gave at most 0.12%. The unTimely catalogue, made by others, has the same source at the same brightness.
+- **Steady:** the 4.6 µm light stayed between 3.1 and 4.3% from late 2014 to early 2019.
+- **There before the fade?** In 2010 the star was about 0.5 magnitudes brighter at 12 µm than similar stars nearby, roughly what such dust would add. Only a hint: 13% of those stars show as much.
+
+| Explanation | After this look |
+|---|---|
+| Dusty disc round an unseen partner | Fits best. Epsilon Aurigae, eclipsed by such a disc every 27 years, has a disc at 550 K (arXiv 1003.3694) |
+| Cold dust cloud drifting by | Unlikely: it would not glow. Only a very deep and very even cloud could copy the 4.6 µm light |
+| Dust made by the giant itself | Less likely, not ruled out. R Coronae Borealis stars glow steadily too, but this glow is weak and no other fade is known |
+| Deep pulsation | Ruled out by the equal loss at three wavelengths |
+
+A spectrum would separate the first and third. Dark Energy Camera pictures from May 2013 and June 2014 exist, but the archive refused connections.
 
 **What it might be:** something large and opaque passing in front, perhaps a dusty disc around a companion. Gaia17bpp (arXiv 2306.12409) is the closest known case: 4.5 magnitudes for over 6.5 years. The giant label rests on colours, and the distance is unknown because Gaia has no entry at its place.
 
-**Is it new?** It is in ordinary star catalogues, in a machine-made list of young star candidates, and as the unclassified alert ZTF20abemyzw from its return. The dimming is not in VSX, the supernova lists, Skydex, 160 VizieR tables that cover the spot, or the titles of papers that cite Gaia17bpp. Couldn't check: SIMBAD (no answer).
+**Is it new?** It is in ordinary star catalogues, in a machine-made list of young star candidates, and as the unclassified alert ZTF20abemyzw from its return. The dimming is not in VSX, the supernova lists, Skydex, 160 VizieR tables that cover the spot, or the titles of papers that cite Gaia17bpp. SIMBAD, through its South African mirror, lists nothing within 20 arcsec.
 
 **Skydex-worthy:** yes, as a candidate.
 
