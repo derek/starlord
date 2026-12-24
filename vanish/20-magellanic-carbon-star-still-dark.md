@@ -2,7 +2,7 @@
 
 24 Dec 2026, card vanishedstar@2, deep run, seed 576055192. [Report 199](https://starhunter.fun/result/199), with all pictures and tables.
 
-**Result:** no vanished star was found. In four patches of Andromeda and Triangulum, 1,051 of 1,148 old stars were checked. Two flagged stars are still there and one couldn't be checked. An extra search in infrared light turned up a known star in the Large Magellanic Cloud that went dark in 2022 and 2023 and was still dark in November 2026. It is an unconfirmed signal. Something thick and dusty is probably blocking it. A [closer look](#a-closer-look-later-the-same-day) the same day points to hot gas glowing around a covered star.
+**Result:** no vanished star was found. In four patches of Andromeda and Triangulum, 1,051 of 1,148 old stars were checked. Two flagged stars are still there and one couldn't be checked. An extra search in infrared light turned up a known star in the Large Magellanic Cloud that went dark in 2022 and 2023 and was still dark in November 2026. It is an unconfirmed signal. Something thick and dusty is probably blocking it. A [closer look](#a-closer-look-later-the-same-day) the same day points to hot gas glowing around a covered star. A [third look](#a-third-look-trying-to-knock-it-down) tried to knock the find down. It held up, but two side claims were toned down.
 
 **Practice:** M31-2014-DS1, the known vanished star, was the only one flagged of 553, as the card expects.
 
@@ -56,7 +56,7 @@ We acknowledge ESA Gaia, DPAC and the Photometric Science Alerts Team (http://gs
 ## A closer look, later the same day
 
 - **The glow fits hot gas.** A model of glowing acetylene, hydrogen cyanide, carbon monoxide and C3 fits the 540 SPHEREx measurements between 2.75 and 5.02 microns far better than dust alone (chi-square 735 against 1,488). The best fit has the first two at 1,600 K and the other two at 500 K. Both are at the edge of the range tried, so the temperatures are rough. Acetylene and hydrogen cyanide can't be told apart. The area glowing at 3.1 microns is about as wide as the star.
-- **Fine soot alone can't be the blocker.** At 3.4 microns the light was dimmed 0.54 times as much as red light. Soot grains of 0.1 micron would give 0.05. A mix with much bigger grains, 0.5 to 0.7 micron, fits. Grains that size are common in old discs, but this is not proof of one.
+- **An even screen of fine soot can't be the blocker.** At 3.4 microns the light was dimmed 0.54 times as much as red light. An even screen of 0.1 micron soot would give 0.05. *Corrected in the third look:* we first said the dust needs grains of 0.5 to 0.7 micron. If the cover has a soft edge, grains of 0.2 to 0.3 micron fit.
 - **A new soot shell all around the star is unlikely.** It would have to glow with all the light it blocks. SPHEREx allows that only if it is colder than about 240 K, which puts it beyond about 140 times the Earth-Sun distance. Dust would have needed over 300 km/s to get there in time.
 - **What is left:** a dusty disc around an unseen companion, or one dense cloud thrown our way. The disc is the better guess, because the star has been dark for about three years. It is not settled, but see the second look below.
 - **Nothing else like it in the sample.** 13 other faded carbon and R CrB stars in the Magellanic Clouds, measured the same way, show no glow at 3.1 microns. Their largest fade at 3.4 microns is 1.14 magnitudes, against 2.95 here. Some may have recovered before SPHEREx looked.
@@ -68,7 +68,7 @@ Tip: compare a strange spectrum with other stars that faded, not only with norma
 
 ## A second look, the same day
 
-- **It is still getting darker.** From late 2025 to 2026 the light at 2.4 to 4.2 microns, leaving out the gas glow, fell to half (0.50 ± 0.03). Seven neighbours in the same photos stayed level (0.97 to 1.03), and the gas glow barely changed.
+- **It is still getting darker.** From late 2025 to 2026 the light at 2.4 to 4.2 microns, leaving out the gas glow, fell by about 40 to 50% (*corrected in the third look*; our own fit gives 0.50 ± 0.03 of the light left). Seven neighbours in the same photos stayed level (0.97 to 1.03), and the gas glow barely changed.
 - **What that means:** one cloud thrown off in 2022 should be spreading and thinning by now. So that idea got weaker, and a disc got stronger. Dust puffed out again and again in our direction is still possible.
 - **The gas is probably not behind the same cover**, because it did not fade along with the starlight.
 - **No warm disc showed before the fade.** Spitzer and WISE brightness out to 12 microns matched 85 similar carbon stars nearby. Warm dust (300 to 900 K) could have caught at most about 3% of the star's light. A thin disc, or one seen edge-on, passes that test.
@@ -77,6 +77,31 @@ Tip: compare a strange spectrum with other stars that faded, not only with norma
 - **Not checked:** SIMBAD is still down. The main NOIRLab archive still fails, so newer or private photos may be missing.
 
 Tip: when the NOIRLab archive is down, the image service of its Data Lab (datalab.noirlab.edu/sia/nsa) still lists and cuts out DECam photos.
+
+## A third look: trying to knock it down
+
+A fresh check was given only the star's position and the raw data, not our conclusion, and asked to find what is wrong. It wrote its own fit of 1,337 SPHEREx cut-outs with 357 stars, 16 control stars and 12 empty spots.
+
+**What held up**
+- The fade is real, and it is this star: not a bad photo, a mix-up, a moving star or a blend. The light left is within 0.3 arcseconds of the star.
+- The 3.1 micron peak and the rise beyond 4.3 microns are real, and seen in both years.
+- The star kept fading into 2026, while the control stars stayed level (0.96 to 1.06).
+
+**What changed**
+- **How much it faded from late 2025 to 2026:** we said half. The fresh fit finds 39 ± 2% in the same colours, because it sets the zero level of the photos differently. "About 40 to 50%" is the fair wording.
+- **Dust grains:** a cover with a soft edge, thicker on one side, fits with ordinary grains of 0.2 to 0.3 micron (radius). Finer soot fits worse but is not ruled out once the star's own small swings are allowed for.
+- **The spectrum** is stitched together from photos taken months apart, and it is uncertain by 30 to 50% below 2.4 microns.
+- **The gases** fit well, but photos this blurred in colour can't prove which gases they are.
+
+**Is it already known?** SIMBAD was down again on 24 December. Instead we searched papers by seven of the star's names, arXiv, the web, Gaia's alerts and copies of the big lists. The only report found is still Gaia's 2022 alert. VSX lists it as a small variable and NED only as a star. The live Transient Name Server refused us. Gaia and an earlier spectral survey both call it a carbon star, while OGLE's list calls it oxygen-rich.
+
+**Public archives with nothing new:** ESO, ALMA, Las Cumbres, Gemini, Euclid, Chandra, NICER and eROSITA. The nearest Swift and XMM-Newton pointings are over 10 arcminutes away. Rubin has no alert here, and SkyMapper stops in 2021.
+
+**Couldn't be checked:** SIMBAD, NOIRLab's main archive, MAST's full list (only TESS showed up in an earlier partial look), OGLE since 2022, which is not public, and ATLAS, which needs a login. ASAS-SN photos are too coarse for so faint a star in such a crowded field.
+
+**Still open:** a disc around an unseen companion, repeated dust puffs, or a star that has truly become dimmer. Only new telescope time can settle it: a sharp 3 to 5 micron spectrum and brightness beyond 5 microns.
+
+Tip: before you quote how much a faint light changed, fit it again with a different zero level.
 
 ## Leads
 
