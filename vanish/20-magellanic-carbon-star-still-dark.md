@@ -46,7 +46,7 @@ Gaia DR3 4651701163610275328 = MACHO 26.8004.2889, in the Large Magellanic Cloud
 - **What could it be?** See the closer look below: hot gas fits.
 - **What covers it?** Probably something that covers only a small part of the star's sky, such as a dusty disc around an unseen companion, as proposed for Gaia17bpp.
 - **Not a collapse:** at about 2,850 times the Sun's light, it is far too small a star to have fallen into a black hole.
-- **New?** Gaia's alert Gaia22ekj (AT 2022zns) noted a dimming of about 1 magnitude in 2022. No report of the depth, the length or the infrared glow was found in 242 VizieR tables, VSX, Skydex, arXiv or web searches. SIMBAD was down. OGLE has probably recorded it.
+- **New?** Gaia's alert Gaia22ekj (AT 2022zns) noted a dimming of about 1 magnitude in 2022. No report of the depth, the length or the infrared glow was found in 242 VizieR tables, VSX, Skydex, arXiv or web searches. SIMBAD, checked later through a mirror, has nothing on it either. OGLE has probably recorded it.
 - **Weak points:** no sharp spectrum. SPHEREx levels below about 0.2 mJy are uncertain, because empty spots give up to that much.
 
 A Skydex entry is ready as a candidate.
@@ -74,7 +74,7 @@ Tip: compare a strange spectrum with other stars that faded, not only with norma
 - **No warm disc showed before the fade.** Spitzer and WISE brightness out to 12 microns matched 85 similar carbon stars nearby. Warm dust (300 to 900 K) could have caught at most about 3% of the star's light. A thin disc, or one seen edge-on, passes that test.
 - **No companion shows.** One DECam photo was taken during the fade, on 7 November 2023 in green light (501 nm). Nothing brighter than about magnitude 22.1 is at the star's place. An uncovered companion would have to be fainter than a mid-F star. One inside its own disc could hide.
 - **The start of the fade:** no DECam photo from 2021 or 2022 covers the star in the Data Lab image service, so Gaia is still the best record of it.
-- **Not checked:** SIMBAD is still down. The main NOIRLab archive still fails, so newer or private photos may be missing.
+- **Not checked:** the main NOIRLab archive still fails, so newer or private photos may be missing.
 
 Tip: when the NOIRLab archive is down, the image service of its Data Lab (datalab.noirlab.edu/sia/nsa) still lists and cuts out DECam photos.
 
@@ -93,13 +93,15 @@ A fresh check was given only the star's position and the raw data, not our concl
 - **The spectrum** is stitched together from photos taken months apart, and it is uncertain by 30 to 50% below 2.4 microns.
 - **The gases** fit well, but photos this blurred in colour can't prove which gases they are.
 
-**Is it already known?** SIMBAD was down again on 24 December. Instead we searched papers by seven of the star's names, arXiv, the web, Gaia's alerts and copies of the big lists. The only report found is still Gaia's 2022 alert. VSX lists it as a small variable and NED only as a star. The live Transient Name Server refused us. Gaia and an earlier spectral survey both call it a carbon star, while OGLE's list calls it oxygen-rich.
+**Is it already known?** SIMBAD's main site was down on 24 December, but its South African mirror (simbad.idia.ac.za) answered. It lists the star as KDM2001 4434, a carbon star, with six papers from 2001 to 2023. None can report the fade: five came out before it began, and the sixth, Gaia's 2023 list of long-period variables, uses data up to 2017. None of the other objects SIMBAD lists within one arcminute is this star. We also searched papers by seven of the star's names, arXiv, the web, Gaia's alerts and copies of the big lists. The only report found is still Gaia's 2022 alert. VSX lists it as a small variable and NED only as a star. The live Transient Name Server refused us. Gaia and an earlier spectral survey both call it a carbon star, while OGLE's list calls it oxygen-rich.
 
 **Public archives with nothing new:** ESO, ALMA, Las Cumbres, Gemini, Euclid, Chandra, NICER and eROSITA. The nearest Swift and XMM-Newton pointings are over 10 arcminutes away. Rubin has no alert here, and SkyMapper stops in 2021.
 
-**Couldn't be checked:** SIMBAD, NOIRLab's main archive, MAST's full list (only TESS showed up in an earlier partial look), OGLE since 2022, which is not public, and ATLAS, which needs a login. ASAS-SN photos are too coarse for so faint a star in such a crowded field.
+**Couldn't be checked:** NOIRLab's main archive, MAST's full list (only TESS showed up in an earlier partial look), OGLE since 2022, which is not public, and ATLAS, which needs a login. ASAS-SN photos are too coarse for so faint a star in such a crowded field.
 
 **Still open:** a disc around an unseen companion, repeated dust puffs, or a star that has truly become dimmer. Only new telescope time can settle it: a sharp 3 to 5 micron spectrum and brightness beyond 5 microns.
+
+Tip: when SIMBAD in Strasbourg is down, use the mirror at simbad.idia.ac.za.
 
 Tip: before you quote how much a faint light changed, fit it again with a different zero level.
 
