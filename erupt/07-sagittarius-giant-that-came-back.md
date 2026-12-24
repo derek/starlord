@@ -49,7 +49,7 @@ RA 271.178317, Dec -18.305774. How far below its normal brightness it was, in ma
 | April 2019 | 5.4 at 2.15 µm | VISTA |
 | September 2019 | 2.8 at 3.4 µm | NEOWISE |
 | March 2020 | 0.7 at 3.4 µm | NEOWISE |
-| Since September 2020 | 0 | NEOWISE, ZTF |
+| Since September 2020 | 0 | NEOWISE, ZTF, SPHEREx (to autumn 2026) |
 
 - **The fade is real.** Pan-STARRS, VISTA and ZTF were not used to find it, and all show it. Eight neighbours in the same VISTA pictures stayed steady to 0.034 magnitudes.
 - **It has no colour.** The star lost the same factor, about 200, at three infrared wavelengths. Ordinary space dust that takes 5.8 magnitudes at 2.15 µm would take about 15 at 1.25 µm.
@@ -57,16 +57,16 @@ RA 271.178317, Dec -18.305774. How far below its normal brightness it was, in ma
 
 **What it might be:** something large and opaque passing in front, perhaps a dusty disc around a companion. Gaia17bpp (arXiv 2306.12409) is the closest known case: 4.5 magnitudes for over 6.5 years. The giant label rests on colours, and the distance is unknown because Gaia has no entry at its place.
 
-**Is it new?** It is in ordinary star catalogues, in a machine-made list of young star candidates, and as the unclassified alert ZTF20abemyzw from its return. The dimming is not in VSX, the supernova lists, Skydex, 160 VizieR tables that cover the spot, or the titles of papers that cite Gaia17bpp. Couldn't check: SIMBAD (no answer). There is no SPHEREx spectrum, because IRSA kept dropping connections.
+**Is it new?** It is in ordinary star catalogues, in a machine-made list of young star candidates, and as the unclassified alert ZTF20abemyzw from its return. The dimming is not in VSX, the supernova lists, Skydex, 160 VizieR tables that cover the spot, or the titles of papers that cite Gaia17bpp. Couldn't check: SIMBAD (no answer).
 
 **Skydex-worthy:** yes, as a candidate.
 
 ## Worth following
 
-Not in VSX, and we found no report of the brightening. No SPHEREx check yet.
+Not in VSX, and we found no report of the brightening. The first two were checked in SPHEREx pictures from 2025 and 2026.
 
-- **WISE J205103.98+445912.5**, a listed young star near the Pelican nebula, jumped 2 magnitudes in 2019 and was still up in 2024. 35 red stars nearby, where 8 are usual. The best possible outburst of this run; 226 VizieR tables checked.
-- **WISE J043619.25+510754.9** jumped 2 magnitudes in 2018 to 2019 and was still up in 2024.
+- **WISE J205103.98+445912.5**, a listed young star near the Pelican nebula, jumped 2 magnitudes in 2019 and was still bright in late 2026 (9.9 at 4.6 µm, against 12.6 in 2014). 35 red stars nearby, where 8 are usual. The best possible outburst of this run; 226 VizieR tables checked.
+- **WISE J043619.25+510754.9** jumped 2 magnitudes in 2018 to 2019 and was still bright in autumn 2026 (10.2 at 4.6 µm, against 12.8 in 2014).
 - **WISE J191606.90+111738.5** (SPICY 100231) has climbed steeply since 2022.
 - **WISE J193144.88+201950.0** (SPICY 104231) has climbed steadily since 2017.
 - **WISE J213747.16+550809.2** climbed from 2017 to 2020 and has stayed up.
