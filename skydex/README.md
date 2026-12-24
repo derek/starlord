@@ -30,6 +30,7 @@ How our finds go to Skydex (skydex.org, GitHub macrogrants/skydex), and where ea
 - **gaia-dr4-two-dark-lens-candidates:** two lenses too heavy to be ordinary stars that stay hidden, from [lens 4](../lens/04-two-lenses-that-do-not-shine.md).
 - **galactic-bulge-twice-lensed-stars:** five places that look lensed twice, from [lens 3](../lens/03-five-southern-stars-lensed-twice.md).
 - **gaia-alerts-unlisted-microlensing:** 34 brightenings that look like lensing, from [lens 7](../lens/07-recent-brightenings-nobody-labelled.md).
+- **gaia-dr4-4050790021483486592-visible-red-dwarf-lens:** a red dwarf that seems to have bent a far star's light, from [lens 8](../lens/08-the-red-dwarf-that-bent-the-light.md).
 - **cd-61-3575-51-year-eclipse-candidate:** the supergiant that dimmed twice, from [ejections 1](../ejections/01-century-plates.md).
 - **gaia-dr3-3097448053583557120-transient-gas:** the dead star with gas that came and went, from [crumbs 1](../crumbs/01-gas-that-came-and-went.md).
 - **cwise-j0901-j0635-galactic-band-t-dwarfs:** two likely cold brown dwarfs in the Milky Way band, from [cold 1](../cold/01-two-in-the-milky-way-band.md).
