@@ -55,3 +55,7 @@ In these four the curve is slightly lopsided in just the way Earth's trip around
 - Gaia's alert list (gsaweb.ast.cam.ac.uk/alerts/alerts.csv) has a comment for each alert. Always match against it before calling a lensing event new.
 - With both telescopes, allow for Earth's motion. Fits that seemed to need a bright neighbour often no longer did.
 - ZTF lens lists: Zhai et al. 2025 tables are at Zenodo 13829674.
+
+## Data credits
+
+We acknowledge ESA Gaia, DPAC and the Photometric Science Alerts Team (http://gsaweb.ast.cam.ac.uk/alerts). ZTF light curves came through SNAD (Malanchev et al. 2023). OGLE and KMTNet were used only as event lists to match against; none of their brightness measurements are used here.
