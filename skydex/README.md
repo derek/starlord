@@ -31,6 +31,7 @@ How our finds go to Skydex (skydex.org, GitHub macrogrants/skydex), and where ea
 - **cd-61-3575-51-year-eclipse-candidate:** the supergiant that dimmed twice, from [ejections 1](../ejections/01-century-plates.md).
 - **gaia-dr3-3097448053583557120-transient-gas:** the dead star with gas that came and went, from [crumbs 1](../crumbs/01-gas-that-came-and-went.md).
 - **cwise-j0901-j0635-galactic-band-t-dwarfs:** two likely cold brown dwarfs in the Milky Way band, from [cold 1](../cold/01-two-in-the-milky-way-band.md).
+- **m31-two-symbiotic-stars-bright-1990:** two star pairs in Andromeda that lit up around 1990, from [vanish 15](../vanish/15-andromeda-two-stars-bright-in-1990.md).
 
 ## On hold
 
