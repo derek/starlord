@@ -68,6 +68,30 @@ Maybe. A rogue planet has no star, so we looked harder for one, and for a better
 - **Check on the known planet:** the model gives 0.4 to 2 Jupiters, or more if light objects are rare. The measured weight is 0.22, so our weights may be too high. The star search found nothing there, as it should.
 - **Second bumps:** none, but KMTNet's light curves cover only one season per event.
 
+## The 68 weaker events, refitted
+
+The first pass set aside 68 events (2016 to 2025) whose automatic fit hinted at a star-size signal. Each has now had the same careful fit and tests as the five: disc against point, the luck test with made-up point-star events, the symmetry test, agreement between the three sites, and fits with and without extra unlensed light.
+
+- **Two pass everything, and both are already published.** KMT-2019-BLG-1820 (OGLE-2019-BLG-1182) and KMT-2019-BLG-0703 are in Kim et al. 2021 (arXiv:2007.06870), which the first "already known" list had missed. The fits here agree with theirs: star-to-lens size ratio 0.0703 against 0.0701 (tE 3.14 against 3.13 days), and 0.169 against 0.171 (tE 2.34 against 2.31 days). That is an independent check of the method.
+- **Five show something but fail a test.** KMT-2018-BLG-0846 and KMT-2018-BLG-0887 have strong signals in all three sites, but the fitted size changes by a factor of two or more with the assumed share of unlensed light and the fit is poor. KMT-2018-BLG-0342 has the same problem with a weaker signal. KMT-2025-BLG-0298 shows the signal in one site only. KMT-2025-BLG-0401 shows it only when no extra light is allowed.
+- **The other 61 fade** on the careful fit, or are lopsided, or disagree between sites.
+
+So the count stays at five. Table: `weak_events_refit.csv` in the project files.
+
+## When could a telescope look for a host star?
+
+Lens and star drift apart, and a host star (if there is one) travels with the lens. Published plans for similar candidates wait for a gap of about 80 to 100 thousandths of an arcsecond (mas) and a 39 m telescope (Kim et al. 2021, arXiv:2007.06870, estimate that the ELT reaches a contrast of 11 magnitudes at 77 mas, enough for the faintest true stars beside a giant). The ELT plans first light in 2029 and first science in December 2030 (elt.eso.org/about/timeline). Using each lens's measured drift (uncertain by 10 to 20 percent):
+
+| Event | Drift (mas/yr) | Gap at start of 2027 | Gap in Dec 2030 | Reaches 80 mas |
+|---|---|---|---|---|
+| KMT-2021-BLG-2019 | 8.8 | 48 | 82 | 2030.7 (2029 to 2033) |
+| KMT-2022-BLG-2009 | 7.7 | 33 | 64 | 2033 (2032 to 2034) |
+| KMT-2025-BLG-3184 | 7.8 | 10 | 41 | 2036 (2034.5 to 2038) |
+| KMT-2025-BLG-1134 | 7.5 | 12 | 41 | 2036 (2034 to 2039) |
+| KMT-2025-BLG-1322 | 3.6 | 6 | 20 | 2047.5 (2045.5 to 2050) |
+
+KMT-2021-BLG-2019 is ready just as the ELT starts science. Webb might try it sooner: Mróz et al. 2023 (arXiv:2303.04610) found that Keck images at 40 to 60 mas were too shallow but estimated Webb could find 66 to 87 percent of hosts there. Their background stars were fainter than this red giant, so the glare is worse here and that figure is only a rough guide.
+
 ## Gaia's three shortest events are not planets
 
 Gaia lists three lensing events under a day long. All three turn out to be something longer that Gaia happened to visit only once or twice.
@@ -79,7 +103,7 @@ Gaia lists three lensing events under a day long. All three turn out to be somet
 ## Worth following
 
 - Very sharp pictures some years from now, once lens and star have drifted apart, could show whether a star travels with any of the five.
-- About 30 weaker cases since 2021 were not followed up, for example KMT-2023-BLG-0675 and KMT-2025-BLG-1487.
+- The 68 weaker cases have now been refitted (see below): none is a new candidate.
 - DG1002.25.6949 deserves a proper two-body fit. Our rough one gives a companion about a third as heavy as the main lens.
 
 ## Tips
