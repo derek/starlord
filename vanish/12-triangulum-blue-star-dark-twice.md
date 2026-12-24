@@ -44,7 +44,7 @@ The errors leave out the uncertainty of the neighbours' share, which could move 
 - **No earlier dips found.** CFHT (2003-05 and 2020), Pan-STARRS (2010-14), 64 Gaia visits (2015-19) and Hubble (1998, 2007, 2017) all show it at normal brightness.
 - The first fade began gently in the winter of 2023-24. The bulk light curves have a gap from late February to late June 2024; the closer look below fills it.
 
-**What it means:** we don't know. Ultraviolet, green and red faded about equally, so ordinary thin dust alone does not fit well. Our best guess is something opaque passing in front, such as a dusty disc round a companion or thick clumps from the star itself. ASASSN-24fw, a star in our own galaxy, had a similar dip: eight months long and the same in every colour ([arXiv 2507.03080](https://arxiv.org/abs/2507.03080)).
+**What it means:** we don't know. Ultraviolet, green and red all nearly vanished, so the star did not simply cool, but the colours can't tell dust from a solid screen. Our best guess is something passing in front, such as a dusty disc round a companion or thick clumps from the star itself. ASASSN-24fw, a star in our own galaxy, had a similar dip: eight months long and the same in every colour ([arXiv 2507.03080](https://arxiv.org/abs/2507.03080)).
 
 ## A closer look, 24 Dec 2026
 
@@ -53,10 +53,18 @@ We asked whether the star itself changed or something passed in front of it, and
 **Stronger now**
 
 - **A third telescope saw it.** NASA's Swift shows the ultraviolet went dark too: 5 +/- 5% left on 9 to 17 June 2024, and 19 +/- 6% from 15 October to 6 November 2025 (mean of three filters, star alone). It was normal in every Swift year from 2007 to 2019.
-- **The light was lost about evenly.** In autumn 2025, green and red together were at 13 +/- 4%, close to the ultraviolet. Even dimming fits (chi2 6.8 for 12 values). Ordinary thin dust fits worse (16.9), because it should hide ultraviolet most. Over four periods of partial light the totals are 21.8 and 37.7. December 2024 alone slightly prefers dust.
 - **The star did not just cool.** A cooling star would keep or gain visible light. Here everything fell.
 - **No older dark spell.** 37 scanned Tautenburg plates from 1963 to 1996, in seven seasons, match the star at normal light. The full stack is at least 3.8 sigma away from a star at a tenth of its light. Three CFHT photos from 2001-02 are normal too, within a scale error of 7 to 23%.
 - **Any strict repeat shorter than 6.4 years is ruled out.**
+
+**A blind repeat** (same day)
+
+A fresh check re-measured the raw photos with its own code, without being told what we had found.
+
+- It found the same two fades: 9 +/- 6% (green) left in May to October 2024, 10 +/- 9% in June to November 2025, and 101 +/- 7% in August to November 2026. None of 40 comparison stars faded as much.
+- **It took back one claim.** We first wrote that the light was lost evenly in all colours, which would point to something opaque. The repeat finds no preference between even dimming and ordinary dust, so we no longer claim it. Dust in Triangulum also doesn't follow the Milky Way's pattern.
+- Safe to say: at least three quarters of the star's light was lost each time. The exact depth depends on how much light the neighbours give.
+- Las Cumbres V photos show the star still bright on 2 and 3 December 2026.
 
 **New about the shape** (103 more ZTF photos)
 
@@ -65,10 +73,10 @@ We asked whether the star itself changed or something passed in front of it, and
 
 **Still open**
 
-- No spectrum, so a shell thrown off by the star is not excluded. Dust with some light scattered round it could also look even.
+- No spectrum, so a shell thrown off by the star is not excluded.
 - On the plates, a spell at half light could hide. Short spells between photos could have been missed.
 - Old infrared surveys are too blurred for this crowded spot. JWST programme 9622 has planned infrared pictures that cover it, not yet taken on 24 December 2026.
-- SIMBAD was offline on every try.
+- SIMBAD was offline on every try, and the live TNS refused us. We searched instead NED, Gaia's alert list, Astronomer's Telegrams, arXiv, OpenAlex and four recent papers on Triangulum's hot stars. None reports these fades.
 
 **The main doubt:** no spectrum. A change in the star itself is not excluded.
 
