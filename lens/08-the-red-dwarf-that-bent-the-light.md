@@ -48,24 +48,52 @@ The lopsidedness is a number in days: Earth-motion signal (piE) times tE.
 - Allowing for Earth's motion improves the fit by 98 in chi-squared. The red dwarf's own curve is 8 worse than the best free curve and 90 better than one with no Earth motion.
 - Turned round, the test also works: the flare alone gives a parallax of 4.1 ± 0.6 mas. Gaia measured 4.70 ± 0.09. This uses the star's motion and weight.
 - If we reverse the star's motion or turn it by 90 degrees, the fit gets worse by 147 and 102.
-- We put 130 ordinary events through the same fit. Ten showed an Earth-motion signal as strong, two landed near the red dwarf's prediction, and none did both. With 42 stars tested, that makes a lucky match roughly a 1 in 20 chance, before counting that two sets of telescopes agree.
+- We put 130 ordinary events through the same fit. Ten showed an Earth-motion signal as strong, two landed near the red dwarf's prediction, and none did both. With 42 stars tested, we first put a lucky match at roughly 1 in 20. The harder test below gives a less comfortable number.
 
 **What could still be wrong:**
 
-- Slow drifts in the cameras can look like Earth's motion. If we allow each telescope a curved drift, the lead over a curve with no Earth motion drops from 90 to 26. The answer stays the same (61.0 ± 2.1 and 5.4 ± 1.7 days).
+- Slow drifts in the cameras can look like Earth's motion. If we allow each telescope a curved drift, the lead over a curve with no Earth motion drops from 90 to 26. The answer stays the same (61.0 ± 2.1 and 5.4 ± 1.7 days). See the harder tests below.
 - Most of the signal comes from Chile.
 - The light curve alone does not pick out this star. Other stars' distances and motions can fit too, because the far star's own motion is free. The case rests on this star being on the spot.
 - The lists give the position of the nearest known star, so the match in position is weaker proof than it looks.
 - The lens could be an unseen companion travelling with the red dwarf.
 - The flare does not weigh the star by itself: anything from 0.2 to 1 Sun fits.
 
-**Is it new?** We found no paper or list that names this star as the lens. It is not on Gaia's lensing list, in VSX, in Gaia's alerts or on Skydex. Couldn't check: SIMBAD, and MAST for Hubble pictures. VISTA took no pictures during the flare.
+**Is it new?** We found no paper or list that names this star as the lens. It is not on Gaia's lensing list, in VSX, in Gaia's alerts or on Skydex. Couldn't check: SIMBAD. VISTA took no pictures during the flare.
 
 **Skydex-worthy:** yes.
 
+## Harder tests, later the same day
+
+**Telescope conditions.** We took out each telescope's blur (seeing), sky glow and view through the air (airmass), then slow drifts. This uses the KMTNet data alone.
+
+| Taken out | Red dwarf's lead (chi-squared) | East part | North part |
+|---|---|---|---|
+| nothing | 100 | 58.2 ± 1.9 | 8.6 ± 1.7 |
+| seeing, sky, airmass | 106 | 58.6 ± 1.8 | 8.1 ± 1.6 |
+| also a straight drift | 67 | 58.9 ± 1.6 | 4.4 ± 2.4 |
+| also a curved drift | 31 | 61.3 ± 1.9 | 5.2 ± 1.5 |
+| also a yearly wave | 36 | 62.4 ± 1.6 | 3.6 ± 1.4 |
+
+Conditions do not explain the match. Slow drift can explain part of the lead, but the direction and size of the signal stay put.
+
+**Fakes in real noise.** We added copies of this flare to the KMTNet light curves of 358 other stars.
+
+- With no Earth motion in the fake, 4 of 358 (1.1%) still gave the red dwarf as big a lead as the real flare.
+- With the red dwarf as the lens, 226 of 358 (63%) did.
+- So the real flare looks far more like the second kind. But we tested 42 stars. If all were as easy to fool as this one, a lucky match would turn up about 1 time in 3. We have not measured that for the other 41.
+- With conditions and curved drift taken out, the test is weak: 55 of 358 fakes with no Earth motion reach the real lead of 31.
+
+**Sharp pictures.** None exist in the Hubble, Webb, Keck (NIRC2), Gemini or ESO archives. NOIRLab's archive was down.
+
+**Where to look.** The far star should now be 197 ± 9 mas from the red dwarf, to the west-southwest (position angle 256 ± 2 degrees). The gap grows by about 22 mas a year. The far star is 4 to 5 magnitudes fainter in I. The field is best placed from April to September.
+
+**The 2019 case**, KMT-2019-BLG-3285, went through the same drift test. Its star leads by 56, 43 and 25, but a free curve prefers a different, much longer event. Still can't tell.
+
 ## Worth following
 
-- Sharp pictures now. The two stars should be about 200 mas apart, which Hubble, Webb or a big telescope with adaptive optics can split. If the far star sits where the fit says, that settles it, and the gap would let someone weigh the red dwarf directly.
+- One sharp picture. Hubble, Webb or a big telescope with adaptive optics should be able to split the pair. If the far star sits where the fit says, that settles it, and the gap would let someone weigh the red dwarf directly.
+- OGLE watched this flare too. Its brightness data need its team's permission to publish, so we leave them out. They are the obvious independent check.
 - KMT-2019-BLG-3285 (Gaia DR4 ID in the report's table) is a weaker case of a visible star that may be the lens.
 
 ## Tips
