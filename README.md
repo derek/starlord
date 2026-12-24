@@ -19,7 +19,7 @@ Nothing here is a confirmed discovery. Finds are candidates or re-finds unless a
 | [shapes](shapes/) | galaxies bent out of shape, in Euclid pictures | 9 |
 | [partner](partner/) | stars swung around by a partner nobody can see | 2 |
 | [vanish](vanish/) | giant stars that disappeared from nearby galaxies | 21 |
-| [erupt](erupt/) | baby stars that suddenly brighten, along the Milky Way | 12 |
+| [erupt](erupt/) | baby stars that suddenly brighten, along the Milky Way | 13 |
 | [born](born/) | fast stars rewound to look for the cluster they were born in | 1 |
 | [crumbs](crumbs/) | rocky leftovers on white dwarfs, in DESI spectra | 1 |
 | [lens](lens/) | stars magnified by something passing in front | 12 |
