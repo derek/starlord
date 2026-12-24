@@ -29,6 +29,7 @@ How our finds go to Skydex (skydex.org, GitHub macrogrants/skydex), and where ea
 - **gaia-dr4-microlensing-repeaters:** six stars from [lens 1](../lens/01-six-that-brightened-twice.md).
 - **cd-61-3575-51-year-eclipse-candidate:** the supergiant that dimmed twice, from [ejections 1](../ejections/01-century-plates.md).
 - **gaia-dr3-3097448053583557120-transient-gas:** the dead star with gas that came and went, from [crumbs 1](../crumbs/01-gas-that-came-and-went.md).
+- **cwise-j0901-j0635-galactic-band-t-dwarfs:** two likely cold brown dwarfs in the Milky Way band, from [cold 1](../cold/01-two-in-the-milky-way-band.md).
 
 ## On hold
 
