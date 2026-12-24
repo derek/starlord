@@ -2,7 +2,7 @@
 
 24 Dec 2026, card vanishedstar@2, deep run, seed 576055192. [Report 199](https://starhunter.fun/result/199), with all pictures and tables.
 
-**Result:** no vanished star was found. In four patches of Andromeda and Triangulum, 1,051 of 1,148 old stars were checked. Two flagged stars are still there and one couldn't be checked. An extra search in infrared light turned up a known star in the Large Magellanic Cloud that went dark in 2022 and 2023 and was still dark in November 2026. It is an unconfirmed signal. Something thick and dusty is probably blocking it.
+**Result:** no vanished star was found. In four patches of Andromeda and Triangulum, 1,051 of 1,148 old stars were checked. Two flagged stars are still there and one couldn't be checked. An extra search in infrared light turned up a known star in the Large Magellanic Cloud that went dark in 2022 and 2023 and was still dark in November 2026. It is an unconfirmed signal. Something thick and dusty is probably blocking it. A [closer look](#a-closer-look-later-the-same-day) the same day points to hot gas glowing around a covered star.
 
 **Practice:** M31-2014-DS1, the known vanished star, was the only one flagged of 553, as the card expects.
 
@@ -43,8 +43,8 @@ Gaia DR3 4651701163610275328 = MACHO 26.8004.2889, in the Large Magellanic Cloud
 
 - **An odd leftover glow:** the light that is left peaks sharply at 3.1 microns and rises again from 4.4 to 5 microns. Another carbon star in the same galaxy shows no such peak.
 - **Is the glow real?** It shows in photos from both 2025 and 2026. It sits on the star, not on the neighbour 4.5 arcsec away. Five empty spots and seven nearby stars, measured the same way, show no peak.
-- **What could it be?** Carbon stars hold gases (hydrogen cyanide and acetylene) that act near 3.1 microns, and carbon monoxide acts near 4.7. If the star itself is covered, gas farther out could still be seen glowing. That is a guess, not a measurement.
-- **What covers it?** A thick shell of soot that has already cooled, or a dusty disc around an unseen companion, as proposed for Gaia17bpp. New hot dust close to the star is unlikely, because it would have made the star brighter at 4.6 microns, and it got fainter.
+- **What could it be?** See the closer look below: hot gas fits.
+- **What covers it?** Probably something that covers only a small part of the star's sky, such as a dusty disc around an unseen companion, as proposed for Gaia17bpp.
 - **Not a collapse:** at about 2,850 times the Sun's light, it is far too small a star to have fallen into a black hole.
 - **New?** Gaia's alert Gaia22ekj (AT 2022zns) noted a dimming of about 1 magnitude in 2022. No report of the depth, the length or the infrared glow was found in 242 VizieR tables, VSX, Skydex, arXiv or web searches. SIMBAD was down. OGLE has probably recorded it.
 - **Weak points:** no sharp spectrum. SPHEREx levels below about 0.2 mJy are uncertain, because empty spots give up to that much.
@@ -52,6 +52,19 @@ Gaia DR3 4651701163610275328 = MACHO 26.8004.2889, in the Large Magellanic Cloud
 A Skydex entry is ready as a candidate.
 
 We acknowledge ESA Gaia, DPAC and the Photometric Science Alerts Team (http://gsaweb.ast.cam.ac.uk/alerts).
+
+## A closer look, later the same day
+
+- **The glow fits hot gas.** A model of glowing acetylene, hydrogen cyanide, carbon monoxide and C3 fits the 540 SPHEREx measurements between 2.75 and 5.02 microns far better than dust alone (chi-square 735 against 1,488). The best fit has the first two at 1,600 K and the other two at 500 K. Both are at the edge of the range tried, so the temperatures are rough. Acetylene and hydrogen cyanide can't be told apart. The area glowing at 3.1 microns is about as wide as the star.
+- **Fine soot alone can't be the blocker.** At 3.4 microns the light was dimmed 0.54 times as much as red light. Soot grains of 0.1 micron would give 0.05. A mix with much bigger grains, 0.5 to 0.7 micron, fits. Grains that size are common in old discs, but this is not proof of one.
+- **A new soot shell all around the star is unlikely.** It would have to glow with all the light it blocks. SPHEREx allows that only if it is colder than about 240 K, which puts it beyond about 140 times the Earth-Sun distance. Dust would have needed over 300 km/s to get there in time.
+- **What is left:** a dusty disc around an unseen companion, or one dense cloud thrown our way. The disc is the better guess, because the star has been dark for about three years. It is not settled.
+- **Nothing else like it in the sample.** 13 other faded carbon and R CrB stars in the Magellanic Clouds, measured the same way, show no glow at 3.1 microns. Their largest fade at 3.4 microns is 1.14 magnitudes, against 2.95 here. Some may have recovered before SPHEREx looked.
+- **Has it happened before?** No long fade was seen in public surveys between about 1992 and 2021, though there are gaps. If a disc passes again and again, it takes decades.
+- **Not checked:** SIMBAD (down) and the DECam photo archive (its search failed). The ESO archive lists no photo of the star since 2022.
+- **What would settle it:** a sharper spectrum from 3 to 5 microns, and brightness beyond 5 microns.
+
+Tip: compare a strange spectrum with other stars that faded, not only with normal ones.
 
 ## Leads
 
