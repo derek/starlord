@@ -58,13 +58,25 @@ We acknowledge ESA Gaia, DPAC and the Photometric Science Alerts Team (http://gs
 - **The glow fits hot gas.** A model of glowing acetylene, hydrogen cyanide, carbon monoxide and C3 fits the 540 SPHEREx measurements between 2.75 and 5.02 microns far better than dust alone (chi-square 735 against 1,488). The best fit has the first two at 1,600 K and the other two at 500 K. Both are at the edge of the range tried, so the temperatures are rough. Acetylene and hydrogen cyanide can't be told apart. The area glowing at 3.1 microns is about as wide as the star.
 - **Fine soot alone can't be the blocker.** At 3.4 microns the light was dimmed 0.54 times as much as red light. Soot grains of 0.1 micron would give 0.05. A mix with much bigger grains, 0.5 to 0.7 micron, fits. Grains that size are common in old discs, but this is not proof of one.
 - **A new soot shell all around the star is unlikely.** It would have to glow with all the light it blocks. SPHEREx allows that only if it is colder than about 240 K, which puts it beyond about 140 times the Earth-Sun distance. Dust would have needed over 300 km/s to get there in time.
-- **What is left:** a dusty disc around an unseen companion, or one dense cloud thrown our way. The disc is the better guess, because the star has been dark for about three years. It is not settled.
+- **What is left:** a dusty disc around an unseen companion, or one dense cloud thrown our way. The disc is the better guess, because the star has been dark for about three years. It is not settled, but see the second look below.
 - **Nothing else like it in the sample.** 13 other faded carbon and R CrB stars in the Magellanic Clouds, measured the same way, show no glow at 3.1 microns. Their largest fade at 3.4 microns is 1.14 magnitudes, against 2.95 here. Some may have recovered before SPHEREx looked.
 - **Has it happened before?** No long fade was seen in public surveys between about 1992 and 2021, though there are gaps. If a disc passes again and again, it takes decades.
-- **Not checked:** SIMBAD (down) and the DECam photo archive (its search failed). The ESO archive lists no photo of the star since 2022.
+- **Photos since 2022:** the ESO archive lists no photo of the star since 2022.
 - **What would settle it:** a sharper spectrum from 3 to 5 microns, and brightness beyond 5 microns.
 
 Tip: compare a strange spectrum with other stars that faded, not only with normal ones.
+
+## A second look, the same day
+
+- **It is still getting darker.** From late 2025 to 2026 the light at 2.4 to 4.2 microns, leaving out the gas glow, fell to half (0.50 ± 0.03). Seven neighbours in the same photos stayed level (0.97 to 1.03), and the gas glow barely changed.
+- **What that means:** one cloud thrown off in 2022 should be spreading and thinning by now. So that idea got weaker, and a disc got stronger. Dust puffed out again and again in our direction is still possible.
+- **The gas is probably not behind the same cover**, because it did not fade along with the starlight.
+- **No warm disc showed before the fade.** Spitzer and WISE brightness out to 12 microns matched 85 similar carbon stars nearby. Warm dust (300 to 900 K) could have caught at most about 3% of the star's light. A thin disc, or one seen edge-on, passes that test.
+- **No companion shows.** One DECam photo was taken during the fade, on 7 November 2023 in green light (501 nm). Nothing brighter than about magnitude 22.1 is at the star's place. An uncovered companion would have to be fainter than a mid-F star. One inside its own disc could hide.
+- **The start of the fade:** no DECam photo from 2021 or 2022 covers the star in the Data Lab image service, so Gaia is still the best record of it.
+- **Not checked:** SIMBAD is still down. The main NOIRLab archive still fails, so newer or private photos may be missing.
+
+Tip: when the NOIRLab archive is down, the image service of its Data Lab (datalab.noirlab.edu/sia/nsa) still lists and cuts out DECam photos.
 
 ## Leads
 
