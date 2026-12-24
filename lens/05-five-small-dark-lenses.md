@@ -100,6 +100,10 @@ Gaia lists three lensing events under a day long. All three turn out to be somet
 - **0.41 days** (4050933786966676608): really OGLE-2014-BLG-1977, 7.6 days.
 - **0.71 days** (4256175086963508608, in Scutum): a half-day spike on top of a longer event already published as a two-body lens (DG1002.25.6949).
 
+## Archive
+
+The data, code, figures and videos are archived on Zenodo: [doi:10.5281/zenodo.25594328](https://doi.org/10.5281/zenodo.25594328).
+
 ## Worth following
 
 - Very sharp pictures some years from now, once lens and star have drifted apart, could show whether a star travels with any of the five.
