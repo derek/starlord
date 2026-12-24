@@ -39,6 +39,7 @@ How our finds go to Skydex (skydex.org, GitHub macrogrants/skydex), and where ea
 - **wise-j095756-575653-carina-ice-climber:** the ice-wrapped climber of [erupt 8](../erupt/08-carina-seen-through-ice.md).
 - **gaia21bkw-two-stars-dusty-edge:** the young star whose jumps look like two stars behind dust, from [erupt 10](../erupt/10-perseus-two-stars-behind-dust.md).
 - **lmc-carbon-star-4657364683562736384-dust-fade-return:** a carbon star in the Large Magellanic Cloud that went dark and came back, from [vanish 19](../vanish/19-magellanic-carbon-star-dark-and-back.md).
+- **lmc-carbon-star-4651701163610275328-dark-since-2023:** a carbon star in the Large Magellanic Cloud that went dark and stayed dark, from [vanish 20](../vanish/20-magellanic-carbon-star-still-dark.md).
 
 ## On hold
 
