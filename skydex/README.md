@@ -42,6 +42,7 @@ How our finds go to Skydex (skydex.org, GitHub macrogrants/skydex), and where ea
 - **lmc-carbon-star-4651701163610275328-dark-since-2023:** a carbon star in the Large Magellanic Cloud that went dark and stayed dark, from [vanish 20](../vanish/20-magellanic-carbon-star-still-dark.md).
 - **wise-j180001-225547-dusty-nova-2015:** two lights that flared behind dust in 2015 and 2017, from [erupt 13](../erupt/13-two-lights-that-came-and-went.md).
 - **2mass-j20500940-4426522-outburst-ended:** a baby star near the Pelican Nebula whose outburst seems to be over, from [vanish 22](../vanish/22-pelican-baby-star-outburst-over.md).
+- **wise-j161946-492722-infrared-microlensing:** the giant behind dust that was probably magnified, from [lens 13](../lens/13-a-giant-behind-the-dust.md).
 
 ## On hold
 
