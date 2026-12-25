@@ -28,7 +28,7 @@ How our finds go to Skydex (skydex.org, GitHub macrogrants/skydex), and where ea
 - **des-j051340-372933-supernova-candidate:** from [steeptno 5](../steeptno/05-columba.md).
 - **decam-2015-gct0065-independent-recovery:** the slow mover of [boom 1](../boom/01-libra.md), already listed as GCT0065.
 - **gaia-dr4-microlensing-repeaters:** six stars from [lens 1](../lens/01-six-that-brightened-twice.md).
-- **gaia-dr4-two-dark-lens-candidates:** two lenses too heavy to be ordinary stars that stay hidden, from [lens 4](../lens/04-two-lenses-that-do-not-shine.md).
+- **gaia18cov-dark-lens-candidate:** a lens too heavy to be an ordinary star that stays hidden, from [lens 4](../lens/04-two-lenses-that-do-not-shine.md). It replaces gaia-dr4-two-dark-lens-candidates, whose second lens did not hold.
 - **galactic-bulge-twice-lensed-stars:** five places that look lensed twice, from [lens 3](../lens/03-five-southern-stars-lensed-twice.md).
 - **gaia-alerts-unlisted-microlensing:** 34 brightenings that look like lensing, from [lens 7](../lens/07-recent-brightenings-nobody-labelled.md).
 - **gaia-dr4-4050790021483486592-visible-red-dwarf-lens:** a red dwarf that seems to have bent a far star's light, from [lens 8](../lens/08-the-red-dwarf-that-bent-the-light.md).
