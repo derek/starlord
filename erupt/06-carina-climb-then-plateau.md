@@ -53,9 +53,26 @@ RA 158.032534, Dec -58.042673, young star candidate SPICY 7148. Magnitudes, wher
 - **It is in a nursery.** 169 red stars lie within 0.15 degrees, where 22 are usual. The group's distance is about 2.7 kpc, but SPICY flags it as uncertain, and the star has no distance of its own.
 - **Its light passes through ice.** The spectrum dips at 3.0 µm (water) and 4.27 µm (carbon dioxide). Nearby stars show no such dips. The ice could be in the cloud and not around the star.
 
-**What it might be:** a baby star swallowing gas from its disc. A stellar merger or another slow outburst is not ruled out. A spectrum near 2.2 µm would show which.
+**What it might be:** a baby star swallowing gas from its disc. The closer look below favours that over a merger of two stars, but a merger or another slow outburst is not ruled out. A spectrum near 2.2 µm would show which.
 
-**Is it new?** The star is listed; the brightening is not, in VSX, VarWISE, the published list of eruptive young stars, Gaia alerts, Skydex or 184 VizieR tables that cover the spot. Couldn't check: SIMBAD (no answer), and the full tables of arXiv 2504.21237 and 2609.27039.
+**Closer look, 25 Dec 2026: young star or merger?** We compared its 4.6 µm light with known outbursts, using the same NEOWISE readings in half-year steps.
+
+| Object | What it is | Change after the top (magnitudes, plus means fainter) |
+|---|---|---|
+| This star | unknown | +0.10 after 2.5 years |
+| Gaia18dvy | young-star outburst | -0.15 after 2.5 years, -0.42 after 5 years |
+| V2493 Cyg | young-star outburst | -0.78 after 3.5 years |
+| V960 Mon | young-star outburst | +0.52 after 2 years, +0.71 after 5.8 years |
+| V1309 Sco | merger of two stars (2008) | +2.99 between 1.5 and 5.5 years after the outburst |
+
+- **It holds level like a young-star outburst.** Gaia18dvy is the closest match: level, a slow climb of about 0.4 magnitudes, a jump (2.7 magnitudes at 3.4 µm in all, against 3.1 here), then years on a plateau.
+- **The one merger we could compare faded fast.** V1309 Sco lost 3 magnitudes within a few years. WISE first saw it 1.5 years after its outburst, and it is the only merger compared, so this is a hint, not proof.
+- **Still bright in the newest public data.** No public SPHEREx image is newer than July 2026 (checked 25 Dec 2026).
+- **The slow climb before the jump does not decide it.** Both kinds of object can brighten slowly first.
+
+Table: `after_the_top_comparison.csv` on the [report](https://starhunter.fun/result/165).
+
+**Is it new?** The star is listed; the brightening is not, in VSX, VarWISE, the published list of eruptive young stars, Gaia alerts, Skydex or 184 VizieR tables that cover the spot. SIMBAD, read on 25 Dec 2026 through the copy kept by the Harvard name resolver, lists it only as a young star candidate with one reference, the SPICY catalogue. Couldn't check: the live SIMBAD site and its mirror (no answer), and the full tables of arXiv 2504.21237 and 2609.27039.
 
 **Skydex-worthy:** yes, as a candidate.
 
