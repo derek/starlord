@@ -2,7 +2,7 @@
 
 25 Dec 2026 (UTC), card supernova@8, seed 741048177. Main patch RA 348.62025 Dec -43.90021 (Grus), plus eight bonus patches from the same draw (Fornax, Eridanus, Pictor, Telescopium). [Star Hunter report 233](https://starhunter.fun/result/233).
 
-**Result:** 13 supernova candidates, possibly unreported, by the same rules as the earlier Skydex batches. The best one sat beside a galaxy with a measured distance, was caught rising in DECam photos in autumn 2018, and was seen independently by a second telescope (ZTF) in the same weeks. No spectra exist and none can be taken now, so they all stay candidates.
+**Result:** 13 supernova candidates, possibly unreported: each was seen on two or more nights in the photos, is absent in other years and is on no list we could check. The best one sat beside a galaxy with a measured distance, was caught rising in DECam photos in autumn 2018, and was seen independently by a second telescope (ZTF) in the same weeks. No spectra exist and none can be taken now, so they all stay candidates.
 
 ## The best light: NSC DR2 107865_6750
 
