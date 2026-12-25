@@ -39,7 +39,7 @@ Gaia DR3 203574272944403072 = IPHAS J044543.79+420425.8 = ZTF17aaannrp, in Aurig
 - **A hint of ice** (see the closer look for where it sits)**:** the light dips at 3 microns, where water ice absorbs. The dip is 51% deep while the star is faint and 14% while it returns. A steady neighbour in the same photos shows no dip.
 - **Is it real?** ZTF, NEOWISE and SPHEREx all saw it. A neighbour star 2 arcsec away stayed level in the same ZTF photos.
 - **Best guess:** something opaque or made of large grains, such as the raised edge of the star's own disc, moved in front of the star and its hot inner dust.
-- **New?** Listed as an emission-line star, as variable, and as a possible member of the cluster FSR 0717. No report of the long fade was found in 222 VizieR tables, VSX, the Gaia alerts, Skydex, arXiv or web searches. SIMBAD was down, and the live supernova list wasn't checked.
+- **New?** (SIMBAD was checked later, see the second closer look.) Listed as an emission-line star, as variable, and as a possible member of the cluster FSR 0717. No report of the long fade was found in 222 VizieR tables, VSX, the Gaia alerts, Skydex, arXiv or web searches. SIMBAD was down, and the live supernova list wasn't checked.
 - **Weak points:** no spectrum. SPHEREx reads twice as high as ZTF near 0.8 microns, probably because of faint haze in its large pixels. The faint-state dip rests on nine readings.
 
 A Skydex entry is ready as a candidate.
@@ -61,6 +61,14 @@ The strongest ordinary explanations were tested with public data.
 - **Best guess now:** thick dust, perhaps the raised edge of its own disc, hid the star and is now thinning. The leftover light may be scattered by icy dust farther out.
 - **Rhythm:** no repeating period showed up in both data sets tried (Gaia with ZTF photos, and ZTF alerts).
 - **Still missing:** a spectrum. None was found in SDSS or in the LAMOST DR5 list, and DESI could not be checked. The returning 3 micron readings all come from one day. The date of the drop after 1996 is unknown.
+
+## A second closer look (25 Dec 2026)
+
+- **Newer readings:** none yet. No SPHEREx image after 26 September 2026 was public. Its next pass over this star should come around February or March 2027.
+- **More of the return:** 28 more ZTF red photos, 8 July to 13 August 2026, were fitted. The star sat at 20 to 33% of its usual light (median 27%) the whole time, with no clear trend. So it stepped up from 12% between late January and early July, while behind the Sun, and then held. In September the infrared was still creeping up.
+- **The 3 micron dip against neighbours: stronger.** Two visits six months apart, while the star was hidden, agree: 0.46 and 0.45 mJy missing. Thirteen neighbour stars in the same images miss 0.03 mJy in the median, 0.23 at most.
+- **One caution:** counted in per cent, 3 of the 13 neighbours dip by 14% or more, and redder ones dip more. So part of the dip may be ice in dust between us and the whole field, and the 14% dip of the returning star would not stand out by itself.
+- **Already known? Still no.** SIMBAD (through its mirror) lists nothing within 14 arcsec. The Rochester list, a copy of the Transient Name Server and the Open Supernova Catalog list nothing within 10 arcsec. The live Transient Name Server couldn't be checked.
 
 We acknowledge ESA Gaia and DPAC. The Digitized Sky Surveys were produced at the Space Telescope Science Institute under U.S. Government grant NAG W-2166.
 
