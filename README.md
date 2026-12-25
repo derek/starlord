@@ -16,7 +16,7 @@ Nothing here is a confirmed discovery. Finds are candidates or re-finds unless a
 | [losttno](losttno/) | lost objects beyond Neptune | 3 |
 | [tesstno](tesstno/) | far movers in TESS images | 3 |
 | [boom](boom/) | supernovas in archive photos | 6 |
-| [shapes](shapes/) | galaxies bent out of shape, in Euclid pictures | 10 |
+| [shapes](shapes/) | galaxies bent out of shape, in Euclid pictures | 11 |
 | [partner](partner/) | stars swung around by a partner nobody can see | 5 |
 | [vanish](vanish/) | giant stars that disappeared from nearby galaxies | 25 |
 | [erupt](erupt/) | baby stars that suddenly brighten, along the Milky Way and in the Magellanic Clouds | 18 |
