@@ -51,6 +51,7 @@ How our finds go to Skydex (skydex.org, GitHub macrogrants/skydex), and where ea
 - **tic-322159738-triply-eclipsing:** two touching stars that a third star hides every 155 days, from [wobble 8](../wobble/08.md).
 - **tic-259122614-triply-eclipsing:** a third star that crosses a close, non-eclipsing pair every 325 days, from [wobble 9](../wobble/09.md).
 - **decam-archival-supernova-candidates-3:** 13 more supernova candidates; the best one rose and faded like a type Ia in December 2013, from [boom 6](../boom/06-eridanus.md).
+- **decam-archival-supernova-candidates-4:** 13 more supernova candidates; the best one rose beside a galaxy in autumn 2018 and ZTF recorded it too, from [boom 7](../boom/07-eridanus.md).
 - **wisea-j043044-355951-repeating-protostar-flares:** a buried baby star that flared in 2017 and 2022 and is brightening again, from [erupt 17](../erupt/17-california-cloud-repeating-flares.md).
 - **tic-294690473-hidden-partner-eclipse:** a star whose hidden partner, found by Gaia, seems to have slid behind it in 2026, from [dip 1](../dip/01.md).
 
