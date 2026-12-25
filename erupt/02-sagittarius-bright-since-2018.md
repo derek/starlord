@@ -47,11 +47,22 @@ RA 268.80384, Dec -25.906359. Magnitudes, where smaller is brighter:
 - **Clearing dust alone falls a little short.** It would give 2.5 to 3.2 magnitudes at 4.6 µm, and at least 3.3 is seen. The margin is thin, so dust may have helped.
 - It is not in Gaia, so its distance is unknown.
 
-**What it might be:** a baby star swallowing gas from its disc, as FU Orionis stars do. Two stars merging, or a slow nova, is not ruled out. One near-infrared spectrum at about magnitude 12 would settle it.
+**What it might be:** a baby star swallowing gas from its disc, as FU Orionis stars do. A closer look (below) made a slow nova and a merger less likely, but a merger of two small stars is not ruled out. One near-infrared spectrum at about magnitude 12 would settle it.
 
-**Is it new?** The spot is in general sky surveys; the brightening is not in VSX, SPICY, the published list of eruptive young stars, Skydex or any of 217 VizieR tables that cover it. SIMBAD has only the clump and SPICY 68681, a different object 6.8 arcseconds away. Couldn't check: the full tables of Lucas et al. (2024) and of arXiv 2504.21237.
+**Is it new?** The spot is in general sky surveys; the brightening is not in VSX, SPICY, the published list of eruptive young stars, Skydex or any of 217 VizieR tables that cover it. SIMBAD (asked again through its mirror on 25 Dec 2026) has no entry for the star, only the clump and SPICY 68681, a different object 6.8 arcseconds away. The list in arXiv 2504.21237 is drawn from SPICY, which does not have the star. Couldn't check: the full table of Lucas et al. (2024).
 
 **Skydex-worthy:** yes, as a candidate.
+
+## Closer look, 25 Dec 2026
+
+The question: a young star's growth burst, two stars merging, or a slow nova? Public data only. The picture and tables are on [report 160](https://starhunter.fun/result/160).
+
+- **Shape of the rise.** The VIRAC2 catalogue (source 13235186004131) has 328 readings at 2.2 µm from 2010 to 2019. The star was already there before 2018, near magnitude 17: the catalogue lists it in about half of the pictures, with a median of 16.9, and our own measurement gives 17.6. It was a little brighter by mid-2017 (16.6), then 16.35 (April 2018), 15.9 (September 2018), 15.0 (March 2019) and 14.5 (August 2019). That is a smooth climb of 1.0 to 1.3 magnitudes a year, about three years in all. The whole rise at 2.2 µm is 5.1 to 5.8 magnitudes.
+- **Still level.** From September 2020 to March 2024 the NEOWISE trend is 0.03 magnitudes a year, slightly upward, and the colour between 3.4 and 4.6 µm stays between 1.06 and 1.19. Three SPHEREx visits (August 2025, February to March 2026, August to September 2026) give 9.59, 9.62 and 9.54 at 4.6 µm. That is six years without fading.
+- **No nova glow.** The SPHEREx spectrum shows no hydrogen line at 4.05 µm beyond what neighbour stars show (0.05 ± 0.03 of the level, against 0.04 for neighbours) and no bump near 4.5 µm. SPHEREx would only show strong lines.
+- **What was there before.** Its colour now suggests dust dims it by 2 to 3 magnitudes at 2.2 µm. If so, the star before 2018 was too faint to be a red giant nearer than about 8 kpc. A slow nova of the usual kind needs a red giant.
+- **Verdict.** A growth burst fits best: a smooth climb, six level years with a steady colour, and a cloud where stars are born. Known mergers peak sharply and then cool and redden, and novae show glowing gas; neither is seen here. A merger of two small stars is not ruled out. The 2.3 µm part of the spectrum has too few points to test for carbon monoxide.
+- **Lists.** No entry in SIMBAD, not in VarWISE, and no paper found by web search.
 
 ## Worth following
 
