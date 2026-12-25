@@ -76,7 +76,7 @@ For bursts:
 
 Two stars can still fit if each carries its own ring of hot dust, which comes out with it. That is a guess we cannot test with public data.
 
-Neutral: the only public speed measurement (APOGEE, January 2014, 15.3 km/s) matches the cluster and shows one set of lines. The model says the brighter star was then only 2 to 5 km/s off, so one measurement cannot tell. SIMBAD lists Gaia's RUWE as 1.05, which is normal. Couldn't check: the 2014 infrared spectra of the star and its companion (KMOS; the archive that holds them is offline).
+Neutral: the only public speed measurement (APOGEE, January 2014, 15.3 km/s) matches the cluster and shows one set of lines. The model says the brighter star was then only 2 to 5 km/s off, so one measurement cannot tell. Gaia's fit quality (RUWE 1.05) is normal. Couldn't check: the 2014 infrared spectra of the star and its companion (KMOS; the archive that holds them is offline).
 
 Tables: dig_rise_by_colour.csv, dig_control_levels.csv and dig_position_by_state.csv, with the report.
 
