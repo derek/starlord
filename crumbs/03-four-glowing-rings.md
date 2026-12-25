@@ -1,8 +1,10 @@
 # crumbs hunt 3: four dead stars that seem to wear glowing rings
 
-25 Dec 2026, card wdcrumbs@13. [Report 229](https://starhunter.fun/result/229), with all pictures and tables.
+25 Dec 2026, card wdcrumbs@13. [Report 229](https://starhunter.fun/result/229), with all pictures and tables. Corrected the same day: two of the four stars were already listed by another project.
 
-**Result:** four white dwarfs show the glow of hot calcium gas in public SDSS-V spectra. The lines are broad, and mostly two-peaked or lopsided, as expected when gas circles a star and part of it comes toward us while part goes away. Such rings are thought to be small rocky worlds that came too close and were torn apart. Only about two dozen white dwarfs are known to have one. Unconfirmed signals.
+**Result:** four white dwarfs show the glow of hot calcium gas in public SDSS-V spectra. The lines are broad, and mostly two-peaked or lopsided, as expected when gas circles a star and part of it comes toward us while part goes away. Such rings are thought to be small rocky worlds that came too close and were torn apart. Only a few dozen white dwarfs are known or suspected to have one. Unconfirmed signals.
+
+**Two are new to us, two were already listed.** The Cetus and Vulpecula stars, and the extra infrared light of the Cetus star, were listed first by Zarco (2026), [White dwarfs 2026: measurements](https://doi.org/10.5281/zenodo.23463397), from the same SDSS-V spectra. Ours is an independent check of those two. The Cassiopeia and Ophiuchus stars are not in that project.
 
 **Practice:** Gaia DR3 908957092928687104, a known polluted white dwarf, passed. Calcium K is 34σ.
 
@@ -31,11 +33,12 @@ Strength is the light added by the three calcium lines near 8,500 Å.
 
 - The Ophiuchus star has one night only, so it is the weakest of the four.
 - The Cassiopeia glow was 0.3 ± 0.6 Å in November 2023, against 2.55 before. That is a hint of change, not proof.
+- A second star sits 1 arcsecond from the Vulpecula star and shares its spectrum, so the glow is not yet tied to the white dwarf. Zarco (2026) points this out.
 - One sharp spectrum of each star would show the shape of the rings.
 
-**Is it new?** All four are catalogued white dwarfs. No report of the glow was found in three recent lists of gas rings, SIMBAD, VSX, Skydex or web searches. Couldn't check: the public GitHub project `alejandrozarco/white-dwarfs-2026`, whose description mentions gas discs in SDSS-V. It may already list some of these stars.
+**Is it new?** For the Cassiopeia and Ophiuchus stars, no report of the glow was found in three recent lists of gas rings, SIMBAD, VSX, Skydex, web searches or any file of Zarco (2026). The Cetus and Vulpecula stars are not new.
 
-**Skydex-worthy:** yes, as candidates.
+**Skydex-worthy:** yes, as candidates, led by the Cassiopeia star (19σ, four nights). The Ophiuchus star has one night only.
 
 ## Weaker leads
 
@@ -46,8 +49,13 @@ Strength is the light added by the three calcium lines near 8,500 Å.
 
 The search covered about 53,000 white dwarfs in DESI DR1 and 27,447 in SDSS-V DR20. About 7,000 of the faintest SDSS-V stars on the list were not downloaded. DESI DR1 had already been searched for this by others (ELG-54 to ELG-56 on Skydex).
 
+## A mistake in the search
+
+Two known ring stars, Gaia DR3 578709631539357440 and 671450448046315520, scored high and were wrongly set aside by eye. The checked list now marks them as known.
+
 ## Tips
 
+- Search Zenodo and GitHub projects for a star before calling it unlisted. Zenodo's search does not look inside archives, so download the likely ones and search the files.
 - The calcium lines at 8500.35, 8544.44 and 8664.52 Å (vacuum) find gas rings. Ask for all three, then check that hydrogen (6565 Å) does not glow.
 - Look at every high score by eye. Of 82, most were stars taking gas from a partner, heated partners with narrow lines, or leftover night-sky light.
 - Each SDSS-V file holds the single exposures too. A real glow shows up in every one.
