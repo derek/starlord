@@ -24,6 +24,18 @@ None in the TNS copy (Fink; thin before 2016), Rochester, Open Supernova Catalog
 
 Report: https://starhunter.fun/result/115. Working folder: `steeptno-hunt-9/` (`candidates_28.md`, `lights_28.csv`)
 
+## Closer look at light 9-4 (DGB01-001), 25 Dec 2026
+
+RA 60.09077 Dec -17.40966. Still a candidate: nobody took a spectrum.
+
+- **Late light:** a second method, with no fitted kernel, also finds light left at the spot. 17 Dec 2015: r 0.59 +/- 0.08, i 0.39 +/- 0.12, g 0.24 +/- 0.06 nanomaggy. 13 Feb 2016: z 1.10 +/- 0.34. With the stricter scatter of quiet-season photos: 3.1, 3.2, 1.7 and 3.3 sigma. Same photos as James Guillochon's follow-up on Skydex, so this tests the method, not the camera.
+- **New point:** VST ATLAS g photo of 16 Feb 2015, g = 22.65 +/- 0.17.
+- **Dwarf galaxy at the spot:** none seen to r 24.4 (3 sigma). A smaller one is still possible.
+- **Spectrum of the galaxy:** none in DESI DR1, NED, SIMBAD or ESO. Euclid DR1 does not cover the place.
+- **30 Sep 2014 g point:** the 8 to 9% error reported in that follow-up was not reproduced in the Legacy Surveys version of the photo (at most about 3%).
+- **SIMBAD (South African mirror):** nothing within 1 arcminute.
+- **What would settle it:** a sharp spectrum of the galaxy.
+
 ## Tips
 
 - When the NOIRLab archive is down, `legacysurvey.org/viewer/exposures/?ra&dec&layer=ls-dr10` gives every single-exposure picture of a spot. Data Lab `/sia/calibrated_all` (des_y3) has 2013-2016 cutouts.
