@@ -47,9 +47,20 @@ RA 102.084727, Dec -2.602388. Magnitudes, where smaller is brighter:
 
 **What it might be:** a baby star swallowing gas from its disc. It is still an open question, and a spectrum near 2.2 µm or longer would settle it.
 
-**Is it new?** The source is listed; the brightening is not, in VSX, the published list of eruptive young stars, VarWISE, WISE-VAULT, Skydex or 243 VizieR tables that cover the spot. SIMBAD lists it as a far-infrared source with 2 papers, but stopped answering before we could read which. Couldn't check: the unTimely mid-infrared variable catalogue, not online yet.
+**Is it new?** The source is listed; the brightening is not, in VSX, the published list of eruptive young stars, VarWISE, WISE-VAULT, Skydex or 243 VizieR tables that cover the spot. SIMBAD (checked 25 Dec 2026 through its South African mirror) has no object at the star itself; the nearest is the far-infrared source IRAS 06458-0233, 24 arcseconds away, whose 2 papers are the IRAS catalogue and Clarke et al. Neither reports a brightening. Couldn't check: the unTimely mid-infrared variable catalogue, not online yet.
 
 **Skydex-worthy:** yes, as a candidate.
+
+## Closer look, 25 Dec 2026: growth burst or merger?
+
+A young star's growth burst is now clearly favoured over a merger of two stars. It is not proven, and the find is still an unconfirmed signal.
+
+- **It was a buried young-star candidate before the climb.** In 2010 WISE measured 16.96, 12.86, 8.15 and 4.54 magnitudes at 3.4, 4.6, 12 and 22 µm, which is far redder than an ordinary star. It lies 5 arcseconds from S1, one of only 15 Herschel 70 µm sources in the cloud (0.69 Jy). The chance that an unrelated star sits within 6 arcseconds of one of those 15 is under 1 in 1,000.
+- **Its climb looks like a known growth burst.** Measured the same way in NEOWISE, Gaia18dvy gained 2.53 magnitudes at 4.6 µm from 2014 to 2024 and this star 2.67. Both became about 0.3 magnitudes bluer. Counting 2010, this star climbed for at least 13 years and has been level for three.
+- **Merged stars behaved differently.** V1309 Sco (merged 2008) and V4332 Sgr (1994) faded by 0.24 and 0.12 magnitudes over the same ten years. Published merger outbursts mostly peak and fade within about three years.
+- **What stays open.** NEOWISE caught no Galactic merger while it was rising, so that side of the comparison rests on remnants and on published cases. A merger inside a star-forming clump can't be excluded without a spectrum near 2.2 µm.
+
+Files: dig-1/ in the working folder (comparison_histories.csv, light_before_climb.csv, growth-burst-or-merger.png and the code).
 
 ## Worth following
 
