@@ -36,7 +36,9 @@ Report: https://starhunter.fun/result/107. Working folder: `fade-hunt-3/` (`hunt
 - **Blind re-analysis** (raw data only, not told the result): same eclipses; period 50.0924 +- 0.0003 d; giant's swing 75 +- 4 km/s (first analysis 79.7 +- 4); mass function 2.2-2.6 Suns, so the hot star is the heavier one. It could not pin down the giant's weight: 0.2 to 2 Suns are allowed. The 0.6 Suns above depends on Gaia's tentative parallax correction and the eclipse geometry.
 - **Speed pattern:** the speeds lead the eclipse clock by about 0.02 cycles, probably because the hot star's hydrogen lines blend with the calcium lines. The calcium lines are not clearly deeper in eclipse, so light from the neighbour in Gaia's spectra is not excluded.
 - **Next mid-eclipse:** 24 January 2027, 19:36 UTC +- 15 min (blind fit; first fit 19:44), then 15 March 2027, about 21:53 UTC.
-- **Not checked:** SIMBAD (mirrors unreachable), the ASAS-SN light curve itself, old photographic plates.
+- **ASAS-SN's own light curve** (V, 2015-18, blended with the neighbour): 7 points within 0.6 d of our predicted mid-eclipse, all 0.33-0.38 mag faint. ASAS-SN assigned the eclipses to the neighbour (a star about 3,100 light-years away).
+- **Harvard plates** (DASCH DR7, 407 clean plates 1900-89, blended): 7 plates from 1931-52 are 0.35-0.64 mag faint within a day of predicted mid-eclipse. A period scan peaks at 50.093 d; 600 random clocks reach 0.42 mag at most. So the period has held for 96 years.
+- **Not checked:** SIMBAD (mirror refused 8 tries on 26 Dec).
 - **Skydex:** entry `tic-187516123-stripped-giant-eclipse` prepared with code and tables.
 - **Would settle it:** sharp spectra near 12 January and 6 February 2027 and during the eclipse.
 - Lesson: search VSX and ASAS-SN out to 20 arcsec, not 4.
