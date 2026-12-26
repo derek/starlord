@@ -1,4 +1,4 @@
-# erupt hunt 7: a giant star in Sagittarius that lost over 99% of its light, then got it back
+# erupt hunt 7: a likely giant star in Sagittarius that lost over 99% of its light, then got it back
 
 24 Dec 2026, card eruptingstar@1, seed 745616767. [Report 180](https://starhunter.fun/result/180), with all pictures and tables.
 
