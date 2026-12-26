@@ -46,7 +46,7 @@ RA 212.468782, Dec -61.483052. Also SPICY 21017, a catalogued young-star candida
 
 **What it might be:** most likely a baby star swallowing gas from its disc, as FU Orionis stars do. Two stars merging can also brighten for years and then jump; the closer look below finds that unlikely, but not excluded. A dip between 2.5 and 3.1 µm could be water vapour, which fits both. One near-infrared spectrum would settle it, and at about magnitude 9 at 2.2 µm it is bright enough.
 
-**Is it new?** The star is listed; the brightening is not, in VSX, the published list of eruptive young stars, Gaia alerts, the supernova lists, Rubin alerts, ASAS-SN, Skydex or 99 VizieR tables that cover the spot. SIMBAD, checked on 24 Dec 2026 through its South African mirror, lists it only as a young-star candidate. Couldn't check: the full online table of 717 slowly changing young stars from arXiv 2504.21237, which may list its early climb.
+**Is it new?** The star is listed; the brightening is not, in VSX, the published list of eruptive young stars, Gaia alerts, the supernova lists, Rubin alerts, ASAS-SN, Skydex or 99 VizieR tables that cover the spot. SIMBAD, checked on 24 Dec 2026 through its South African mirror, lists it only as a young-star candidate. It is not in the full table of 717 slowly changing young stars from arXiv 2504.21237 either.
 
 **Skydex-worthy:** yes, as a candidate.
 
@@ -67,6 +67,14 @@ RA 212.468782, Dec -61.483052. Also SPICY 21017, a catalogued young-star candida
 - A merger of two small stars stays possible. One near-infrared spectrum would settle it.
 - Corrected: the old brightness at 1.24 µm is 16.98, not 16.74. The first value included light from the neighbour 2.7 arcseconds away.
 - We compared its SPHEREx spectrum with known bursts and mergers too, but too few of those had clean data to be a fair test.
+
+## Last checks, 26 Dec 2026
+
+- **Lists that were still open:** the star is not among the 717 slowly changing young stars of arXiv 2504.21237 (full table read), not on the live Transient Name Server within 60 arcseconds (a known supernova was found by the same search), and not in VarWISE within 30 arcseconds.
+- **Spectra:** none public. ESO, Gemini, MAST and APOGEE hold none. The ALMA and NOIRLab archives did not answer.
+- **X-rays:** no source in the eROSITA, XMM, Chandra or Swift catalogues.
+- **A fresh check that was not told our conclusion** fetched the NEOWISE data again and got the same climb. Three steady neighbours changed by 0.13 magnitudes at most. The light moved onto the young star as it brightened.
+- **Notes on the numbers:** NEOWISE blends in the steady neighbour 2.7 arcseconds away (about 37% of the old 3.4 µm light, 14% at 4.6 µm), so the true rise is somewhat larger than quoted. The 2025 jump rests on SPHEREx alone. The WISE-style name is built from the NEOWISE position; the 2010 WISE catalogues have no entry. Catalogue names: SPICY 21017, SSTGLMC G312.1518-00.0233, CatWISE J140952.45-612859.8.
 
 ## Worth following
 
