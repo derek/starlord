@@ -89,6 +89,17 @@ A spectrum would separate the first and third. Dark Energy Camera pictures from 
 
 **Skydex-worthy:** yes, as a candidate.
 
+## Spotlight checks, 26 December 2026
+
+A last round before the find was put forward for an article.
+
+- **A check that was not shown the conclusion** fetched the Pan-STARRS readings again and measured the VISTA pictures itself. It got the same fade to within 0.05 magnitudes, found the neighbours steady, the position the same to 0.3 arcsec in every survey, and the 4.6 µm glow at 3.3 to 4.7% in the separate unTimely catalogue. It could not break the find.
+- **Its weak points.** The 3.4 µm glow (1.1%) rests on our fit alone, because unTimely lists no source there in the dark years. Our fit does recover a neighbour 4 arcsec away that unTimely also misses, at a sensible colour. The dust temperature (540 K) depends on that value. The dark years were not flat: Ks 13.2 in mid 2016, 14.1 in 2017, 13.75 in April 2019. The star is in a machine-made list of young star candidates, so a young star dipping behind its own disc stays a low-rated third reading.
+- **Dark Energy Camera pictures, fetched at last** (through the Data Lab cut-out service). On 6 May 2013 the star is at r 23.0 (22.9 to 23.1 from sky noise alone, crowded field) against 21.25 when normal, so about 1.7 magnitudes down. On 28 and 29 June 2014 nothing is there to r 23.9. Two neighbours of r 21.6 and 22.0 keep their brightness in all five pictures. Five more exposures put the star in a gap between chips. This is a fourth telescope that saw the fade, and it changes no conclusion.
+- **Lists.** Gaia Science Alerts (27,076 alerts, nearest 987 arcsec away), Fink, ALeRCE and the Star Hunter brief-light check have nothing but ZTF20abemyzw. The live TNS search asks for a login, so it was not checked. The SIMBAD mirror, checked on 24 December, did not answer on 26 December.
+
+What only new telescope time can settle: a spectrum (ordinary giant, carbon-rich dust maker or young star) and radial velocities (an unseen partner).
+
 ## Worth following
 
 Not in VSX, and we found no report of the brightening. The first two were checked in SPHEREx pictures from 2025 and 2026.
