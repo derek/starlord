@@ -36,10 +36,10 @@ Gaia DR3 203574272944403072 = IPHAS J044543.79+420425.8 = ZTF17aaannrp, in Aurig
 | late August and September 2026 | SPHEREx, 0.8 to 5 microns | 44 to 80% |
 
 - **Not thin dust:** dust that leaves 12% of red light would leave over 75% at 2.2 microns. Only 22% was left.
-- **A hint of ice** (see the closer look for where it sits)**:** the light dips at 3 microns, where water ice absorbs. The dip is 51% deep while the star is faint and 14% while it returns. A steady neighbour in the same photos shows no dip.
+- **A hint of ice, unproven** (see the spotlight checks below)**:** the light dips at 3 microns, where water ice absorbs. The dip is 51% deep while the star is faint and 14% while it returns. A steady neighbour in the same photos shows no dip.
 - **Is it real?** ZTF, NEOWISE and SPHEREx all saw it. A neighbour star 2 arcsec away stayed level in the same ZTF photos.
 - **Best guess:** something opaque or made of large grains, such as the raised edge of the star's own disc, moved in front of the star and its hot inner dust.
-- **New?** (SIMBAD was checked later, see the second closer look.) Listed as an emission-line star, as variable, and as a possible member of the cluster FSR 0717. No report of the long fade was found in 222 VizieR tables, VSX, the Gaia alerts, Skydex, arXiv or web searches. SIMBAD was down, and the live supernova list wasn't checked.
+- **New?** (SIMBAD was checked later, see the second closer look.) Listed as an emission-line star, as variable, and as a possible member of the cluster FSR 0717. No report of the long fade was found in 222 VizieR tables, VSX, the Gaia alerts, Skydex, arXiv or web searches. At the time SIMBAD was down and the live supernova list wasn't checked; both were checked later and list nothing (see the sections below).
 - **Weak points:** no spectrum. SPHEREx reads twice as high as ZTF near 0.8 microns, probably because of faint haze in its large pixels. The faint-state dip rests on nine readings.
 
 A Skydex entry is ready as a candidate.
@@ -57,7 +57,7 @@ The strongest ordinary explanations were tested with public data.
 | The 3 micron dip is a measuring fault | nine refits, 19 neighbours, 5 empty spots | **Weaker.** It stayed in every refit, and the clean neighbours show none |
 | The ice is in the thing that hid the star | dip in the returning light alone | **Weaker.** The missing light at 3 microns is the same while hidden and while returning (0.47 and 0.42 mJy). The returned light alone shows a dip of -1% (95% range -7 to 10%) |
 
-- **New clue:** the star was 1.6 to 2.4 times brighter in six sky survey photos from 1953 to 1996 than in 2010 to 2014. Each photo was checked against 416 to 564 stars. So its "usual" light of the 2010s was already low.
+- **New clue:** the star was 1.6 to 2.4 times brighter in six sky survey photos from 1953 to 1996 than in 2010 to 2014. Each photo was checked against 416 to 564 stars. So its "usual" light of the 2010s was already low. This is likely, not certain: colour and H-alpha effects on old plates were not measured.
 - **Best guess now:** thick dust, perhaps the raised edge of its own disc, hid the star and is now thinning. The leftover light may be scattered by icy dust farther out.
 - **Rhythm:** no repeating period showed up in both data sets tried (Gaia with ZTF photos, and ZTF alerts).
 - **Still missing:** a spectrum. None was found in SDSS or in the LAMOST DR5 list, and DESI could not be checked. The returning 3 micron readings all come from one day. The date of the drop after 1996 is unknown.
@@ -84,6 +84,7 @@ A third round, to see whether the find is ready for a spotlight article.
 - **SPHEREx below 1 micron** reads about twice as high as ZTF (24% against 10 to 11% of the light left). Trust ZTF there.
 - **Still open, needs a spectrum:** an eclipse by a companion's disc, or an R Coronae Borealis star.
 - **Couldn't check:** ATLAS photometry (needs a login), DESI (service did not answer; it does not survey this part of the sky).
+- **Pictures corrected.** The summary picture and share card no longer lead with the ice hint, and picture 9's title now says the older brightness is likely, not certain.
 
 The full list of checks is in `checks_and_limits.csv` on the report.
 
