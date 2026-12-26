@@ -47,7 +47,7 @@ How our finds go to Skydex (skydex.org, GitHub macrogrants/skydex), and where ea
 - **2mass-j20500940-4426522-outburst-ended:** a baby star near the Pelican Nebula whose outburst seems to be over, from [vanish 22](../vanish/22-pelican-baby-star-outburst-over.md).
 - **sage-j053703-681317-lmc-protostar-outburst:** a baby star that flared up in the Large Magellanic Cloud, from [erupt 15](../erupt/15-magellanic-baby-star-outburst.md).
 - **wise-j161946-492722-infrared-microlensing:** the giant behind dust that was probably magnified, from [lens 13](../lens/13-a-giant-behind-the-dust.md).
-- **gaia19epm-visible-sun-like-lens:** the bright Sun-like star that seems to have magnified a far red one, from [lens 15](../lens/15-the-bright-star-that-was-the-lens.md).
+- **gaia19epm-visible-sun-like-lens:** a lens travelling with a bright Sun-like star (the star or a dim companion) that seems to have magnified a far red one, from [lens 15](../lens/15-the-bright-star-that-was-the-lens.md).
 - **tic-322159738-triply-eclipsing:** two touching stars that a third star hides every 155 days, from [wobble 8](../wobble/08.md).
 - **tic-259122614-triply-eclipsing:** a third star that crosses a close, non-eclipsing pair every 325 days, from [wobble 9](../wobble/09.md).
 - **decam-archival-supernova-candidates-3:** 13 more supernova candidates; the best one rose and faded like a type Ia in December 2013, from [boom 6](../boom/06-eridanus.md).
