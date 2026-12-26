@@ -23,11 +23,23 @@ Distance 4.3 kpc, E(B-V) 0.20. The giant is lighter than its partner, which mean
 
 ## Is it new?
 
-- No hits in Skydex (fresh clone, 22 Dec), VSX, Kostov 2025, the ASAS-SN, ATLAS and ZTF lists, about 600 Zenodo files, all four big plain-text Zenodo tables, or the post-mass-transfer catalogue (arXiv 2605.31290).
+- CORRECTED 26 Dec: the eclipses ARE listed, as ASASSN-V J072207.51-060402.8 (VSX, type EA, P 50.090 d), placed on the blended neighbour 8.2 arcsec away; the first search used 4 arcsec and missed it.
+- No hits in Skydex (fresh clone, 22 Dec), Kostov 2025, the ATLAS and ZTF lists, about 600 Zenodo files, all four big plain-text Zenodo tables, or the post-mass-transfer catalogue (arXiv 2605.31290).
 - The only listing is a bare id in the 12,269-star preselection of Frostbyrne/gaia-dr4-fading-stars.
 - SIMBAD and VizieR were down on 22 Dec: retry before any entry. Worthy of Skydex as a candidate; nothing drafted or submitted.
 
 Report: https://starhunter.fun/result/107. Working folder: `fade-hunt-3/` (`hunt_code_weighing.py`, `hunt_code_stress_tests.py`)
+
+## Closer look, 26 December 2026
+
+- **Already known:** ASAS-SN catalogued the 50.09-day eclipses under the neighbouring star (its pixels blend the two). New here: which star is eclipsed, that the eclipse is total, the giant's swing, and the mass function.
+- **Blind re-analysis** (raw data only, not told the result): same eclipses; period 50.0924 +- 0.0003 d; giant's swing 75 +- 4 km/s (first analysis 79.7 +- 4); mass function 2.2-2.6 Suns, so the hot star is the heavier one. It could not pin down the giant's weight: 0.2 to 2 Suns are allowed. The 0.6 Suns above depends on Gaia's tentative parallax correction and the eclipse geometry.
+- **Speed pattern:** the speeds lead the eclipse clock by about 0.02 cycles, probably because the hot star's hydrogen lines blend with the calcium lines. The calcium lines are not clearly deeper in eclipse, so light from the neighbour in Gaia's spectra is not excluded.
+- **Next mid-eclipse:** 24 January 2027, 19:36 UTC +- 15 min (blind fit; first fit 19:44), then 15 March 2027, about 21:53 UTC.
+- **Not checked:** SIMBAD (mirrors unreachable), the ASAS-SN light curve itself, old photographic plates.
+- **Skydex:** entry `tic-187516123-stripped-giant-eclipse` prepared with code and tables.
+- **Would settle it:** sharp spectra near 12 January and 6 February 2027 and during the eclipse.
+- Lesson: search VSX and ASAS-SN out to 20 arcsec, not 4.
 
 **Left open, not in VSX:** 2917199000712697088 and 4066630930346466176 (irregular dips in ZTF and Gaia; literature not checked).
 
