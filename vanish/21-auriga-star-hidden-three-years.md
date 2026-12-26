@@ -68,9 +68,26 @@ The strongest ordinary explanations were tested with public data.
 - **More of the return:** 28 more ZTF red photos, 8 July to 13 August 2026, were fitted. The star sat at 20 to 33% of its usual light (median 27%) the whole time, with no clear trend. So it stepped up from 12% between late January and early July, while behind the Sun, and then held. In September the infrared was still creeping up.
 - **The 3 micron dip against neighbours: stronger.** Two visits six months apart, while the star was hidden, agree: 0.46 and 0.45 mJy missing. Thirteen neighbour stars in the same images miss 0.03 mJy in the median, 0.23 at most.
 - **One caution:** counted in per cent, 3 of the 13 neighbours dip by 14% or more, and redder ones dip more. So part of the dip may be ice in dust between us and the whole field, and the 14% dip of the returning star would not stand out by itself.
-- **Already known? Still no.** SIMBAD (through its mirror) lists nothing within 14 arcsec. The Rochester list, a copy of the Transient Name Server and the Open Supernova Catalog list nothing within 10 arcsec. The live Transient Name Server couldn't be checked.
+- **Already known? Still no.** SIMBAD (through its mirror) lists nothing within 14 arcsec. The Rochester list, a copy of the Transient Name Server and the Open Supernova Catalog list nothing within 10 arcsec. The live Transient Name Server couldn't be checked then (it was checked on 26 Dec, see below).
 
 We acknowledge ESA Gaia and DPAC. The Digitized Sky Surveys were produced at the Space Telescope Science Institute under U.S. Government grant NAG W-2166.
+
+## Spotlight checks (26 Dec 2026)
+
+A third round, to see whether the find is ready for a spotlight article.
+
+- **Live supernova list: checked.** The Transient Name Server answered this time. Nothing is listed within 10 or 60 arcsec. A known supernova, used as a control, came back.
+- **A fresh check that was not shown our reading** fetched the ZTF alerts and NEOWISE exposures again and tried to knock the fade down. It held: same timing, same depth, the changing light within 0.05 arcsec of the star, the reference image sound, no motion.
+- **What the fresh check weakened.** Long, deep fades of young stars are a known kind of event. So this is probably an unusually deep member of a known class. What stands out is that the 3 to 5 micron light fell almost as far as the visible light.
+- **The 3 micron dip is only a hint.** It is the same size in mJy while hidden and returning. We then tested the subtraction: the dip is there before any neighbour light is taken off (0.33 to 0.50 mJy), and the light taken off is smooth there. So the subtraction does not make it, but a steady source in the same pixel, or ice in front of the whole field, could.
+- **Before ZTF.** 121 good red PTF photos from 2010 to 2012 are steady (90% within 0.13 mag of the median). No long fade then.
+- **SPHEREx below 1 micron** reads about twice as high as ZTF (24% against 10 to 11% of the light left). Trust ZTF there.
+- **Still open, needs a spectrum:** an eclipse by a companion's disc, or an R Coronae Borealis star.
+- **Couldn't check:** ATLAS photometry (needs a login), DESI (service did not answer; it does not survey this part of the sky).
+
+The full list of checks is in `checks_and_limits.csv` on the report.
+
+**Tip:** when a faint dip sits on light with neighbours subtracted, look at the sum before subtraction and at the subtracted light alone. If the dip is in the sum and the subtracted light is smooth, the subtraction did not make it.
 
 ## Infrared fade search, continued
 
