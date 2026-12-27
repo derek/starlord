@@ -2,7 +2,7 @@
 
 24 Dec 2026, card darklens@15, seed 447061259, aimed at lenses with a companion. [Report 187](https://starhunter.fun/result/187), with all pictures and tables.
 
-**Result:** the star the seed picked is a known, ordinary lensing event. The better find came from a side search: 23 events from 2025 where the lens seems to be two objects travelling together. Two of the companions look as light as planets. KMTNet had already listed every event, but we found no paper that measures the companions. Unconfirmed signals.
+**Result:** the star the seed picked is a known, ordinary lensing event. The better find came from a side search: 23 events from 2025 where the lens seems to be two objects travelling together. Two of the companions may be as light as planets, but [a closer look](#a-closer-look-at-the-two-27-dec-2026) could not rule out a planet-free answer. KMTNet had already listed every event, but we found no paper that measures the companions. Unconfirmed signals.
 
 **In plain words:** when a star passes in front of a farther one, its gravity makes the far star look brighter. If the lens is alone, the brightness makes one smooth hill. If the lens has a planet or a second star beside it, the hill gets extra spikes, often two of them, with a dip between. The timing and shape of the spikes tell us how heavy the companion is compared with the lens.
 
@@ -61,6 +61,24 @@ The weights are only shares. "Likely kind" assumes the lens star weighs half a S
 - **KMT-2025-BLG-0539:** two sharp spikes 3.2 days apart, the first caught from Australia, the second from South Africa and Chile. For a lens of half a Sun, the companion would weigh about 2 to 3 Jupiters. Three separate searches from random starting points landed on the same kind of answer. One weak point: with South Africa hidden, the companion no longer predicts better than the rivals.
 - **KMT-2025-BLG-0073:** a wide shoulder before the peak. The companion would weigh about 2 to 4 Jupiters. Two nights from South Africa sit about 30% above the curve, and we don't know why.
 
+### A closer look at the two (27 Dec 2026)
+
+We tried harder to explain both without a planet. Lower misfit is better.
+
+| Model | 0539 | 0073 |
+| --- | --- | --- |
+| one lens, one star | 5,581 | 3,000 |
+| one lens, two stars | 5,007 | 1,519 |
+| lens with a planet | 4,602 | 1,226 |
+| lens with a planet, extra star | 4,589 | 1,179 |
+| three stars of realistic size, no planet | 4,633 | 1,210 |
+
+- **Verdict: maybe planets, not proven.** A planet is the simpler answer and predicts Chile's data better for both. But three background stars, one behind the other as seen from the lens, fit nearly as well for 0539 and slightly better for 0073. That needs lucky line-ups and, for 0073, an unusually slow lens.
+- **The planets survive an extra star.** Their share of the lens's weight barely changes (0.46% and 0.59%).
+- **Weights, if they are planets:** 0539 about 2.5 Jupiters (1.5 to 3.4) beside a star of 0.6 Suns; 0073 about 1.2 Jupiters (0.5 to 3.0) beside a star of 0.2 Suns. Both would be over 20,000 light years away. These lean on a simple model of the Milky Way and replace the half-a-Sun guesses above.
+- **0539's flashes are real:** each shows up in two separate telescope pointings. The first is brighter than the planet fit (72 to 92 times normal, against about 60), and three more searches found no better planet.
+- **0073 has a hint of Earth's motion** in its curve. It comes mostly from Chile. If real, both bodies would be far lighter.
+
 KMT-2025-BLG-2866 and KMT-2025-BLG-0515 come next, at about 2% of the lens. That is near the line between a heavy planet and a brown dwarf, about 13 Jupiters.
 
 **The clearest:** KMT-2025-BLG-0757, 0602 and 1919. Each has two spikes and a dip that a single lens can't make, followed from three continents.
@@ -76,7 +94,7 @@ KMT-2025-BLG-2866 and KMT-2025-BLG-0515 come next, at about 2% of the lens. That
 
 - The limit on how well a fit must match was set after we had seen the fits.
 - Some events may have a second answer that we missed, as happened with 2272.
-- We did not test a companion and an extra background star together.
+- We tested extra background stars only on the two lightest, not on the other 21.
 - KMT-2025-BLG-0818 has usable data from two observatories only.
 
 **Is it new?** The events are not. The companions may be: we found none in Skydex, on arXiv or in the text of 18 papers. The survey team flags odd events itself and may have papers in preparation. Couldn't check: SIMBAD.
