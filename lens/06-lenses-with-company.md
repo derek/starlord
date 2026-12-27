@@ -75,7 +75,7 @@ We tried harder to explain both without a planet. Lower misfit is better.
 
 - **Verdict: maybe planets, not proven.** A planet is the simpler answer and predicts Chile's data better for both. But three background stars, one behind the other as seen from the lens, fit nearly as well for 0539 and slightly better for 0073. That needs lucky line-ups and, for 0073, an unusually slow lens.
 - **The planets survive an extra star.** Their share of the lens's weight barely changes (0.46% and 0.59%).
-- **Weights, if they are planets:** 0539 about 2.5 Jupiters (1.5 to 3.4) beside a star of 0.6 Suns; 0073 about 1.2 Jupiters (0.5 to 3.0) beside a star of 0.2 Suns. Both would be over 20,000 light years away. These lean on a simple model of the Milky Way and replace the half-a-Sun guesses above.
+- **Weights, if they are planets:** 0539 about 2.5 Jupiters (1.5 to 3.4) beside a star of 0.6 Suns; 0073 about 1.2 Jupiters (0.5 to 3.0) beside a star of 0.2 Suns. Both are probably more than 20,000 light years away. These lean on a simple model of the Milky Way and replace the half-a-Sun guesses above.
 - **0539's flashes are real:** each shows up in two separate telescope pointings. The first is brighter than the planet fit (72 to 92 times normal, against about 60), and three more searches found no better planet.
 - **0073 has a hint of Earth's motion** in its curve. It comes mostly from Chile. If real, both bodies would be far lighter.
 
