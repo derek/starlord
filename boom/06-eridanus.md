@@ -65,4 +65,12 @@ Eridanus, RA 41.717349, Dec -40.903469. Verdict: **Unconfirmed signal**. It is 4
 - The host templates of Vincenzi et al. 2019 have tiny fluxes in sncosmo. A lower limit on the scale factor can spoil the fits without any warning.
 - NED's table service works with `SELECT * FROM objdir` and a cone on (ra, dec).
 
-A Skydex entry with 13 candidates is ready (decam-archival-supernova-candidates-3).
+## Update, 27 December 2026
+
+All 13 keep their names (DGB03-001 to -013) in a joint Skydex batch, DGB03, with nine lights from [boom 7](07-eridanus.md). The entry with 22 candidates is ready (decam-archival-supernova-candidates-3); its lead is the light that two telescopes saw.
+
+- **164554_5496** (DGB03-004) looks like a type II, an exploding giant star: at the galaxy's published redshift the best of 29 curves is a type II (chi-squared 13.6 for 12 measurements), about -17.3 in r at its peak.
+- **178362_7031** (DGB03-003) shone for at least 95 days, which may be unusual. Its galaxy's distance is too rough to tell (SPHEREx gives 0.08 to 0.46), and several kinds of supernova fit.
+- **157980_8505** (DGB03-007): the galaxy 7" away has a redshift of about 0.16 (SPHEREx, 0.12 to 0.18).
+- **134430_8901** (DGB03-012) rests on two nights only and could be something other than a supernova.
+- NED lists no supernova within 12" of any of the 13.
