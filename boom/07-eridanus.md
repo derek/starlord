@@ -65,4 +65,13 @@ The last two were "possible, not counted" in our second Skydex batch. They are c
 - DESI DR1 redshifts for a galaxy come in one request from the Legacy Surveys viewer.
 - A template fit can stall at zero brightness. A grid over the date of peak with the brightness scale solved exactly is safer.
 
-A Skydex entry with 13 candidates is ready (decam-archival-supernova-candidates-4).
+## Update, 27 December 2026
+
+This hunt's Skydex batch (first called DGB04) was merged into DGB03, together with [boom 6](06-eridanus.md). The joint entry with 22 candidates is ready (decam-archival-supernova-candidates-3), and the best light above is its lead, DGB03-014. DGB04-001 to -009, the first nine lights here in table order, are now DGB03-014 to -022.
+
+- **Nine of the 13 count under the stricter rule of the earlier batches** (three nights over ten days, or two nights with a clear change in brightness). The last four in the table, 166699_9288, 166580_11150, 124229_6356 and 123716_6265, are now "possible, not counted". 144191_8127 only just passes.
+- **112983_5425 is less odd than it looked.** An ordinary type Ia, photographed on both sides of its peak, fits its blue, flat light for a wide range of distances (redshift 0.1 to 0.4). No galaxy shows at the spot.
+- **125252_5778 may be the farthest:** its galaxy has a redshift of about 0.48 (SPHEREx, 0.43 to 0.49), and a type Ia curve prefers that same distance. The light would have travelled almost five billion years.
+- **166580_11352:** its galaxy has a redshift of about 0.12 (SPHEREx), and a type II curve fits best.
+- **Asteroids:** the two hostless Fornax lights now have an answer: no known asteroid was there.
+- NED lists no supernova within 12" of any of the 13. The live TNS site and ATLAS are still unchecked.
