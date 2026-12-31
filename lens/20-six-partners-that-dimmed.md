@@ -62,7 +62,7 @@ Depths are for the star alone, with neighbours' light taken out.
 
 ## Leads
 
-Twenty-six more stars dimmed. Nine were known already. The best lead is TIC 178872408 (Gaia DR4 4892942986895012352): a pair that eclipses about every 15.2 days inside a 793-day orbit, whose dips went from 2.5% deep to 9% and back to 2% over the years. The pair may be slowly tilting. The rest are in the report's table of dipping stars.
+Twenty-seven more stars dimmed. Nine were known already. The best lead is TIC 178872408 (Gaia DR4 4892942986895012352): a pair that eclipses about every 15.2 days inside a 793-day orbit, whose dips went from 2.5% deep to 9% and back to 2% over the years. The pair may be slowly tilting. The rest are in the report's table of dipping stars.
 
 **Tip:** in Gaia's lens table, peak times count from 2010 (add 2455197.5 for the Julian date). In its orbit tables, they count from mid 2017 (add 2457936.875). Mixing them up sends you to the wrong year.
 
