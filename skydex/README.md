@@ -32,6 +32,7 @@ How our finds go to Skydex (skydex.org, GitHub macrogrants/skydex), and where ea
 - **galactic-bulge-twice-lensed-stars:** five places that look lensed twice, from [lens 3](../lens/03-five-southern-stars-lensed-twice.md).
 - **gaia-alerts-unlisted-microlensing:** 34 brightenings that look like lensing, from [lens 7](../lens/07-recent-brightenings-nobody-labelled.md).
 - **gaia-dr4-4050790021483486592-visible-red-dwarf-lens:** a red dwarf that seems to have bent a far star's light, from [lens 8](../lens/08-the-red-dwarf-that-bent-the-light.md).
+- **ogle3-ulens-0303-lens-and-source-resolved:** a red dwarf and the far star it may have magnified in 2007, now apart, from [lens 18](../lens/18-two-stars-that-parted.md).
 - **cd-61-3575-51-year-eclipse-candidate:** the supergiant that dimmed twice, from [ejections 1](../ejections/01-century-plates.md).
 - **gaia-dr3-3097448053583557120-transient-gas:** the dead star with gas that came and went, from [crumbs 1](../crumbs/01-gas-that-came-and-went.md).
 - **gaia-dr3-1792962822457594880-iron-gas:** the dead star whose iron gas stayed for three years, from [crumbs 2](../crumbs/02-iron-gas-that-stayed.md).
