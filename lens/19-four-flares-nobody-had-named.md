@@ -10,7 +10,7 @@
 
 ## The seeded star: Gaia DR4 4046189531753775872
 
-It is on Gaia's lensing list. Crossing time 64.7 ± 0.5 days (Gaia: 64.8 ± 0.5). ASAS-SN had no data for it, so no second survey was found. **Can't tell** what the lens is; probably ordinary.
+It is on Gaia's lensing list. Crossing time 64.7 ± 0.5 days (Gaia: 64.8 ± 0.5). We found no second survey that covers the flare. **Can't tell** what the lens is; probably ordinary.
 
 ## The search
 
