@@ -24,6 +24,7 @@ Nothing here is a confirmed discovery. Finds are candidates or re-finds unless a
 | [born](born/) | fast stars rewound to look for the cluster they were born in | 1 |
 | [crumbs](crumbs/) | rocky leftovers on white dwarfs, in DESI and SDSS-V spectra | 3 |
 | [lens](lens/) | stars magnified by something passing in front | 21 |
+| [eclipse](eclipse/) | pairs of stars that hide each other and are missing from the lists | 1 |
 | [ejections](ejections/) | giant stars that dim after throwing off gas (a Skydex hunt) | 3 |
 | [dip](dip/) | bright, quiet stars that dimmed only once, in TESS light | 1 |
 | [cold](cold/) | brown dwarfs: objects too cold to shine, drifting past nearby | 3 |
