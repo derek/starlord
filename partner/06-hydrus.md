@@ -49,7 +49,7 @@ Not done. None of our 20 had a new, testable line-up, and a pair of ordinary sta
 
 Eleven more stars pass the same test and are on neither big list (Boubée's 426, Roberts' 520). None was looked at one by one.
 
-- **Gaia DR4 5253746078319030400** (TIC 460528978): 1,807 days, pair about 1.7 Suns, no borrowed orbit out of 120 fits as well. The strongest.
+- **Gaia DR4 5253746078319030400** (TIC 460528978): 1,807 days, pair about 1.7 Suns, no borrowed orbit out of 120 fits as well. The strongest. Followed up in [followlead hunt 10](../followlead/10-carina-hidden-pair.md). Correction: it is on the Skydex list of 339 triples, as untested.
 - **Gaia DR4 5873064591297236480** (TIC 294813982): 1,614 days, pair about 2.8 Suns.
 - The rest: 346338126868321408, 420082371753210368, 1985802460304202240 (weak), 5405079972530144000, 5618389896929286912, 5651259492098778752, 5695928801251671680, 5709810955885090432, 5925933538427619584.
 
