@@ -2,7 +2,9 @@
 
 31 Dec 2026 (UTC), card darklens@20, seed 486114781, looking at ZTF light curves away from the crowded middle of the Milky Way. [Report 237](https://starhunter.fun/result/237), with all pictures and tables.
 
-**Result:** four stars flared once, as if something unseen passed in front and magnified them. Sky surveys had logged all four as "type unknown". They are on none of the lens lists we checked.
+**Result:** four stars flared once, as if something unseen passed in front and magnified them. Sky surveys had logged all four as "type unknown". Three of them are on none of the lens lists we checked.
+
+**Correction, 1 Jan 2027:** the fourth, AT 2025vjk, was not new. The KATS survey (Xingming Observatory) [reported it as a lens candidate](https://xjltp.china-vo.org/kats25q005.html) on 22 August 2025. We had not checked that site.
 
 **In plain words:** an unseen object's gravity can work like a magnifying glass. The star behind it brightens smoothly, once, by the same factor in every colour, then goes back to normal. All four stars did this. Two of them became about 50 times brighter, or more, for a few days.
 
@@ -48,7 +50,7 @@ The last column is the difference in misfit (robust chi-square). Listed ZTF lens
 
 **A mistake we caught:** our first lens-or-flare test did not let the plain bump rise above twice the star's light. That made every bright flare look like a lens. The numbers here use the fixed test, which also brought up the 2021 pair.
 
-**Is it new?** The flares themselves are not. The Fink broker's software had tagged both 2025 stars as possible lenses, and ALeRCE tagged the first. We found no report that names or tests any of the four as a lens (Transient Name Server copies, SIMBAD, VSX, Gaia, OGLE and KMTNet lists, three ZTF lens papers, Zenodo, Skydex).
+**Is it new?** The flares themselves are not. The Fink broker's software had tagged both 2025 stars as possible lenses, and ALeRCE tagged the first. KATS had reported AT 2025vjk as a lens candidate (see the correction above). We found no report that names or tests any of the other three as a lens (Transient Name Server copies, SIMBAD, VSX, Gaia, OGLE and KMTNet lists, three ZTF lens papers, Zenodo, Skydex).
 
 **Skydex-worthy:** yes, as candidates.
 
