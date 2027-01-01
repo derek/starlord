@@ -37,7 +37,7 @@ Things that apply to more than one hunt. Service notes are from 19-23 Dec 2026 a
 - SPHEREx picture lists: when IRSA is down, list the file names on the public Amazon copy and read only the start of each file for its position and date (erupt hunt 17).
 - SPHEREx spectra dip falsely near 3.42 µm in every star we fitted. Leave that point out.
 - Gaia alerts: `gsaweb.ast.cam.ac.uk/alerts/alert/<name>/lightcurve.csv` gives an alert's whole light curve. Using it needs their acknowledgement line.
-- Search OpenAlex for a star's HD and TIC names (`api.openalex.org/works?search="HD 1913"`) before calling it new. It finds Zenodo PDFs that a sweep of Zenodo tables misses (dip hunt 2). Search the Gaia number too, for every star on a shortlist: 265 lookups took 27 seconds and caught five pairs posted days earlier (eclipse hunt 2).
+- Search OpenAlex for a star's HD and TIC names (`api.openalex.org/works?search="HD 1913"`) before calling it new. It finds Zenodo PDFs that a sweep of Zenodo tables misses (dip hunt 2). Search the Gaia number too, for every star on a shortlist: 300 lookups took 27 seconds and caught seven systems that others had already reported (eclipse hunt 2).
 - To find wide eclipsing pairs, take Gaia DR4 orbits with speeds for both stars, work out when the stars line up, and look at the TESS light at those times only. Period searches miss pairs that dip once in a sector (eclipse hunt 2).
 - The live TESS eclipse database (`tessebs.villanova.edu/<10-digit TIC>`) has blank rows for stars somebody flagged; the VizieR copy does not show them (dip hunt 2).
 - Test every catalogue lookup on a star you know is listed. A mistake in ours returned "not listed" for everything in SPICY (erupt hunts 6 and 8).
