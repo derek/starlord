@@ -22,7 +22,7 @@ Nothing here is a confirmed discovery. Finds are candidates or re-finds unless a
 | [dark](dark/) | one star that went dark and still glows, and a search for others like it | 1 |
 | [erupt](erupt/) | baby stars that suddenly brighten, along the Milky Way and in the Magellanic Clouds | 18 |
 | [born](born/) | fast stars rewound to look for the cluster they were born in | 1 |
-| [crumbs](crumbs/) | rocky leftovers on white dwarfs, in DESI and SDSS-V spectra | 3 |
+| [crumbs](crumbs/) | rocky leftovers on white dwarfs, in DESI and SDSS-V spectra | 4 |
 | [lens](lens/) | stars magnified by something passing in front | 21 |
 | [eclipse](eclipse/) | pairs of stars that hide each other and are missing from the lists | 2 |
 | [ejections](ejections/) | giant stars that dim after throwing off gas (a Skydex hunt) | 3 |
