@@ -58,6 +58,7 @@ How our finds go to Skydex (skydex.org, GitHub macrogrants/skydex), and where ea
 - **decam-archival-supernova-candidates-3:** 22 more supernova candidates (batch DGB03) from [boom 6](../boom/06-eridanus.md) and [boom 7](../boom/07-eridanus.md); the best one rose beside a galaxy in autumn 2018 and ZTF recorded it too. It replaces a separate fourth batch, DGB04.
 - **wisea-j043044-355951-repeating-protostar-flares:** a buried baby star that flared in 2017 and 2022 and is brightening again, from [erupt 17](../erupt/17-california-cloud-repeating-flares.md).
 - **tic-294690473-hidden-partner-eclipse:** a star whose hidden partner, found by Gaia, seems to have slid behind it in 2026, from [dip 1](../dip/01.md).
+- **hd-197818-dim-double-partner:** a Sun-like star with a dim, wide partner that wobbles as if it were two objects, from [wide 1](../wide/01-capricornus.md).
 
 ## On hold
 
