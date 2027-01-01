@@ -60,6 +60,7 @@ How our finds go to Skydex (skydex.org, GitHub macrogrants/skydex), and where ea
 - **wisea-j043044-355951-repeating-protostar-flares:** a buried baby star that flared in 2017 and 2022 and is brightening again, from [erupt 17](../erupt/17-california-cloud-repeating-flares.md).
 - **tic-294690473-hidden-partner-eclipse:** a star whose hidden partner, found by Gaia, seems to have slid behind it in 2026, from [dip 1](../dip/01.md).
 - **hd-197818-dim-double-partner:** a Sun-like star with a dim, wide partner that wobbles as if it were two objects, from [wide 1](../wide/01-capricornus.md).
+- **decam-archival-supernova-candidates-5:** 14 more supernova candidates (batch DGB05) from [boom 8](../boom/08-phoenix.md); the best one kept getting brighter for 85 days.
 
 ## On hold
 
