@@ -29,7 +29,7 @@ VSX lists the star as a variable white dwarf without a period, and Gaia DR3 flag
 
 ## Also searched
 
-- 8,739 white dwarfs of G 16 to 17.6 with TESS 2-minute light. The known debris star J0328-1219 was found again without being told where to look. 211 single dips looked at, nearly all asteroids or background.
+- 8,573 white dwarfs of G 16 to 17.6 with TESS 2-minute light. The known debris star J0328-1219 was found again without being told where to look. 211 single dips looked at, nearly all asteroids or background.
 - 18,453 other white dwarfs, G 16 to 18.8, in TESS full-frame images (17,937 had usable light). 239 show a repeating signal at or near the star, 129 of them in known lists. Most look like spin, a companion or a neighbour.
 - Worth a look: Gaia DR3 5214732927531946752 (10.38-hour double wave that holds through 2018 to 2025, so spin or a companion is likely), Gaia DR3 1361979832309300224 (7.13 hours, changing shape) and TIC 950214193 (3.594 hours, narrow dips, looks like an eclipsing pair).
 
