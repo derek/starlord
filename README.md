@@ -13,7 +13,7 @@ Nothing here is a confirmed discovery. Finds are candidates or re-finds unless a
 | [quiet-star](quiet-star/) | planets around quiet stars | 4 |
 | [fade](fade/) | stars that fade | 4 |
 | [fresh-star](fresh-star/) | planets around stars with no known candidates | 3 |
-| [losttno](losttno/) | lost objects beyond Neptune | 3 |
+| [losttno](losttno/) | lost objects beyond Neptune | 4 |
 | [tesstno](tesstno/) | far movers in TESS images | 3 |
 | [boom](boom/) | supernovas in archive photos | 7 |
 | [shapes](shapes/) | galaxies bent out of shape, in Euclid pictures | 11 |
