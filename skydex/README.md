@@ -21,6 +21,7 @@ How our finds go to Skydex (skydex.org, GitHub macrogrants/skydex), and where ea
 
 ## Branch ready, pull request not confirmed opened
 
+- **sagittarius-old-leading-wrap-desi-speeds:** speeds of an old loop of the Sagittarius stream, [ancient 3](../ancient/03-sagittarius-old-wrap.md).
 - **m13-tidal-tail-desi-speeds:** speeds along the trail of the cluster M13, [ancient 2](../ancient/02-m13-star-trail.md).
 - **tyc-6174-522-1-dark-partner:** "Shadow Dancer", [oddone 5](../oddone/05-libra-shadow-dancer.md).
 - **tic-242380878-gaia-dr4-eclipses:** from [wobble 2](../wobble/02.md).
