@@ -39,6 +39,36 @@ Weak spots: we saw the clump in the DESI data before writing down the test, so t
 
 Brightest good example: Gaia DR3 841851458743736064, magnitude 16.7, -316.6 km/s, [Fe/H] -2.46.
 
+## Where did BH3 come from?
+
+A closer look on 1 Jan 2027, with the newest Gaia data (DR4). Short answer: almost certainly from a small, very old star cluster that the Milky Way has torn apart. That origin was already proposed. Our tests support it from several sides, and add some detail.
+
+**Known before us**
+
+- BH3 travels in ED-2, the remains of a star cluster ([Balbinot and others 2024](https://arxiv.org/abs/2404.11604)).
+- Computer models say that it probably met its companion star inside the cluster, in a close encounter that swapped partners ([Marin Pina and others 2026](https://arxiv.org/abs/2604.24874)).
+- The companion has the chemistry of the other ED-2 stars, with no sign of pollution from the black hole's birth ([Vanden Broeck and others 2026](https://arxiv.org/abs/2605.02353)).
+- Near the Sun the stream is shaped like a pancake ([Balbinot and others 2023](https://arxiv.org/abs/2306.02756), 130 parsecs thick).
+
+**What we measured**
+
+| Test | Result |
+|---|---|
+| BH3's speed against its neighbours | 1.6 km/s from the stream's speed at its own place, about the size of the error |
+| Stream stars within 2 kiloparsecs with a measured speed | 64 besides BH3, and 0 in three mirrored controls |
+| The thin sheet | half of the 43 measured stars within 1 kiloparsec lie within 51 parsecs of a flat sheet |
+| BH3's place | 6 +- 8 parsecs from the middle of that sheet, which was fitted without it |
+| Stars picked without any measured speed | 51 of 82 lie within 100 parsecs of the sheet, against 17% of ordinary fast stars |
+| Iron spread of our fainter DESI stars | 0.11, as in real star clusters measured the same way (0.09 to 0.14). The small galaxy Draco gives 0.26 |
+| A surviving parent | none of 161 globular clusters shares the orbit |
+| Another black hole | none of Gaia DR4's 126 candidates with a known speed moves with the stream |
+| Weight | the stars within 1 kiloparsec alone stand for about 470 Suns when the cluster was born. The whole cluster was much heavier (published models: 2,700 to 39,000) |
+| Breakup | a simulated stream only 0.5 billion years old fits badly. 2 billion years or more fits better, so this is only a lower limit |
+
+**Other hidden partners:** 16 more of these stars have an orbit in Gaia's tables. Their unseen partners are all light: Gaia's own upper limits stay at or below 1.6 Suns, so they are ordinary small stars or white dwarfs. BH3 weighs about 31 to 33 Suns. We found no second black hole in the stream.
+
+**Limits:** the speed trend that picks the stars was fitted to the stream itself. The mass uses a standard mix of star sizes. About a quarter of the stars picked without a speed are chance matches. BH3 is not in a leftover knot of the cluster: it has 5 picked stars within 200 parsecs, and about 3 in 10 stream stars have as many.
+
 ## Is it new?
 
 - The stream and its link to Gaia BH3 are known (Dodd and others 2023, Balbinot and others 2024).
