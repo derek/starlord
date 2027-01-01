@@ -32,7 +32,7 @@ Nothing here is a confirmed discovery. Finds are candidates or re-finds unless a
 | [diplo](diplo/) | planets, using the DIPLO tool | 1 |
 | [dwarfwalk](dwarfwalk/) | a dwarf planet's path through TESS images | 1 |
 | [wide](wide/) | stars far apart that travel together and are missing from the lists | 2 |
-| [white-dwarf](white-dwarf/) | dips in white dwarfs | 3 |
+| [white-dwarf](white-dwarf/) | dips in white dwarfs | 4 |
 
 Across hunts:
 
