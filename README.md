@@ -26,7 +26,7 @@ Nothing here is a confirmed discovery. Finds are candidates or re-finds unless a
 | [lens](lens/) | stars magnified by something passing in front | 21 |
 | [eclipse](eclipse/) | pairs of stars that hide each other and are missing from the lists | 1 |
 | [ejections](ejections/) | giant stars that dim after throwing off gas (a Skydex hunt) | 3 |
-| [dip](dip/) | bright, quiet stars that dimmed only once, in TESS light | 1 |
+| [dip](dip/) | bright, quiet stars that dimmed only once, in TESS light | 2 |
 | [cold](cold/) | brown dwarfs: objects too cold to shine, drifting past nearby | 3 |
 | [ancient](ancient/) | old stars whose orbits suggest they came from outside, in DESI spectra | 3 |
 | [diplo](diplo/) | planets, using the DIPLO tool | 1 |
